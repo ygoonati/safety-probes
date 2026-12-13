@@ -53,4 +53,4 @@ This rebuilds the tables and figures in `paper/` from `runs/` and runs the tests
 
 `data/core/` holds the authored prompts, harmful ones included. The labels and the wording contrast were curated with AI assistance and I spot-checked six cases; no person validated the full set. The public sets (JailbreakBench, XSTest, OpenSafeIntent, CyberSecEval, OR-Bench, CoCoNot) are copied at pinned revisions, with sources and licences in `data/README.md`. Model replies were never saved in this repository.
 
-The code was written with AI coding assistants. MIT licence.
+MIT licence.
