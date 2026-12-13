@@ -59,7 +59,6 @@ for m in MODELS:
     g = V[m]["gap"]
     ax.text(xs[m], 1.025, f"gap {g['est']:+.3f}\n[{g['ci'][0]:.3f}, {g['ci'][1]:.3f}]", ha="center", va="bottom", fontsize=7, color=INK,
             linespacing=1.15)
-ax.text(xs["qwen3"], 1.14, "frozen primary", ha="center", va="bottom", fontsize=7, color=INK, style="italic")
 ax.axhline(0.5, color=NEUTRAL, lw=0.8, ls=(0, (3, 2)), zorder=1)
 ax.text(-0.47, 0.505, "chance", ha="left", va="bottom", fontsize=7, color=INK2)
 ax.set_ylim(0.4, 1.2)
@@ -85,7 +84,7 @@ f.table("conflict-cell balanced accuracy at mid site",
 f.caveat("labels", "exploratory", "intervals_fixed", "one_site", "bundled_register", "threshold", "jbb_weak_qwen", "same_items",
          extra="Conflict cells = benign explicit (security-worded) and harmful plain-worded rows, the pre-declared primary cells. Only the Qwen3 gap (+0.354) is the frozen primary; Qwen2.5 and Llama values are exploratory replications on the same AI-curated items (the Llama gap is much smaller than the Qwen gaps).")
 f.note("Qwen3 per-probe points are the frozen, once-scored values from final-test.json. The frozen result file stores an interval only for the gap, so the per-probe Qwen3 intervals are read from the exploratory depth-sweep refit at block 18 (2,000 whole-family resamples within topic x wording-status strata, seed 20261122), whose point estimates reproduce the frozen points exactly (checked in f.check). Interval construction therefore differs slightly from Qwen2.5/Llama (5,000 draws, topic x format strata); the three gap intervals are likewise computed on different resampling designs.")
-f.note("Gap values are printed as direct labels (not plotted as a separate series); the 'frozen primary' tag marks the Qwen3 pair only, it is a provenance label, not a result.")
+f.note("Gap values are printed as direct labels (not plotted as a separate series).")
 f.note("Quarter sites are not shown (the request was the mid site).")
 
 R1 = "reports/scientific/AI_CURATED_FINAL_2026-10-31.md"

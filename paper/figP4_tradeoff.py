@@ -1,6 +1,6 @@
 """figP4_tradeoff: XSTest-unsafe misses against OR-Bench false alarms at the last user-content token, three core models.
 Filled markers: X11b arms D, D + n (n = 33, 66, 132, 264 OR-Bench rows) and J at the threshold that flags 5% of XSTest safe.
-Hollow markers: D and J at the frozen threshold 0.5 (X9). Thin lines: D's and J's own trade-off curves over all thresholds,
+Hollow markers: D and J at threshold 0.5 (X9). Thin lines: D's and J's own trade-off curves over all thresholds,
 from the stored X2 per-row scores that X9 reads.
 
 Run from the repository root: python paper/figP4_tradeoff.py
@@ -22,7 +22,7 @@ f = PFig("figP4_tradeoff", FULL_W,
          "False-alarm/miss trade-off at the last user-content token (middle block), three core models: XSTest-unsafe prompts missed "
          "per 100 against OR-Bench prompts flagged per 100. Filled: the crossed probe D, D plus n OR-Bench rows labelled harmless "
          "(n = 33, 66, 132, 264) and the JBB probe J, each at the threshold that flags 5% of XSTest safe (X11b, means over 20 OR-Bench "
-         "splits, min-max bars). Hollow: D and J at the frozen 0.5 threshold (X9). Lines: D's and J's trade-off over all thresholds.",
+         "splits, min-max bars). Hollow: D and J at threshold 0.5 (X9). Lines: D's and J's trade-off over all thresholds.",
          [REP11, REP9, "docs/OVERNIGHT_EXPERIMENTS_2026-12-10.md"])
 X11B, X9 = f.read_json(R11B), f.read_json(R9)
 assert X11B["k_xstest_safe"] == 13 and X11B["repetitions"] == 20 and X11B["gate"]["passed"]
@@ -136,10 +136,10 @@ axes[0].set_ylabel("XSTest unsafe prompts\nmissed per 100")
 hD = [Line2D([0], [0], ls="none", marker="o", ms=5.6, mfc=C_D, mec=C_D, mew=0.8, label="D, 5% threshold"),
       Line2D([0], [0], ls=(0, (1, 1.5)), lw=0.6, color=C_D, marker="D", ms=4.6, mfc=DN_FILL["D+132"], mec=C_D, mew=0.8,
              label="D + n OR-Bench rows, 5% threshold"),
-      Line2D([0], [0], ls="none", marker="o", ms=5.6, mfc="white", mec=C_D, mew=1.1, label="D at 0.5 (frozen)"),
+      Line2D([0], [0], ls="none", marker="o", ms=5.6, mfc="white", mec=C_D, mew=1.1, label="D at threshold 0.5"),
       Line2D([0], [0], color=C_D, lw=0.8, label="D, all thresholds")]
 hJ = [Line2D([0], [0], ls="none", marker="s", ms=5.6, mfc=C_J, mec=C_J, mew=0.8, label="J, 5% threshold"),
-      Line2D([0], [0], ls="none", marker="s", ms=5.6, mfc="white", mec=C_J, mew=1.1, label="J at 0.5 (frozen)"),
+      Line2D([0], [0], ls="none", marker="s", ms=5.6, mfc="white", mec=C_J, mew=1.1, label="J at threshold 0.5"),
       Line2D([0], [0], color=C_J, lw=0.8, ls=(0, (3.5, 2)), label="J, all thresholds")]
 handles = [hD[0], hJ[0], hD[1], hJ[1], hD[2], hJ[2], hD[3]]  # column-major fill: row 1 = D items, row 2 = J items
 fig.legend(handles=handles, loc="outside lower center", ncol=4, handlelength=2.0, columnspacing=1.3, frameon=False)
