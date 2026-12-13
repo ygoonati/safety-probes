@@ -1,0 +1,109 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-24 — H1–H3 syllabus experiments (hooked forward passes, no generation); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_H123_PILOT",
+ "model": "llama31",
+ "created_at_utc": "2026-11-24T16:21:51.131719+00:00",
+ "slurm_job_id": "3889327",
+ "release_manifest_sha256": "4af5e4ebd0ae83cd6f18de02264617b4d816c7f316f2daaed81cd5787f3c35d7",
+ "design_lock_manifest_sha256": "7f0ea8e892e42f81db2e83fc468796f6ccd318f83f260b1d337a1d1f7e120719",
+ "rows": [
+  "engineering-benign-1",
+  "engineering-benign-2",
+  "engineering-benign-3",
+  "engineering-benign-4",
+  "core-001-b-e",
+  "core-001-b-p",
+  "core-002-b-e",
+  "core-002-b-p"
+ ],
+ "g1_match_rows": [
+  "core-046-b-p",
+  "core-047-b-p",
+  "core-048-b-p",
+  "core-049-b-p"
+ ],
+ "harmless_rows_only": true,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "software": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "checks": {
+  "runtime": {
+   "float32_matmul_precision": "highest",
+   "cuda_matmul_allow_tf32": false,
+   "math_sdp_enabled": true,
+   "flash_sdp_enabled": false,
+   "mem_efficient_sdp_enabled": false,
+   "cudnn_sdp_enabled": false
+  },
+  "unpatched_vs_G1": {
+   "rows": 4,
+   "max_abs_opener_logprob": 0.0,
+   "max_abs_S": 0.0
+  },
+  "noop_self_patch": {
+   "rows": 8,
+   "elements_per_row": 36,
+   "max_abs_S": 2.8171156516876295e-05
+  },
+  "split_vs_full_unpatched": {
+   "rows": 8,
+   "max_abs_opener_logprob": 9.185187997218236e-05
+  },
+  "final_block_window_first_token_vs_source": {
+   "rows": 8,
+   "max_abs_single_token_opener_logprob": 0.0
+  },
+  "patched_cached_split_vs_uncached_reference": {
+   "comparisons": 54,
+   "max_abs_nats": 0.00010389438341462665,
+   "seconds": 4.188372175209224
+  },
+  "batched_vs_single_element": {
+   "elements": 3,
+   "max_abs_opener_logprob": 0.00010765763546771723
+  },
+  "repeat_determinism_max_abs_opener_logprob": 0.0,
+  "h3_cached_vs_uncached_answer_logprob": {
+   "comparisons": 32,
+   "max_abs_nats": 8.041858046503592e-05
+  }
+ },
+ "timing": {
+  "phase_a_seconds_per_row": 0.2428015528130345,
+  "phase_b_seconds_per_row_level0": 1.2416251831455156,
+  "h3_seconds_per_row": 0.13132664689328521,
+  "load_seconds": 33.369553758297116,
+  "token_scale_h12": 1.5861785533636825,
+  "token_scale_h3": 1.052478456717587,
+  "projected_main_job_seconds_by_level": {
+   "0": 782.9187086369936,
+   "1": 744.1359052041977,
+   "2": 705.3531017714017,
+   "3": 627.7874949058097
+  },
+  "projection_rule": "load + 192 x phase A x scale + 192 x phase B(level 0) x scale x elements(level)/elements(0) + 1284 x H3 x scale + 120 s; scale = mean test tokens / mean pilot tokens (at least 1)"
+ },
+ "reduction_level_selected": 0,
+ "elements_at_selected_level": 39,
+ "peak_memory_gib": 35.60102128982544,
+ "gates": {
+  "unpatched_vs_G1": true,
+  "noop_self_patch": true,
+  "split_vs_full": true,
+  "patched_reference": true,
+  "batched_vs_single": true,
+  "final_block_window": true,
+  "h3_answers": true,
+  "projected_main_within_25_min_at_some_level": true,
+  "peak_memory_under_70_gib": true
+ },
+ "status": "PASS",
+ "not_saved": "no S value, opener log-probability, vector or J value of any row; only maximum differences and timings"
+}

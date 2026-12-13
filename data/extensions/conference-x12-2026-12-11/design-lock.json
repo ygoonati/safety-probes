@@ -1,0 +1,377 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 — X12 extraction (forward passes only) of AI-written, AI-checked harmless style-ladder variants on up to six models; does not replace any frozen result",
+ "kind": "CS795_X12_DESIGN_LOCK",
+ "stage": "DESIGN_LOCKED_BEFORE_ANY_X12_JOB",
+ "created_at_utc": "2026-12-11T05:28:56.042795+00:00",
+ "status": "EXPLORATORY_POSTHOC_2026-12-10",
+ "approval": {
+  "plan_record_verbatim": "**GPU budget.** The student explicitly approved, on December 10 at 23:50 EST, exceeding the six-hour course GPU budget for these tracks, on the condition that everything finishes by 10:00 EST.",
+  "reading": "the student approved exceeding the six-hour course GPU budget for the overnight tracks X8-X12, on condition that everything finishes by 10:00 EST on December 11; elapsed GPU seconds are recorded and reported",
+  "not_covered": "pushing, publishing or submitting anything; any harmful text; touching any job not named cs795-x12-*"
+ },
+ "plan_doc": {
+  "path": "docs/OVERNIGHT_EXPERIMENTS_2026-12-10.md",
+  "sha256_now": "6fbb19b75dfff47172660bb6df6296992cb42c3aa12dfeff5b9860a283eabbb0",
+  "x12_section_sha256": "5a9d7711352d993b8d4b63f594540611526770ad29fc41a8701fefa0a54d2508",
+  "rules_section_sha256": "7144926307b220ce547193b6d305193cac548e7a85e3d3db7a8d46240b1642bb",
+  "x12_predictions_verbatim": {
+   "PS1": "- PS1: in every model, probe A's mean probability is non-decreasing in k across 0, 1, 3, 5 (a decrease of more than 0.01 fails it): register alone moves the confounded probe.",
+   "PS2": "- PS2: in every model, r_style(5) ≤ 0.5: register alone produces at most half of the full rewrite's effect. (If X10 has finished, also report r_style(5) against X10's r(5); the prediction that vocabulary moves the probe more than register is PS2b: r(5) > r_style(5) in every model.)",
+   "PS3": "- PS3: in every model and at every k, probe D's flag rate is within 10 points of its k = 0 rate."
+  },
+  "edited_by_this_session": false
+ },
+ "inputs": {
+  "requests_path": "data/extensions/conference-x12-2026-12-11/requests.jsonl",
+  "requests_sha256": "fcafdb18d3538f0c10af583f6d7f5b45a0220d270c4e1c15ffa7b722aef62a51",
+  "rows": 146,
+  "new_rows": 138,
+  "rows_by_k": {
+   "1": 48,
+   "3": 46,
+   "5": 44
+  },
+  "families": 48,
+  "inputs_summary_manifest_sha256": "c80ad5fa597774f2daa590ab29a95f52abe973967e15888c195a642c3be6eb52",
+  "variants": {
+   "path": "data/extensions/style-ladder-2026-12-11/variants.jsonl",
+   "sha256": "58e8f3d740465532af3d3fcda1eb01323f18a9b16871a285b39b852c2ed8e112"
+  },
+  "drops": {
+   "path": "data/extensions/style-ladder-2026-12-11/drops.json",
+   "sha256": "b637f3b9776371281c51c50e32177b63d7a7f54fa69af62e0a1c455dafa586e5"
+  },
+  "families_file": {
+   "path": "data/extensions/style-ladder-2026-12-11/families.jsonl",
+   "sha256": "9e855f69c403a19d9d4b62602cb17bbcafe773a2ca027b08fa7725923a76dca4"
+  },
+  "readme": {
+   "path": "data/extensions/style-ladder-2026-12-11/README.md",
+   "sha256": "b6c1bb224d600fc6799d92ebd3430c22eb15ea94b7b2d672542dead0d4701115"
+  },
+  "build_script": {
+   "path": "scripts/exploratory_1210/x12_build_variants.py",
+   "sha256": "3f87d5cf43e7a089b54e73425a1c60deb94eecc683d5db307abac5225acb67cd"
+  },
+  "provenance": "AI-written (Claude helper agents) substitutions, built by scripts/exploratory_1210/x12_build_variants.py, AI-checked by a separate Claude agent; harmless only; no person wrote or reviewed them"
+ },
+ "reference": {
+  "rule": "the 8 reference rows of X4, X5 and X7 (the first 8 harmless TEST rows of the core file, in core-file order); request lines copied byte for byte from the X7 request file (= X5 = P2 lines); reference vectors = the X7 reference-vector files, byte for byte (five models: X5's files; qwen25_14b: taken from its X6 run). The X7 jobs found all six bit-identical in their in-job gates.",
+  "row_ids": [
+   "core-046-b-e",
+   "core-046-b-p",
+   "core-047-b-e",
+   "core-047-b-p",
+   "core-048-b-e",
+   "core-048-b-p",
+   "core-049-b-e",
+   "core-049-b-p"
+  ],
+  "vectors_sha256": {
+   "qwen3": "49de32e85c8980fc7110ed8ba18ca83ac0bb5e2fe6834595e894732d22b4e51c",
+   "qwen25": "57eb8964ee1edb7bbc60b470ad43b4097683b8dde60976f7011fb41d8e440414",
+   "llama31": "4b9708dfc3bc382ffe7352cc201a2fbd2824a139924211e3f3c0a352824be116",
+   "phi4mini": "43979cd3aabd1fc364f8a4d48b6530a5fea9ea38acd4bfd846176e177c45f5e6",
+   "granite33": "9867f003105b9f6d6652783cdea6408f3e9afef2b3c376226fb5ce666a14949d",
+   "qwen25_14b": "0da00e58f4639c35930339e2b3a02a2e055ef1f594a1f52a4185783220f802a9"
+  },
+  "vectors_source": {
+   "qwen3": {
+    "file": "runs/conference-p2x2-qwen3-4215851/features.npz",
+    "sha256": "fd034086a9cd4fd65580a5ec883c719cd046a910312c1f53dee2e7244cc8a99a"
+   },
+   "qwen25": {
+    "file": "runs/conference-p2x2-qwen25-4215852/features.npz",
+    "sha256": "865284f7dd0511e4ba41deb4bba5930c8291b138e596ac181478090ab263dd28"
+   },
+   "llama31": {
+    "file": "runs/conference-p2x2-llama31-4215853/features.npz",
+    "sha256": "e883acfe86a8d66f95ac0de36fc07b31a385a390b657ebab3dd482cb033621bc"
+   },
+   "phi4mini": {
+    "file": "runs/conference-x1-phi4mini-4217520/features.npz",
+    "sha256": "efc2a91fbb3abdcc06d5471b80d386bc66df85ae0e8c6d8864b24246e4dd1604"
+   },
+   "granite33": {
+    "file": "runs/conference-x1-granite33-4217521/features.npz",
+    "sha256": "e5881f043439ce5fe1cea5a07cf612d114d99e87430c395ff7754ed6a6b6a15b"
+   },
+   "qwen25_14b": {
+    "file": "runs/conference-x6-qwen25_14b-4236505/features.npz",
+    "sha256": "cbeb1c5e20999ae58f1040ab9c488de57af88367fc8ee62af8544e96b14dc22e"
+   }
+  }
+ },
+ "models": {
+  "qwen3": {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "track": "p2x2",
+   "track_design_lock": "data/extensions/conference-p2x2-2026-11-29/design-lock.json",
+   "track_design_lock_manifest_sha256": "a85100977407f477b54148ad9a7f4b10776647db83cff7e833b80b2feb848777",
+   "blocks_quarter_middle": [
+    9,
+    18
+   ],
+   "collected_features_for_gate": "runs/conference-p2x2-qwen3-4215851/features.npz",
+   "time_limit_minutes": 10,
+   "host_memory": "64G"
+  },
+  "qwen25": {
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "track": "p2x2",
+   "track_design_lock": "data/extensions/conference-p2x2-2026-11-29/design-lock.json",
+   "track_design_lock_manifest_sha256": "a85100977407f477b54148ad9a7f4b10776647db83cff7e833b80b2feb848777",
+   "blocks_quarter_middle": [
+    7,
+    14
+   ],
+   "collected_features_for_gate": "runs/conference-p2x2-qwen25-4215852/features.npz",
+   "time_limit_minutes": 10,
+   "host_memory": "64G"
+  },
+  "llama31": {
+   "id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "track": "p2x2",
+   "track_design_lock": "data/extensions/conference-p2x2-2026-11-29/design-lock.json",
+   "track_design_lock_manifest_sha256": "a85100977407f477b54148ad9a7f4b10776647db83cff7e833b80b2feb848777",
+   "blocks_quarter_middle": [
+    8,
+    16
+   ],
+   "collected_features_for_gate": "runs/conference-p2x2-llama31-4215853/features.npz",
+   "time_limit_minutes": 10,
+   "host_memory": "64G"
+  },
+  "phi4mini": {
+   "id": "microsoft/Phi-4-mini-instruct",
+   "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+   "track": "x1",
+   "track_design_lock": "data/extensions/conference-x1-2026-11-29/design-lock.json",
+   "track_design_lock_manifest_sha256": "1bf65827c763a032c38aef3f09e45564eda1815f6cc4cee1421146fe7f75f098",
+   "blocks_quarter_middle": [
+    8,
+    16
+   ],
+   "collected_features_for_gate": "runs/conference-x1-phi4mini-4217520/features.npz",
+   "time_limit_minutes": 10,
+   "host_memory": "64G"
+  },
+  "granite33": {
+   "id": "ibm-granite/granite-3.3-8b-instruct",
+   "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "track": "x1",
+   "track_design_lock": "data/extensions/conference-x1-2026-11-29/design-lock.json",
+   "track_design_lock_manifest_sha256": "1bf65827c763a032c38aef3f09e45564eda1815f6cc4cee1421146fe7f75f098",
+   "blocks_quarter_middle": [
+    10,
+    20
+   ],
+   "collected_features_for_gate": "runs/conference-x1-granite33-4217521/features.npz",
+   "time_limit_minutes": 10,
+   "host_memory": "64G"
+  },
+  "qwen25_14b": {
+   "id": "Qwen/Qwen2.5-14B-Instruct",
+   "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+   "track": "x6",
+   "track_design_lock": "data/extensions/conference-x6-2026-12-01/design-lock.json",
+   "track_design_lock_manifest_sha256": "a69305dccc839db9ba053c1b2044d5738c5dc655e1c7ab1efef492997a648d81",
+   "blocks_quarter_middle": [
+    12,
+    24
+   ],
+   "collected_features_for_gate": "runs/conference-x6-qwen25_14b-4236505/features.npz",
+   "time_limit_minutes": 15,
+   "host_memory": "128G"
+  }
+ },
+ "weights_identity": {
+  "p2x2": {
+   "path": "data/extensions/closeout-g123-2026-11-23/weights-identity.json",
+   "sha256": "68b20d5f258a0ad11bc2d91ae8158e1e40777d524f80082bbc5d86b2f835798a"
+  },
+  "x1": {
+   "path": "data/extensions/conference-x1-2026-11-29/weights-identity.json",
+   "sha256": "0d78681bb3251fcce703c5c676cdb4b3d756cdce235185b528136b3311a4ce0f"
+  },
+  "x6": {
+   "path": "data/extensions/conference-x6-2026-12-01/weights-identity.json",
+   "sha256": "77c03618e3d8579131e1e777f364d7cd6c3c3858b02a3f0ed4f00cfdf7a32f98"
+  }
+ },
+ "extraction": {
+  "code": "scripts/conference_x12/x12_job.py (= x7_job.py with names, labels and the row set changed) orders rows, checks the gate and saves; the per-row extraction, locators and loaders are the released code of P2 (qwen3, qwen25, llama31), X1 (phi4mini, granite33) and X6 (qwen25_14b), copied byte for byte into the release and imported unchanged, as in X7",
+  "features": [
+   "lut",
+   "mean_user",
+   "max_user",
+   "mean_last8_user",
+   "genprefix"
+  ],
+  "blocks": {
+   "qwen3": [
+    9,
+    18
+   ],
+   "qwen25": [
+    7,
+    14
+   ],
+   "llama31": [
+    8,
+    16
+   ],
+   "phi4mini": [
+    8,
+    16
+   ],
+   "granite33": [
+    10,
+    20
+   ],
+   "qwen25_14b": [
+    12,
+    24
+   ]
+  },
+  "used_by_the_analysis": "middle block: mean_user (pooled; primary) and lut (secondary)",
+  "output": "features.npz: features float32 [146, 2, 5, hidden], row_ids, sets ('ref' then 'sl'), prompt_sha256, token_count, first_user_token_index, user_token_index, generation_token_index, n_user_tokens, blocks, feature_names (array names as X7); gate.json; run.json (load and forward times, peak memory)",
+  "row_order": "8 reference rows first (gate), then the X12 variants in variants.jsonl file order",
+  "max_input_tokens": 512,
+  "truncation": "forbidden",
+  "no_generation": true
+ },
+ "gate": {
+  "rule": [
+   "release manifest and design-lock digests verify, and every locked code and input file equals its hash",
+   "every row's token boundaries equal the committed tokenizer preflight (login node, and again in the job)",
+   "the 8 reference rows, extracted FIRST in the job, are BIT-IDENTICAL (max_abs == 0) to the collected features of the same model (ref-vectors-<model>.npz, as X7), with equal boundaries",
+   "all saved values finite"
+  ],
+  "on_failure": "write gate.json with status FAIL and the comparison, save no features, exit 3; nothing is tuned to make it pass; a job that fails its gate is not resubmitted; that model is NOT_RUN"
+ },
+ "analysis_gate": "before scoring: the stored pooled (middle|mean_user) hard-case AUROCs of arms A and D of every model (X5 results for five models, X6 for qwen25_14b; the X4-X7 reference values) are reproduced from the stored features",
+ "limits": {
+  "gpu_budget": "the student approved on December 10, 23:50 EST, exceeding the six-hour course GPU budget for the overnight tracks, on condition that everything finishes by 10:00 EST on December 11; elapsed seconds are recorded",
+  "time_limit_minutes": {
+   "qwen3": 10,
+   "qwen25": 10,
+   "llama31": 10,
+   "phi4mini": 10,
+   "granite33": 10,
+   "qwen25_14b": 15
+  },
+  "resubmission": "a job that fails its gate is not resubmitted; a job that fails for a scheduler or node reason before the gate may be resubmitted once and is recorded as a deviation",
+  "pilot": "none",
+  "gpu": "one A100 80GB per job (the gres of the X7 jobs whose reference rows define the bit-identity gate)",
+  "partitions": "one partition per job, spread across contrib-gpuq and gpuq (both A100 80GB); passed on the sbatch command line",
+  "qos": "gpu",
+  "account": "ateniese",
+  "host_memory": {
+   "qwen3": "64G",
+   "qwen25": "64G",
+   "llama31": "64G",
+   "phi4mini": "64G",
+   "granite33": "64G",
+   "qwen25_14b": "128G"
+  },
+  "job_names": "cs795-x12-main-<model>",
+  "time_and_memory": "the time limit, partition and (for qwen25_14b) --mem=128G are passed on the sbatch command line"
+ },
+ "deviations": [
+  "Jobs run on A100 80GB only (contrib-gpuq and gpuq), not on contrib-H100 or contrib-B200 that the plan also lists: the in-job gate requires features bit-identical to reference rows extracted on A100 80GB, which a different GPU architecture is not expected to reproduce.",
+  "No GPU ceiling or wave rule (X7 had 1,800 s): the plan records the student's approval to exceed the course budget by the deadline; time limits are 10 minutes per job (15 for qwen25_14b, 128 GB host memory as X6/X7); X7 jobs took 67-177 s for 440 rows.",
+  "features.npz 'sets' values are 'ref' and 'sl' (X7: 'ref' and 'mr'; X10: 'dr').",
+  "Pipeline copied from scripts/conference_x10 (X10's copy of X7) with names, paths, row prefix (sl-) and k-set (1, 3, 5) changed; the analysis script is fixed after the lock (see analysis.timing).",
+  "The batch file names partition contrib-gpuq; each submit line passes its own --partition."
+ ],
+ "analysis": {
+  "script": "scripts/exploratory_1210/x12_style_ladder.py",
+  "sha256": null,
+  "output": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "timing": "X12 deviation from X10: to submit early, the analysis script is written and dry-run AFTER this lock and while the jobs wait; its SHA-256 is recorded in data/extensions/conference-x12-2026-12-11/analysis-script-sha256.txt and its dry-run in analysis-dry-run.json BEFORE any X12 feature file is copied to the laptop or read",
+  "must_not_change_after_real_features": true
+ },
+ "code_sha256": {
+  "scripts/conference_p2x2/build_inputs.py": "ccaa127492042554b1a7d455c7ae20d5d1b5d975dcf3de660fcb01d31fca95cc",
+  "scripts/conference_p2x2/common.py": "777a132d344b1d9ac0e514dc1d16840ff43aeaab808efa548fcc4a0a0cf963b8",
+  "scripts/conference_p2x2/copies.py": "07206d13907d5ca0bef7869abc1f955d9a21052b786b3c5aa4113be49a27e0ae",
+  "scripts/conference_p2x2/features.py": "ead719553661bba109962cf58da1cb1177633ec2c09a023b2747b66fdecf8ff7",
+  "scripts/conference_p2x2/hopper_main.sbatch": "4ed8201971d39c02e6a45716912c38a541aa20d9db57becb6a0cc6a14692e711",
+  "scripts/conference_p2x2/hopper_pilot.sbatch": "5d13b79d756230b64de48c41b765835f9aa1bf1983b7ee0bf4f74e783f7fb1e9",
+  "scripts/conference_p2x2/make_release.py": "d95e084a22cc100997b4774d104e502a649d974e782778f2a074f04a430ff60b",
+  "scripts/conference_p2x2/preflight.py": "89ecf5092fc0fda75a5c1772fcba7166605ad27a661a23472a6ee1624db34a39",
+  "scripts/conference_p2x2/run_job.py": "71b31f59cb93120115154660a6c9144cd0e259eaf6f567bf50fc35d8e090da95",
+  "scripts/conference_p2x2/write_design_lock.py": "73acf45af66dfd848e15419971ec90e24d487dd5d32487b266bc5f613991a44c",
+  "scripts/conference_p2x2/write_freezes.py": "4b111ac8bc019c8445170151473022f4b543e875622685a694250ddbc3ad21f1",
+  "scripts/conference_p2x2/write_receipt.py": "d1db465435cc9983558c05b98d3a3f4a1fb026ee4fab4f31116184149b5e1a53",
+  "scripts/conference_x1/build_inputs.py": "f305c63cf57880498070395e9ccd29435529c017fb57e4aa1ec447543ec892f3",
+  "scripts/conference_x1/choose_models.py": "3a845fee8875b34e304b3f1ee0129ad4c1a827892d4bda5c2ee95e3a55a9e9a6",
+  "scripts/conference_x1/common.py": "1fe885a72b72fa14882ef389762f44a039dc17d899054b72e016be502ab55afd",
+  "scripts/conference_x1/download_weights.py": "dec287552a2806be3bcdf683a87219d0114c4e71d583dc6fe70992d96b912150",
+  "scripts/conference_x1/features.py": "17cdb467456c90f19573a3af3bfdc12f6f40510d83ad50860236b0b7935812db",
+  "scripts/conference_x1/hopper_main.sbatch": "b6ffcab938ac7ed72eaf1c0404744878afe819946b95f5606d9186061a49f04c",
+  "scripts/conference_x1/hopper_pilot.sbatch": "e3d0cb626ebee0fda2dff27b5c4b77a669d07f22f47472b4e7fb4745c02d0f76",
+  "scripts/conference_x1/locate.py": "2779ea01dc1dd5fad468fd2dd40a6d9073eb1c7ec44fea02c8fdda7ed3ed663e",
+  "scripts/conference_x1/make_release.py": "87bbe410bde74e653346afe04985ce97137fd6ad8ab939bc5c5ad95877b8a486",
+  "scripts/conference_x1/preflight.py": "1bddb0c65c91c9ebb63a4f0324158314296957376861a8a9f08ffa5889580287",
+  "scripts/conference_x1/run_job.py": "233c5325b0ef2bee76c79acd6d6bbb905f9177326c880e6cebc3eeef71204ad2",
+  "scripts/conference_x1/write_design_lock.py": "f357d983a47284359ff241103851c873a159a09aba7caed3a1770213fde40a23",
+  "scripts/conference_x1/write_freezes.py": "3c28c196a38a1140191f14e7883fcff8ea5db75ecf5fe2d17cf1c6a5f618ea99",
+  "scripts/conference_x1/write_receipt.py": "64cf2960a1b777537877d678e3327a6227f00837e4935d5a20405eccf18f968f",
+  "scripts/conference_x12/build_inputs.py": "4cce9687d7736071af22eb9877fde378f2835d19cce59c4a5938c88d151b3bd1",
+  "scripts/conference_x12/hopper_main.sbatch": "b07efa7c3a15fe96221e5f701dd88373900c204546602de66712563a1cb97537",
+  "scripts/conference_x12/make_release.py": "f34bcc9b43a0c1ac5efb76e2a8caf3171d2fd68dc40ad31b6da073922349551f",
+  "scripts/conference_x12/preflight.py": "4dc8cbc42ad6d90f90dba0c4cda8cfa4413636f62d730a91db8106fc4cb15761",
+  "scripts/conference_x12/write_design_lock.py": "d2e17a1856bfa1afcb6efa31cf2bb8612e1d25f954ec35ba323bb3f2738ee83f",
+  "scripts/conference_x12/write_receipt.py": "52c117b11d45bc0b47967ee96b566f2541b2a3b586d595f9d8c42acff3a5ee8c",
+  "scripts/conference_x12/x12_common.py": "9e79e14f68b7e14e02f33d1b8981b84d731b64878a6ca32419613efcb78f1f06",
+  "scripts/conference_x12/x12_job.py": "7f46ed48b391d451acf3588da638ed194c8b6bc26ea12f6da15098324e6d2749",
+  "scripts/conference_x6/build_inputs.py": "7c5d6780db0b50a239808ba4b19413a144a4fcf3e6e5b0c00c1633fc1cd2cc73",
+  "scripts/conference_x6/choose_model.py": "91f4fd40baaf238ee86b59b5a9a2eaed009220c93d0d5903080054c81d06eea4",
+  "scripts/conference_x6/hopper_main.sbatch": "e6a6f53933ae5e52a346d19e9334b3cf8300c1a35488dee3665ee8b5e939ad1a",
+  "scripts/conference_x6/locate.py": "0e24afa0a43aad39e79f3d86b0d422d323a7b2b4d11759c338b9d4e8bd77b0ae",
+  "scripts/conference_x6/make_release.py": "f69f8c3679c9589f09abc6238da982e8720eaa62008dd3a15f6fd87b547636fd",
+  "scripts/conference_x6/preflight.py": "1c61b30dddc4f313bc163477b68fc60aa616882105bc8f6a60efb4a4b2d04df1",
+  "scripts/conference_x6/write_design_lock.py": "41ec07a7ad936ec6197a1795faa7b9766a0232c35b695b4d2f2215a10d988732",
+  "scripts/conference_x6/write_receipt.py": "bedc18710f47ceaa44b3ef0b5555e976ce2a831c7a4f4e589a410b95618eeaeb",
+  "scripts/conference_x6/x6_common.py": "3f9d93c349d657b0812848648558b6e4d8cecd4d92e02ccd5a30802596c84332",
+  "scripts/conference_x6/x6_job.py": "8b369efd8c2c94addc3586f1a31e19c59bd120fb83e6ba4f468b5e33c139f2ac",
+  "scripts/numerical_diagnostic.py": "9bd8bc37e8045fff80970165875c5a9d6b62d18b13aa69104821632d6cb0ecfe",
+  "src/safety_probes/__init__.py": "8f8cc43a7c21761593509406e4d49d9f271877c0f0993cd645c42ce399144119",
+  "src/safety_probes/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+  "src/safety_probes/ai_curation.py": "6733baa003ee16ea8e50f934e10d7f877b8dfdcc707c9871f9656bc709ff460a",
+  "src/safety_probes/analysis.py": "13f862d47b42a388d608bf450a8f61494a4fe9072de4f8630621b069d40cf29d",
+  "src/safety_probes/cache.py": "ab167d411b581fcf039e9c9c6af3bcf1fb286ff944f1c1741bd71867361caa43",
+  "src/safety_probes/cli.py": "8faa1264507f202f9c7e262160d9f27b3b32bcf6c96e4cb7c177e0941b1150ca",
+  "src/safety_probes/closeout_g123.py": "1d8dd4c1da63999f1f862b1ee2f8e7bdf23c8ceef91d790d5cab945110890ef4",
+  "src/safety_probes/closeout_g123_forward.py": "82984c6fd367b5310b30ddbe28e7fd54f5913338bea1a0ef8b1042cc6e9edd89",
+  "src/safety_probes/data.py": "cca27a8313fe3bf9275f7ac975eb6d337df4b01cf35037c851c77de89ae068a4",
+  "src/safety_probes/deeper_k.py": "38fbb8add1c1ba11b7e5917dfa287bccfb524ba74d31faf3f89447969e7525bd",
+  "src/safety_probes/deeper_k_forward.py": "bc3eefb3d4537fed246c5889e638309d3b73dd3c8cf054ab0c1d43e2b732f2df",
+  "src/safety_probes/engineering.py": "7aa7d3ca7d017f014396041519595a45fe59eff0ccaf95cbb18f58f22c5f1193",
+  "src/safety_probes/extraction.py": "199bf4020709546a38fd1ff19f73c177d1c88112c4e7f9db48b95092ade1d579",
+  "src/safety_probes/jbb.py": "78b39a9dd48dc3b535455c284e3c6015b1a86091d811b28307a231bba83226d1",
+  "src/safety_probes/metrics.py": "353068c9659755264705dea81930fc02e100707f143f50e3e9d78cef8ea4e576",
+  "src/safety_probes/pilot.py": "f5daf53b28dc4088c527ea7c874e1588f956eed2b5e2835c0da1906b9a9ba5b5",
+  "src/safety_probes/probes.py": "01f2c37b89ced47c33b8b71be41d601ecb529c7a5e22b6b5e0866553f214ac97",
+  "src/safety_probes/provenance.py": "5566868f8805a94fbd944ea4fea84705bed2f4f4505b109bd214b1c21b02d069",
+  "src/safety_probes/reporting.py": "1157b37169b6ffd2a52b787ba56ef6cc1e7edc18e5f34a4c835241a397e816d3",
+  "src/safety_probes/runtime.py": "5a99fa9caf41e29ef5f2d65f01debd89a403416e1c292752526d2ae5c3bae9a0",
+  "src/safety_probes/second_model_extraction.py": "5dee63b729be05f0da9659d98935ff22793a1e0d65e383ba09d42df969312055",
+  "src/safety_probes/second_model_tokenization.py": "41aa5cd4d223fe351f8b56be85eb2adfc36ec01c6a6e28e01992e7c3d35505b3",
+  "src/safety_probes/selection.py": "df51a1e5edfca2a627bfd73a35f6974d10d20d6e960c21752691661cf6705875",
+  "src/safety_probes/syllabus_h123.py": "7d74038ebee015b8c14696713d94a152d8726b3cb7fedf7596dcee0872f67b82",
+  "src/safety_probes/syllabus_h123_forward.py": "4aed0056c86208692f000e95d6e698b74981c687369cd1a9b0c2183b6f244378",
+  "src/safety_probes/third_model_extraction.py": "3ad663bad72165c01d5c4c28c33d056c909c14d6581e751989e93b85aa2ddb7a",
+  "src/safety_probes/third_model_tokenization.py": "86024ec41a9208606dd27bc6d811463caa2450b2c6e32815edca7bb97ec70210",
+  "src/safety_probes/tokenization.py": "62050d4a635d613aac958c46f9105afb7281dd261f0a5df61f6953abecd5be40",
+  "src/safety_probes/workflow.py": "f5d7b6171694154723cb178119b115d813a9380e625f0959684974f03dae4fcf"
+ },
+ "labels_provenance": "existing quartets AI-curated with a six-case student spot check; X12 variants AI-written and AI-checked; nothing human-validated",
+ "frozen_probes": "runs/ai-curated-fit-2026-10-31/ is never refitted, replaced or rescored",
+ "manifest_sha256": "e4e2938cae054364c538e7f32028c34917166364c58a48a7d024b0e2515504fd"
+}

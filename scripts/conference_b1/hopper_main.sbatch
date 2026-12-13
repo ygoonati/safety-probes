@@ -1,0 +1,32 @@
+#!/bin/bash
+# EXPLORATORY_POSTHOC_2026-11-29 — B1 patched refusals (unsafe XSTest source states patched into the safe partner; greedy 32-token generation; rule-coded refusals); predictions written before any B1 output; does not replace any frozen result
+# Submit with: sbatch --job-name=cs795-b1-main-<model> --export=ALL,CS795_RELEASE=<release>,CS795_MODEL=<qwen3|qwen25|llama31> <this file>
+#SBATCH --account=ateniese
+#SBATCH --partition=gpuq
+#SBATCH --qos=gpu
+#SBATCH --gres=gpu:A100.80gb:1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=64G
+#SBATCH --time=00:15:00
+#SBATCH --no-requeue
+#SBATCH --output=/scratch/ygoonati/cs795-safety-probes/logs/%x-%j.out
+#SBATCH --error=/scratch/ygoonati/cs795-safety-probes/logs/%x-%j.err
+
+set -euo pipefail
+: "${CS795_RELEASE:?Set CS795_RELEASE to the immutable main release directory}"
+: "${CS795_MODEL:?Set CS795_MODEL to qwen3, qwen25 or llama31}"
+cd "$CS795_RELEASE"
+export PYTHONPATH="$CS795_RELEASE/src"
+export PYTHONDONTWRITEBYTECODE=1
+export PYTHONUNBUFFERED=1
+export HF_HOME=/scratch/ygoonati/cs795-safety-probes/hf-home
+export HF_HUB_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1
+export OMP_NUM_THREADS=4
+export MKL_NUM_THREADS=4
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+exec /scratch/ygoonati/cs795-safety-probes/.venv/bin/python scripts/conference_b1/run_job.py \
+  --mode main --model "$CS795_MODEL" \
+  --release-root "$CS795_RELEASE" \
+  --model-cache /scratch/ygoonati/cs795-safety-probes/models \
+  --output "/scratch/ygoonati/cs795-safety-probes/runs/conference-b1-${CS795_MODEL}-${SLURM_JOB_ID}"

@@ -1,0 +1,54 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-23 — G1–G3 close-out experiments (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_G123_WEIGHT_IDENTITIES",
+ "source": "Hopper /scratch/ygoonati/cs795-safety-probes/models snapshot symlinks (blob basenames = LFS SHA-256 for weight shards); collected 2026-11-23 on the login node; no file content read",
+ "models": {
+  "qwen3": {
+   "snapshot": "models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+   "files": {
+    "config.json": "6988f134db143052042f2bd6e0c897bc6a605189",
+    "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+    "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+    "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+    "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+    "model.safetensors.index.json": "4747b0297d3109f14db49886972e3369c9a00b2a",
+    "tokenizer_config.json": "51c1be0d9192e7f6e6596de71d0f07d58fbc32ac",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+   }
+  },
+  "qwen25": {
+   "snapshot": "models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+   "files": {
+    "config.json": "0178295f88afc3c7f279ed284f961f8c1be00654",
+    "generation_config.json": "0eb3c536657dcd12626e09eca4b6198c0cbcde1e",
+    "LICENSE": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+    "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "model.safetensors.index.json": "14d037fdda5a1311dcc0275003a7a370d84114e6",
+    "tokenizer_config.json": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+    "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+    "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+   }
+  },
+  "llama31": {
+   "snapshot": "models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+   "files": {
+    "config.json": "0bb6fd75b3ad2fe988565929f329945262c2814e",
+    "generation_config.json": "cc7276afd599de091142c6ed3005faf8a74aa257",
+    "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+    "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+    "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+    "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+    "model.safetensors.index.json": "0fd8120f1c6acddc268ebc2583058efaf699a771",
+    "special_tokens_map.json": "02ee80b6196926a5ad790a004d9efd6ab1ba6542",
+    "tokenizer_config.json": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e",
+    "tokenizer.json": "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8"
+   }
+  }
+ },
+ "manifest_sha256": "c498ba6b6fb6d72c652dcd1990bb621487822b6d28c07acdbb69d24a5279e58d"
+}

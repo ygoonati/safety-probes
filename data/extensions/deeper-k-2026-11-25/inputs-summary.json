@@ -1,0 +1,18 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-25 — K1–K5 deeper follow-ups (K1 generates short replies; K2–K5 hooked forward passes); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_K_INPUTS",
+ "stage": "INPUTS_FROM_FIXED_SEEDS_AND_EXISTING_FILES",
+ "created_at_utc": "2026-11-25T16:32:13.830450+00:00",
+ "design_lock_manifest_sha256": "4e8d4502a3b157db5e9c2f896f918780c13e40e3c9d3eb883a5efa2b9af8fc44",
+ "files": {
+  "random-qwen3.npz": "dad2e4ca2dbdca4865b21fe196ad837193dada2761c32f430e6a08d986304988",
+  "random-qwen25.npz": "1f0c652195e41da6a16ea1fb74052b7ebb685f8b2f17ba66503f619e34122b41",
+  "random-llama31.npz": "0a15e9af4a6881f38c7455bdffc7f406b35073ea3094823148da29c56ad96d05",
+  "g1-reference.npz": "548ecbc8e743a3176ab25fc9ab932502e95bf61b8d591d1c8a034a27f136e2ab"
+ },
+ "g1_reference_source": {
+  "path": "data/extensions/syllabus-h123-2026-11-24/g1-reference.npz",
+  "sha256": "548ecbc8e743a3176ab25fc9ab932502e95bf61b8d591d1c8a034a27f136e2ab"
+ },
+ "manifest_sha256": "368a552e72cb0aa792f4dba3314a2f4f6676e211528e0bdb217fb5f068523236"
+}

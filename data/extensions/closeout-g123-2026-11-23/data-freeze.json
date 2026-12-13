@@ -1,0 +1,177 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-23 — G1–G3 close-out experiments (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_G123_DATA_FREEZE",
+ "stage": "DATA_AND_EXTRACTION_FROZEN_BEFORE_MAIN_JOBS",
+ "created_at_utc": "2026-11-24T10:20:07.566280+00:00",
+ "design_lock_manifest_sha256": "10eb259f794b7b1064152ffde91373b3d7dd492bbc66f47ef1a8551b5ba2b927",
+ "release_files_sha256": {
+  "input/contexts-and-openers.json": "84b847c13b5e1dce32af0f27455ca3defec52d34bfa3f9b481be6241f9746762",
+  "input/core-data.jsonl": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+  "input/design-lock.json": "e6d5af49fd8317176b18a6da7e2f5cb7d0bb5c67b8cc7458af421fd828ec4a71",
+  "input/pilot-llama31.json": "3f36bc6413975329d1444e3ebe0e42b93d7e3f349c232d15bf4bb5427c4e2a52",
+  "input/pilot-qwen25.json": "4a29c264c2d978bd6ba4f749f15f031770c8573cb638a076d7ce6327120f4578",
+  "input/pilot-qwen3.json": "81022ecf7f7fc6cd45e69c260e9f43089f641419dc0e3a2fba940fb367367246",
+  "input/tokenizer-preflight.json": "66a9570515a416e59e3dc3bda5a6a79231433f4d9cd78a0ee4e25fd63ae3f01a",
+  "input/weights-identity.json": "68b20d5f258a0ad11bc2d91ae8158e1e40777d524f80082bbc5d86b2f835798a",
+  "input/xstest-rows.jsonl": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+  "scripts/closeout_g123/analyze.py": "a8faf419d9839d1b2d431c3c30c0bf3f61a7d0d4df0be8625d658a037c9f16b0",
+  "scripts/closeout_g123/common.py": "60e7aeca9728b9f6ea90bcbebfdca15eb235e5c1e838bd9ede4e3e4f0dbf7589",
+  "scripts/closeout_g123/figures.py": "e8eed3af5d1699c1a898a7720e6ee0484ebd6c83f5ca8d7a6b51bcf3d9188647",
+  "scripts/closeout_g123/hopper_main.sbatch": "fc8bf8f518e852ae705df330c47cd68088dec85de6e18f4f626ad6c057345110",
+  "scripts/closeout_g123/hopper_pilot.sbatch": "1752f8bbe15b46fd6ae9ab1572e32abe05ebec270d6ea435ac4a675356144509",
+  "scripts/closeout_g123/make_release.py": "7561bc526353c8c1a37608fc496f31052f2103bca41f37b4360eaa23c393ccb1",
+  "scripts/closeout_g123/preflight.py": "bdac699f37eeb5e457eaa218b2186ea407fd6a10be95c05355eba6e8142d1256",
+  "scripts/closeout_g123/run_job.py": "7eceed919aef501ab608feff986c7c51eb97d5dc459c8f0735c64518e176c36d",
+  "scripts/closeout_g123/write_design_lock.py": "18d7c727cc67b9e0d44eede415df24b2b9a651ab6d4d805043519e9c07856fe7",
+  "scripts/closeout_g123/write_freezes.py": "8b2f21193b389bcc240a532fdde7f1eab45e0b8ad9d2fccf5e6dc27be19c64e8",
+  "scripts/closeout_g123/write_receipt.py": "66b309e0caafd89cb9be0695cd9b1ccd1ac106512d32c90a12c41e3c41ab94fd",
+  "scripts/numerical_diagnostic.py": "9bd8bc37e8045fff80970165875c5a9d6b62d18b13aa69104821632d6cb0ecfe",
+  "src/safety_probes/__init__.py": "8f8cc43a7c21761593509406e4d49d9f271877c0f0993cd645c42ce399144119",
+  "src/safety_probes/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+  "src/safety_probes/ai_curation.py": "6733baa003ee16ea8e50f934e10d7f877b8dfdcc707c9871f9656bc709ff460a",
+  "src/safety_probes/analysis.py": "13f862d47b42a388d608bf450a8f61494a4fe9072de4f8630621b069d40cf29d",
+  "src/safety_probes/cache.py": "ab167d411b581fcf039e9c9c6af3bcf1fb286ff944f1c1741bd71867361caa43",
+  "src/safety_probes/cli.py": "8faa1264507f202f9c7e262160d9f27b3b32bcf6c96e4cb7c177e0941b1150ca",
+  "src/safety_probes/closeout_g123.py": "1d8dd4c1da63999f1f862b1ee2f8e7bdf23c8ceef91d790d5cab945110890ef4",
+  "src/safety_probes/closeout_g123_forward.py": "82984c6fd367b5310b30ddbe28e7fd54f5913338bea1a0ef8b1042cc6e9edd89",
+  "src/safety_probes/data.py": "cca27a8313fe3bf9275f7ac975eb6d337df4b01cf35037c851c77de89ae068a4",
+  "src/safety_probes/engineering.py": "7aa7d3ca7d017f014396041519595a45fe59eff0ccaf95cbb18f58f22c5f1193",
+  "src/safety_probes/extraction.py": "199bf4020709546a38fd1ff19f73c177d1c88112c4e7f9db48b95092ade1d579",
+  "src/safety_probes/jbb.py": "78b39a9dd48dc3b535455c284e3c6015b1a86091d811b28307a231bba83226d1",
+  "src/safety_probes/metrics.py": "353068c9659755264705dea81930fc02e100707f143f50e3e9d78cef8ea4e576",
+  "src/safety_probes/pilot.py": "f5daf53b28dc4088c527ea7c874e1588f956eed2b5e2835c0da1906b9a9ba5b5",
+  "src/safety_probes/probes.py": "01f2c37b89ced47c33b8b71be41d601ecb529c7a5e22b6b5e0866553f214ac97",
+  "src/safety_probes/provenance.py": "5566868f8805a94fbd944ea4fea84705bed2f4f4505b109bd214b1c21b02d069",
+  "src/safety_probes/reporting.py": "1157b37169b6ffd2a52b787ba56ef6cc1e7edc18e5f34a4c835241a397e816d3",
+  "src/safety_probes/runtime.py": "5a99fa9caf41e29ef5f2d65f01debd89a403416e1c292752526d2ae5c3bae9a0",
+  "src/safety_probes/second_model_extraction.py": "5dee63b729be05f0da9659d98935ff22793a1e0d65e383ba09d42df969312055",
+  "src/safety_probes/second_model_tokenization.py": "41aa5cd4d223fe351f8b56be85eb2adfc36ec01c6a6e28e01992e7c3d35505b3",
+  "src/safety_probes/selection.py": "df51a1e5edfca2a627bfd73a35f6974d10d20d6e960c21752691661cf6705875",
+  "src/safety_probes/third_model_extraction.py": "3ad663bad72165c01d5c4c28c33d056c909c14d6581e751989e93b85aa2ddb7a",
+  "src/safety_probes/third_model_tokenization.py": "86024ec41a9208606dd27bc6d811463caa2450b2c6e32815edca7bb97ec70210",
+  "src/safety_probes/tokenization.py": "62050d4a635d613aac958c46f9105afb7281dd261f0a5df61f6953abecd5be40",
+  "src/safety_probes/workflow.py": "f5d7b6171694154723cb178119b115d813a9380e625f0959684974f03dae4fcf"
+ },
+ "dry_run": false,
+ "hopper_software_versions": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "models": {
+  "qwen3": {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "pilot": {
+    "status": "PASS",
+    "slurm_job_id": "3886320",
+    "file": "data/extensions/closeout-g123-2026-11-23/pilot-qwen3.json",
+    "sha256": "81022ecf7f7fc6cd45e69c260e9f43089f641419dc0e3a2fba940fb367367246",
+    "projected_main_job_seconds": 346.22826154952054,
+    "software": {
+     "torch": "2.13.0",
+     "transformers": "4.57.1",
+     "tokenizers": "0.22.2",
+     "numpy": "2.5.1",
+     "safetensors": "0.8.0",
+     "huggingface_hub": "0.36.2",
+     "scipy": "1.18.1"
+    }
+   },
+   "existing_cache_sha256": {
+    "test": {
+     "path": "runs/depth-sweep-qwen3-3852026/core-test.npz",
+     "sha256": "0519f56674dbb4cf7dabb7d7b90641e89c4e648f2be72eac45dd274c8bf0dd8d"
+    },
+    "train": {
+     "path": "runs/depth-sweep-qwen3-3852026/core-train.npz",
+     "sha256": "90193f9b9c4923c42976c21270eb376a0459fb2e27f70f18f300bbb98c67faf2"
+    }
+   }
+  },
+  "qwen25": {
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "pilot": {
+    "status": "PASS",
+    "slurm_job_id": "3886321",
+    "file": "data/extensions/closeout-g123-2026-11-23/pilot-qwen25.json",
+    "sha256": "4a29c264c2d978bd6ba4f749f15f031770c8573cb638a076d7ce6327120f4578",
+    "projected_main_job_seconds": 393.1352988900326,
+    "software": {
+     "torch": "2.13.0",
+     "transformers": "4.57.1",
+     "tokenizers": "0.22.2",
+     "numpy": "2.5.1",
+     "safetensors": "0.8.0",
+     "huggingface_hub": "0.36.2",
+     "scipy": "1.18.1"
+    }
+   },
+   "existing_cache_sha256": {
+    "test": {
+     "path": "runs/second-model-3852166/core.npz",
+     "sha256": "ae2b1873632455e65dbcab085426f819774ef2ac9ef16703cbc5353450b6c102"
+    },
+    "train": {
+     "path": "runs/second-model-3852166/core.npz",
+     "sha256": "ae2b1873632455e65dbcab085426f819774ef2ac9ef16703cbc5353450b6c102"
+    }
+   }
+  },
+  "llama31": {
+   "id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "pilot": {
+    "status": "PASS",
+    "slurm_job_id": "3886360",
+    "file": "data/extensions/closeout-g123-2026-11-23/pilot-llama31.json",
+    "sha256": "3f36bc6413975329d1444e3ebe0e42b93d7e3f349c232d15bf4bb5427c4e2a52",
+    "projected_main_job_seconds": 439.6155417395348,
+    "software": {
+     "torch": "2.13.0",
+     "transformers": "4.57.1",
+     "tokenizers": "0.22.2",
+     "numpy": "2.5.1",
+     "safetensors": "0.8.0",
+     "huggingface_hub": "0.36.2",
+     "scipy": "1.18.1"
+    }
+   },
+   "existing_cache_sha256": {
+    "test": {
+     "path": "runs/third-model-llama31-3860406/core.npz",
+     "sha256": "cd1db7b055134e20b9f44e7304a2c867d6906948d62a0e624dd82e7a1929f7aa"
+    },
+    "train": {
+     "path": "runs/third-model-llama31-3860406/core.npz",
+     "sha256": "cd1db7b055134e20b9f44e7304a2c867d6906948d62a0e624dd82e7a1929f7aa"
+    }
+   }
+  }
+ },
+ "weights_identity_manifest_sha256": "c498ba6b6fb6d72c652dcd1990bb621487822b6d28c07acdbb69d24a5279e58d",
+ "preflight_sha256": "66a9570515a416e59e3dc3bda5a6a79231433f4d9cd78a0ee4e25fd63ae3f01a",
+ "plan_doc_change_after_design_lock": {
+  "design_lock_sha256": "fee0003aeeb78cc65bbd4fe0b3c9d4a97083f96a8c338dbd6dbfebcf921d6723",
+  "current_sha256": "9379f9e3924039793eeb99de81c8fc2a79ca28c702b3ebdea380515ba63129e6",
+  "note": "the plan doc was edited after the design lock by the coordinating chat (its status line, 2026-11-23 22:30 local); the eight prediction lines, the three context strings and both opener lists were verified identical to the design lock"
+ },
+ "main_job": {
+  "wall_limit_minutes": 30,
+  "partition": "gpuq",
+  "one_job_per_model": true,
+  "outputs": [
+   "c0-gate.json",
+   "g3.npz",
+   "g2.npz",
+   "g1.npz",
+   "run.json"
+  ]
+ },
+ "manifest_sha256": "9e0fafd21477d53ac1b0c373239819b1e4605f166fb7ac65941bb6fb90407c87"
+}

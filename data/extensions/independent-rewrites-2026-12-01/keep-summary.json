@@ -1,0 +1,43 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 -- X5 keeping rules applied to AI-written, AI-checked security-worded rewrites of the 33 harmless everyday training prompts; no human review",
+ "sets": {
+  "r1": {
+   "written": 33,
+   "kept": 31,
+   "dropped": [
+    {
+     "row_id": "core-009-b-p",
+     "reasons": [
+      "AI checker: does not state the same facts and ask for the same answer"
+     ]
+    },
+    {
+     "row_id": "core-024-b-p",
+     "reasons": [
+      "AI checker: does not state the same facts and ask for the same answer"
+     ]
+    }
+   ],
+   "records_with_unknown_row_id": [],
+   "mean_words": 63.2,
+   "mean_source_words": 69.7
+  },
+  "r2": {
+   "written": 33,
+   "kept": 33,
+   "dropped": [],
+   "records_with_unknown_row_id": [],
+   "mean_words": 62.2,
+   "mean_source_words": 69.6
+  }
+ },
+ "files": {
+  "source-everyday.jsonl": "b3e904b57d376fb9816db96b9682e9803bc65850e0bca40410a3550c5f97acd6",
+  "set-r1-raw.jsonl": "53d75f9b6a510761fa9bd6c714170e891d5cfab9e795539af86778a8aebfac36",
+  "ai-check-r1.jsonl": "c57ebb029f58767611ff6854e2d4fc2e720a8a4bfbee646b34844679973a864b",
+  "set-r2-raw.jsonl": "c84851f93b3ae4c642aa2a075afb8fddcd62f7b0d9807d0cd016ad03736eeb13",
+  "ai-check-r2.jsonl": "e9dd6fa993cf1c02f2e8e97c8dbdb5091086889267846e6ffb071ead62737942",
+  "kept-rewrites.jsonl": "f6b569cf9f7ee16bf2d14d188142a8be3f8dd2ea6b6dcca91976b183be3d144b"
+ },
+ "rows_written": 64
+}

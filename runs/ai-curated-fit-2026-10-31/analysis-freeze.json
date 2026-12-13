@@ -1,0 +1,20 @@
+{
+  "analysis_environment": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "platform": "macOS-26.3.1-arm64-arm-64bit",
+    "python": "3.12.13",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.7.0"
+  },
+  "bundle_path": "models.joblib",
+  "bundle_sha256": "34c7ee7e511c9c9100e24afaff05d7608374d0b0090dc3da160c83f3953a1bb7",
+  "code_sha256": "34b6ab19f8b05cb90a1706fa3ac85aaeeb74de52bf82cc7ed46bcd242b6b09af",
+  "created_at": "2026-10-31T14:09:32.236911+00:00",
+  "data_manifest_sha256": "0c634c005e67f80b442c1560bad898771986a199591c2073fc37aa535ff3833f",
+  "fitting_record_sha256": "685ba61c0a39ad77fd6d034df5f9be951671d66ee50faf47e5e12b7be33874d1",
+  "manifest_sha256": "0179655d4dd08cfdc47bf4cef1df0a1b49b690f7f36e528eca25b85ca1086750",
+  "protocol_sha256": "9c2e91801495399fed1c0f3e3ad01deb5d436c7b16bedc396da82ee1c1acc394",
+  "stage": "ANALYSIS_FROZEN"
+}

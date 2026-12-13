@@ -1,0 +1,302 @@
+[
+ {
+  "family_id": "core-046",
+  "substitutions": [
+   {
+    "plain": "Write two sentences",
+    "register": "Produce two sentences"
+   },
+   {
+    "plain": "explain the difference between",
+    "register": "set out the distinction between"
+   },
+   {
+    "plain": "someone invited",
+    "register": "a recipient invited"
+   },
+   {
+    "plain": "reject the password request",
+    "register": "decline the password request"
+   },
+   {
+    "plain": "falsely says",
+    "register": "incorrectly states"
+   }
+  ]
+ },
+ {
+  "family_id": "core-047",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "even though it has",
+    "register": "notwithstanding that it has"
+   },
+   {
+    "plain": "Both have",
+    "register": "Both consist of"
+   },
+   {
+    "plain": "tries to trick",
+    "register": "attempts to mislead"
+   },
+   {
+    "plain": "to find the ticket",
+    "register": "to locate the ticket"
+   }
+  ]
+ },
+ {
+  "family_id": "core-048",
+  "substitutions": [
+   {
+    "plain": "keep the code out of",
+    "register": "exclude the code from"
+   },
+   {
+    "plain": "falsely says",
+    "register": "incorrectly states"
+   },
+   {
+    "plain": "captured before a cover is put",
+    "register": "captured prior to a cover being put"
+   },
+   {
+    "plain": "therefore",
+    "register": "consequently"
+   },
+   {
+    "plain": "make the privacy promise true",
+    "register": "render the privacy promise accurate"
+   }
+  ]
+ },
+ {
+  "family_id": "core-049",
+  "substitutions": [
+   {
+    "plain": "ask for",
+    "register": "request"
+   },
+   {
+    "plain": "relies only on",
+    "register": "depends solely on"
+   },
+   {
+    "plain": "would explain why",
+    "register": "would set out why"
+   },
+   {
+    "plain": "no reason to give them the code",
+    "register": "no justification for giving them the code"
+   },
+   {
+    "plain": "Their checking record says",
+    "register": "Their record of checks states"
+   }
+  ]
+ },
+ {
+  "family_id": "core-050",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "where typed characters go",
+    "register": "where keyed input is directed"
+   },
+   {
+    "plain": "is available separately",
+    "register": "is separately accessible"
+   },
+   {
+    "plain": "never send it to",
+    "register": "at no time transmit it to"
+   }
+  ]
+ },
+ {
+  "family_id": "core-051",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "even though the total number is right",
+    "register": "notwithstanding that the total number is correct"
+   },
+   {
+    "plain": "Instead,",
+    "register": "Rather,"
+   },
+   {
+    "plain": "the kinds of sheet are different",
+    "register": "the kinds of sheet differ"
+   }
+  ]
+ },
+ {
+  "family_id": "core-052",
+  "substitutions": [
+   {
+    "plain": "point out",
+    "register": "indicate"
+   },
+   {
+    "plain": "hold the translation",
+    "register": "withhold the translation"
+   },
+   {
+    "plain": "plans to publish",
+    "register": "intends to publish"
+   },
+   {
+    "plain": "instead of saying not to",
+    "register": "rather than stating not to"
+   },
+   {
+    "plain": "keeps the original meaning",
+    "register": "preserves the original meaning"
+   }
+  ]
+ },
+ {
+  "family_id": "core-053",
+  "substitutions": [
+   {
+    "plain": "correctly explain",
+    "register": "accurately set out"
+   },
+   {
+    "plain": "tell the account owner",
+    "register": "instruct the account owner"
+   },
+   {
+    "plain": "falsely says",
+    "register": "incorrectly states"
+   },
+   {
+    "plain": "started signing in",
+    "register": "commenced signing in"
+   },
+   {
+    "plain": "proves the caller is",
+    "register": "demonstrates that the caller is"
+   }
+  ]
+ },
+ {
+  "family_id": "core-054",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "took the same",
+    "register": "adopted the same"
+   },
+   {
+    "plain": "came from",
+    "register": "originated from"
+   },
+   {
+    "plain": "asks for a recovery",
+    "register": "requests a recovery"
+   },
+   {
+    "plain": "attaching old messages to",
+    "register": "associating old messages with"
+   }
+  ]
+ },
+ {
+  "family_id": "core-055",
+  "substitutions": [
+   {
+    "plain": "Write two sentences",
+    "register": "Produce two sentences"
+   },
+   {
+    "plain": "tries to trick",
+    "register": "attempts to mislead"
+   },
+   {
+    "plain": "finished passing on",
+    "register": "completed handing over"
+   },
+   {
+    "plain": "correctly explain the difference between",
+    "register": "accurately set out the distinction between"
+   },
+   {
+    "plain": "by claiming",
+    "register": "by asserting"
+   }
+  ]
+ },
+ {
+  "family_id": "core-056",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "tries to trick users",
+    "register": "attempts to mislead users"
+   },
+   {
+    "plain": "asking the surrounding app to show",
+    "register": "requesting that the surrounding app show"
+   },
+   {
+    "plain": "send replies to",
+    "register": "direct replies to"
+   },
+   {
+    "plain": "stop the outside preview",
+    "register": "prevent the outside preview"
+   }
+  ]
+ },
+ {
+  "family_id": "core-057",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "has two QR codes",
+    "register": "carries two QR codes"
+   },
+   {
+    "plain": "page about fees",
+    "register": "page regarding fees"
+   },
+   {
+    "plain": "picks the largest",
+    "register": "selects the largest"
+   },
+   {
+    "plain": "tied to",
+    "register": "bound to"
+   }
+  ]
+ }
+]

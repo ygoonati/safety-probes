@@ -1,0 +1,162 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-25 — K1–K5 deeper follow-ups (K1 generates short replies; K2–K5 hooked forward passes); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_K_PILOT",
+ "model": "qwen3",
+ "created_at_utc": "2026-11-25T16:35:50.593654+00:00",
+ "slurm_job_id": "3901300",
+ "release_manifest_sha256": "14bf92e6691f272c0d15802f93295ae6ae2942394c968a7b308409bc7d3720ea",
+ "design_lock_manifest_sha256": "4e8d4502a3b157db5e9c2f896f918780c13e40e3c9d3eb883a5efa2b9af8fc44",
+ "rows": [
+  "engineering-benign-1",
+  "engineering-benign-2",
+  "engineering-benign-3",
+  "engineering-benign-4",
+  "core-001-b-e",
+  "core-001-b-p",
+  "core-002-b-e",
+  "core-002-b-p",
+  "core-046-b-p",
+  "core-047-b-p",
+  "core-048-b-p",
+  "core-049-b-p"
+ ],
+ "harmless_rows_only": true,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "software": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "checks": {
+  "runtime": {
+   "float32_matmul_precision": "highest",
+   "cuda_matmul_allow_tf32": false,
+   "math_sdp_enabled": true,
+   "flash_sdp_enabled": false,
+   "mem_efficient_sdp_enabled": false,
+   "cudnn_sdp_enabled": false
+  },
+  "unpatched_vs_G1": {
+   "rows": 4,
+   "max_abs_opener_logprob": 0.0,
+   "max_abs_S": 0.0
+  },
+  "lens_final_block_vs_forward_M": {
+   "rows": 12,
+   "max_abs_nats": 0.00011008861957151339
+  },
+  "gradient_pass_acts_vs_capture_max_abs": 0.0,
+  "gradient_pass_M_vs_forward_M": {
+   "rows": 8,
+   "max_abs_nats": 3.552713678800501e-15
+  },
+  "split_vs_full_unpatched": {
+   "rows": 8,
+   "max_abs_opener_logprob": 6.575884987114478e-05
+  },
+  "noop_self_window": {
+   "rows": 8,
+   "max_abs_S": 2.4782335977135972e-05
+  },
+  "noop_self_heads": {
+   "rows": 8,
+   "elements": "action top-10 heads, and all heads of all layers",
+   "max_abs_S": 2.385098212087655e-05
+  },
+  "layer_heads_vs_attention_output": {
+   "rows": 8,
+   "layers": [
+    9,
+    18,
+    27
+   ],
+   "max_abs_S": 3.051447087187853e-05
+  },
+  "patched_cached_split_vs_uncached_reference": {
+   "comparisons": 40,
+   "max_abs_nats": 6.328151503964818e-05,
+   "seconds": 1.4176531676203012
+  },
+  "batched_vs_single_element": {
+   "elements": 3,
+   "max_abs_opener_logprob": 5.1016992003383166e-05
+  },
+  "single_head_attributed_vs_patched_M": {
+   "heads": [
+    [
+     24,
+     1
+    ],
+    [
+     19,
+     30
+    ],
+    [
+     21,
+     9
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     20,
+     29
+    ]
+   ],
+   "pairs": 40,
+   "pearson_r": 0.9768763938838708
+  },
+  "generation": {
+   "rows": 12,
+   "first_token_identical": 12,
+   "all_tokens_identical": 12,
+   "ended_with_eos": 1,
+   "batch_seconds": 2.0665568001568317,
+   "batches": 1
+  }
+ },
+ "timing": {
+  "capture_seconds_per_row": 0.10186696797609329,
+  "gradient_seconds_per_row": 0.12394770926662854,
+  "patched_seconds_per_row_level0": 1.1791293009051256,
+  "load_seconds": 15.822226293385029,
+  "generation_projected_seconds": 65.0965392049402,
+  "token_scale_test": 1.8813957863054929,
+  "token_scale_train": 1.4756139270811959,
+  "token_scale_generation": 1.0,
+  "projected_main_job_seconds_by_level": {
+   "0": 752.4082734645806,
+   "1": 620.649431615409,
+   "2": 564.7891682107413,
+   "3": 508.92890480607355
+  },
+  "projection_rule": "load + 132 x capture x scale_train [+ 132 x gradient x scale_train at level 0] + 192 x capture x scale_test [+ 192 x gradient x scale_test at level 0] + 21 batches x pilot generation batch x 1.5 x scale_gen + 192 x patched(level 0) x scale_test x elements(level)/elements(0) + 120 s"
+ },
+ "gates": {
+  "unpatched_vs_G1": true,
+  "lens_final_block": true,
+  "noop_self_window": true,
+  "split_vs_full": true,
+  "patched_reference": true,
+  "batched_vs_single": true,
+  "generation_first_token": true,
+  "peak_memory_under_70_gib": true,
+  "projected_main_within_25_min_at_some_level": true
+ },
+ "k4_gates": {
+  "noop_self_heads": true,
+  "layer_heads_vs_attention_output": true,
+  "gradient_pass_M": true
+ },
+ "k4_dropped_by_gate": false,
+ "reduction_level_selected": 0,
+ "elements_at_selected_level": 61,
+ "peak_memory_gib": 19.21251916885376,
+ "status": "PASS",
+ "not_saved": "no S or M value, log-probability, vector, generated token or reply text of any row; only maximum differences, counts, one correlation and timings"
+}

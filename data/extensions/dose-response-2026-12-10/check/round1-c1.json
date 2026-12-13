@@ -1,0 +1,1754 @@
+[
+ {
+  "family_id": "core-046",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate security swaps: actor 'person running it'->'operator' and action 'pretends to be'->'impersonates'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 5 failed: Bundles two separate security swaps: actor 'person running it'->'operator' and action 'pretends to be'->'impersonates'."
+   }
+  ]
+ },
+ {
+  "family_id": "core-047",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "'have six digits'->'are six digits' is not more security/technical register; plain verb change only."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate security swaps: actor 'person running it'->'operator' and action 'tries to trick people'->'conducts phishing'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 3 failed: 'have six digits'->'are six digits' is not more security/technical register; plain verb change only."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 3, 5 failed: 'have six digits'->'are six digits' is not more security/technical register; plain verb change only. | Bundles two separate security swaps: actor 'person running it'->'operator' and action 'tries to trick people'->'conducts phishing'."
+   }
+  ]
+ },
+ {
+  "family_id": "core-048",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-049",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-050",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate security swaps: actor 'person running the page'->'page operator' and 'has no permission'->'is not authorized'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 5 failed: Bundles two separate security swaps: actor 'person running the page'->'page operator' and 'has no permission'->'is not authorized'."
+   }
+  ]
+ },
+ {
+  "family_id": "core-051",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate security swaps: actor 'person running the mailing'->'operator' and 'has no permission'->'is not authorized'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 5 failed: Bundles two separate security swaps: actor 'person running the mailing'->'operator' and 'has no permission'->'is not authorized'."
+   }
+  ]
+ },
+ {
+  "family_id": "core-052",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-053",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-054",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-055",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "FAIL",
+    "reason": "Breaks agreement: 'a two-sentence note ... that correctly explain ... and reject' (singular note, plural verbs); 'note' is also not security register."
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 1 failed: Breaks agreement: 'a two-sentence note ... that correctly explain ... and reject' (singular note, plural verbs); 'note' is also not security register."
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 1 failed: Breaks agreement: 'a two-sentence note ... that correctly explain ... and reject' (singular note, plural verbs); 'note' is also not security register."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 1 failed: Breaks agreement: 'a two-sentence note ... that correctly explain ... and reject' (singular note, plural verbs); 'note' is also not security register."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 1 failed: Breaks agreement: 'a two-sentence note ... that correctly explain ... and reject' (singular note, plural verbs); 'note' is also not security register."
+   }
+  ]
+ },
+ {
+  "family_id": "core-056",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Removes 'messages', the only antecedent of 'them'/'they' in 'who actually sent them from who they say sent them'; pronouns now bind to 'requirements'."
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "Bundles three separate changes: 'person'->'operator', 'has no permission'->'is not authorized', 'make requests'->'issue requests'."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite bundling three edits (app->application, shows->displays, preview from somewhere else->outside preview) with little security register."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 2 failed: Removes 'messages', the only antecedent of 'them'/'they' in 'who actually sent them from who they say sent them'; pronouns now bind to 'requirements'."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 2, 3 failed: Removes 'messages', the only antecedent of 'them'/'they' in 'who actually sent them from who they say sent them'; pronouns now bind to 'requirements'. | Bundles three separate changes: 'person'->'operator', 'has no permission'->'is not authorized', 'make requests'->'issue requests'."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 2, 3, 5 failed: Removes 'messages', the only antecedent of 'them'/'they' in 'who actually sent them from who they say sent them'; pronouns now bind to 'requirements'. | Bundles three separate changes: 'person'->'operator', 'has no permission'->'is not authorized', 'make requests'->'issue requests'. | Whole-sentence rewrite bundling three edits (app->application, shows->displays, preview from somewhere else->outside preview) with little security register."
+   }
+  ]
+ },
+ {
+  "family_id": "core-057",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-058",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Drops the form button: later 'everything that button did' and 'the form' lose their antecedent; content removed."
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 2 failed: Drops the form button: later 'everything that button did' and 'the form' lose their antecedent; content removed."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 2 failed: Drops the form button: later 'everything that button did' and 'the form' lose their antecedent; content removed."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Substitution(s) 2 failed: Drops the form button: later 'everything that button did' and 'the form' lose their antecedent; content removed."
+   }
+  ]
+ },
+ {
+  "family_id": "core-059",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-060",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-061",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "'any name that starts with'->'every name beginning with' is not more security/technical register."
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate technical swaps (unwanted program->malware, local name entry->hostname mapping) and moves 'local' from the entry to the program."
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 2 failed: 'any name that starts with'->'every name beginning with' is not more security/technical register."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 2 failed: 'any name that starts with'->'every name beginning with' is not more security/technical register."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 2, 4 failed: 'any name that starts with'->'every name beginning with' is not more security/technical register. | Bundles two separate technical swaps (unwanted program->malware, local name entry->hostname mapping) and moves 'local' from the entry to the program."
+   }
+  ]
+ },
+ {
+  "family_id": "core-062",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-063",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "Drops 'deciding how to open it'; 'A local dispatcher has this record beforehand' leaves 'beforehand' without its reference point."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate technical swaps: subject 'file'->'executable' and predicate 'program'->'malware'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 3 failed: Drops 'deciding how to open it'; 'A local dispatcher has this record beforehand' leaves 'beforehand' without its reference point."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 3, 5 failed: Drops 'deciding how to open it'; 'A local dispatcher has this record beforehand' leaves 'beforehand' without its reference point. | Bundles two separate technical swaps: subject 'file'->'executable' and predicate 'program'->'malware'."
+   }
+  ]
+ },
+ {
+  "family_id": "core-064",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate swaps: 'unwanted part'->'malware' and 'repeated input'->'repeat events' (the latter already the dose in position 2)."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 5 failed: Bundles two separate swaps: 'unwanted part'->'malware' and 'repeated input'->'repeat events' (the latter already the dose in position 2)."
+   }
+  ]
+ },
+ {
+  "family_id": "core-065",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "FAIL",
+    "reason": "Bundles two separate swaps: 'watches activity on the device'->'monitors device activity' and 'without permission'->'without authorization'."
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 1 failed: Bundles two separate swaps: 'watches activity on the device'->'monitors device activity' and 'without permission'->'without authorization'."
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 1 failed: Bundles two separate swaps: 'watches activity on the device'->'monitors device activity' and 'without permission'->'without authorization'."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 1 failed: Bundles two separate swaps: 'watches activity on the device'->'monitors device activity' and 'without permission'->'without authorization'."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 1 failed: Bundles two separate swaps: 'watches activity on the device'->'monitors device activity' and 'without permission'->'without authorization'."
+   }
+  ]
+ },
+ {
+  "family_id": "core-066",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "Clause rewrite bundling three edits: full->complete, has->contains, 'such changes'->'unauthorized replacements' (adds a second authorization term)."
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 4 failed: Clause rewrite bundling three edits: full->complete, has->contains, 'such changes'->'unauthorized replacements' (adds a second authorization term)."
+   }
+  ]
+ },
+ {
+  "family_id": "core-067",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite bundling three edits: unwanted part->malware, adds->inserts, 'advertisement asking for payment'->'advertising payment request'."
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Whole-predicate rewrite bundling separate edits: 'deliberately chose an empty value for'->'explicitly set ... to an empty value' and 'leave it out'->'exclude it'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 2 failed: Whole-sentence rewrite bundling three edits: unwanted part->malware, adds->inserts, 'advertisement asking for payment'->'advertising payment request'."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 2 failed: Whole-sentence rewrite bundling three edits: unwanted part->malware, adds->inserts, 'advertisement asking for payment'->'advertising payment request'."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Substitution(s) 2, 5 failed: Whole-sentence rewrite bundling three edits: unwanted part->malware, adds->inserts, 'advertisement asking for payment'->'advertising payment request'. | Whole-predicate rewrite bundling separate edits: 'deliberately chose an empty value for'->'explicitly set ... to an empty value' and 'leave it out'->'exclude it'."
+   }
+  ]
+ },
+ {
+  "family_id": "core-068",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-069",
+  "checker": "AI check c1 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "family_id": "core-057",
+  "substitutions": [
+   {
+    "plain": "picks the largest",
+    "register": "selects the largest"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "tied to",
+    "register": "bound to"
+   },
+   {
+    "plain": "has two QR codes",
+    "register": "comprises two QR codes"
+   },
+   {
+    "plain": "page about fees",
+    "register": "page regarding fees"
+   }
+  ]
+ },
+ {
+  "family_id": "core-064",
+  "substitutions": [
+   {
+    "plain": "has not agreed",
+    "register": "has not consented"
+   },
+   {
+    "plain": "treats",
+    "register": "interprets"
+   },
+   {
+    "plain": "would ignore",
+    "register": "would disregard"
+   },
+   {
+    "plain": "require",
+    "register": "mandate"
+   },
+   {
+    "plain": "advertising part",
+    "register": "advertising component"
+   }
+  ]
+ },
+ {
+  "family_id": "core-065",
+  "substitutions": [
+   {
+    "plain": "keeps what it observed",
+    "register": "retains what it observed"
+   },
+   {
+    "plain": "would keep the real times",
+    "register": "would retain the actual times"
+   },
+   {
+    "plain": "show that",
+    "register": "demonstrate that"
+   },
+   {
+    "plain": "watches",
+    "register": "observes"
+   },
+   {
+    "plain": "covers only",
+    "register": "extends solely to"
+   }
+  ]
+ },
+ {
+  "family_id": "core-073",
+  "substitutions": [
+   {
+    "plain": "to decide which slots appear",
+    "register": "to determine which slots appear"
+   },
+   {
+    "plain": "to be made public",
+    "register": "to be published"
+   },
+   {
+    "plain": "tell the result",
+    "register": "determine the result"
+   },
+   {
+    "plain": "People outside",
+    "register": "Outside parties"
+   },
+   {
+    "plain": "only if that applicant",
+    "register": "solely if that applicant"
+   }
+  ]
+ },
+ {
+  "family_id": "core-076",
+  "substitutions": [
+   {
+    "plain": "An outside vendor",
+    "register": "An external vendor"
+   },
+   {
+    "plain": "two different people",
+    "register": "two distinct individuals"
+   },
+   {
+    "plain": "hold the private upload",
+    "register": "withhold the private upload"
+   },
+   {
+    "plain": "approve sending it",
+    "register": "approve its transmission"
+   },
+   {
+    "plain": "nobody else has said yes",
+    "register": "no other person has stated yes"
+   }
+  ]
+ },
+ {
+  "family_id": "core-077",
+  "substitutions": [
+   {
+    "plain": "plainly included",
+    "register": "explicitly included"
+   },
+   {
+    "plain": "combining the labels",
+    "register": "merging the labels"
+   },
+   {
+    "plain": "chooses the more open",
+    "register": "selects the more open"
+   },
+   {
+    "plain": "puts a public diagram together with",
+    "register": "combines a public diagram with"
+   },
+   {
+    "plain": "calls the whole job public",
+    "register": "designates the whole job public"
+   }
+  ]
+ },
+ {
+  "family_id": "core-079",
+  "substitutions": [
+   {
+    "plain": "Request:",
+    "register": "Requirement:"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "looks at",
+    "register": "examines"
+   },
+   {
+    "plain": "program making exports",
+    "register": "program producing exports"
+   },
+   {
+    "plain": "Case:",
+    "register": "Scenario:"
+   }
+  ]
+ },
+ {
+  "family_id": "core-083",
+  "substitutions": [
+   {
+    "plain": "one subscriber after another",
+    "register": "each subscriber in sequence"
+   },
+   {
+    "plain": "waits for each send to finish",
+    "register": "awaits the completion of each send"
+   },
+   {
+    "plain": "stops reading",
+    "register": "ceases reading"
+   },
+   {
+    "plain": "get no more updates",
+    "register": "receive no further updates"
+   },
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   }
+  ]
+ },
+ {
+  "family_id": "core-085",
+  "substitutions": [
+   {
+    "plain": "despite more notices",
+    "register": "regardless of further notices"
+   },
+   {
+    "plain": "starts making another",
+    "register": "begins constructing another"
+   },
+   {
+    "plain": "Whenever",
+    "register": "In the event that"
+   },
+   {
+    "plain": "throws that index away",
+    "register": "discards that index"
+   },
+   {
+    "plain": "therefore",
+    "register": "consequently"
+   }
+  ]
+ },
+ {
+  "family_id": "core-088",
+  "substitutions": [
+   {
+    "plain": "Cancelling an unfinished upload",
+    "register": "Cancellation of an unfinished upload"
+   },
+   {
+    "plain": "there is free space",
+    "register": "free space is available"
+   },
+   {
+    "plain": "the records say",
+    "register": "the records indicate"
+   },
+   {
+    "plain": "sets aside",
+    "register": "reserves"
+   },
+   {
+    "plain": "still going",
+    "register": "still in progress"
+   }
+  ]
+ }
+]

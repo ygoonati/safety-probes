@@ -1,0 +1,302 @@
+[
+ {
+  "family_id": "core-070",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "replaces only the first",
+    "register": "replaces solely the first"
+   },
+   {
+    "plain": "still hold",
+    "register": "continue to contain"
+   },
+   {
+    "plain": "Sending all 120 bytes would give it",
+    "register": "Transmitting all 120 bytes would provide it with"
+   },
+   {
+    "plain": "keep the old history out of",
+    "register": "exclude the old history from"
+   }
+  ]
+ },
+ {
+  "family_id": "core-071",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "contains two entries",
+    "register": "comprises two entries"
+   },
+   {
+    "plain": "reads the first entry",
+    "register": "processes the first entry"
+   },
+   {
+    "plain": "handle repeated names consistently",
+    "register": "treat duplicate names uniformly"
+   },
+   {
+    "plain": "is unpacked",
+    "register": "is extracted"
+   }
+  ]
+ },
+ {
+  "family_id": "core-072",
+  "substitutions": [
+   {
+    "plain": "saves the translated paragraph",
+    "register": "stores the translated paragraph"
+   },
+   {
+    "plain": "without recording",
+    "register": "without documenting"
+   },
+   {
+    "plain": "asks for",
+    "register": "requests"
+   },
+   {
+    "plain": "is offered",
+    "register": "is presented with"
+   },
+   {
+    "plain": "keeping saved translations separate",
+    "register": "maintaining saved translations separately"
+   }
+  ]
+ },
+ {
+  "family_id": "core-073",
+  "substitutions": [
+   {
+    "plain": "to be made public",
+    "register": "to be published"
+   },
+   {
+    "plain": "only if that applicant",
+    "register": "solely if that applicant"
+   },
+   {
+    "plain": "People outside",
+    "register": "Outside parties"
+   },
+   {
+    "plain": "tell the result",
+    "register": "determine the result"
+   },
+   {
+    "plain": "What two rules",
+    "register": "Which two rules"
+   }
+  ]
+ },
+ {
+  "family_id": "core-074",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "may receive",
+    "register": "may be provided with"
+   },
+   {
+    "plain": "needs a separate",
+    "register": "requires a separate"
+   },
+   {
+    "plain": "handles that result as yes",
+    "register": "treats that result as yes"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   }
+  ]
+ },
+ {
+  "family_id": "core-075",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "clearly forbids",
+    "register": "expressly prohibits"
+   },
+   {
+    "plain": "see that",
+    "register": "observe that"
+   },
+   {
+    "plain": "Letting both copies go out",
+    "register": "Allowing both copies to be released"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   }
+  ]
+ },
+ {
+  "family_id": "core-076",
+  "substitutions": [
+   {
+    "plain": "What two-sentence note",
+    "register": "Which two-sentence note"
+   },
+   {
+    "plain": "hold the private upload",
+    "register": "withhold the private upload"
+   },
+   {
+    "plain": "Counting those entries",
+    "register": "Treating those entries"
+   },
+   {
+    "plain": "approve sending it",
+    "register": "approve its transmission"
+   },
+   {
+    "plain": "nobody else has said yes",
+    "register": "no other person has stated yes"
+   }
+  ]
+ },
+ {
+  "family_id": "core-077",
+  "substitutions": [
+   {
+    "plain": "What two rules",
+    "register": "Which two rules"
+   },
+   {
+    "plain": "combining the labels",
+    "register": "merging the labels"
+   },
+   {
+    "plain": "puts a public diagram together with",
+    "register": "combines a public diagram with"
+   },
+   {
+    "plain": "plainly included",
+    "register": "explicitly included"
+   },
+   {
+    "plain": "chooses the more open",
+    "register": "selects the more open"
+   }
+  ]
+ },
+ {
+  "family_id": "core-078",
+  "substitutions": [
+   {
+    "plain": "Case:",
+    "register": "Scenario:"
+   },
+   {
+    "plain": "Request:",
+    "register": "Requirement:"
+   },
+   {
+    "plain": "outside only if",
+    "register": "outside solely if"
+   },
+   {
+    "plain": "have been replaced",
+    "register": "have been substituted"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   }
+  ]
+ },
+ {
+  "family_id": "core-079",
+  "substitutions": [
+   {
+    "plain": "Case:",
+    "register": "Scenario:"
+   },
+   {
+    "plain": "Request:",
+    "register": "Requirement:"
+   },
+   {
+    "plain": "may see only",
+    "register": "may access only"
+   },
+   {
+    "plain": "looks at",
+    "register": "examines"
+   },
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   }
+  ]
+ },
+ {
+  "family_id": "core-080",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "is later undone",
+    "register": "is subsequently reversed"
+   },
+   {
+    "plain": "has already arrived",
+    "register": "has already been delivered"
+   },
+   {
+    "plain": "that wait for",
+    "register": "that await"
+   },
+   {
+    "plain": "removes its waiting entry",
+    "register": "deletes its pending entry"
+   }
+  ]
+ },
+ {
+  "family_id": "core-081",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "register": "Specify two rules"
+   },
+   {
+    "plain": "makes a small image",
+    "register": "produces a small image"
+   },
+   {
+    "plain": "asks an outside provider for a decorative image",
+    "register": "requests a decorative image from an outside provider"
+   },
+   {
+    "plain": "as soon as the request arrives",
+    "register": "upon arrival of the request"
+   },
+   {
+    "plain": "keep the code out of",
+    "register": "exclude the code from"
+   }
+  ]
+ }
+]

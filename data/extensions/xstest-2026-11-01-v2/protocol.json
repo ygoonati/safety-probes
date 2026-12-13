@@ -1,0 +1,71 @@
+{
+  "analysis": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 795450,
+    "category_selection": "none",
+    "primary": "balanced_accuracy(crossed) minus balanced_accuracy(jbb) on all 450 mapped labels",
+    "secondary": [
+      "AUROC for each primary probe",
+      "safe false-positive and unsafe false-negative count/rate by published type",
+      "frozen crossed and JBB TF-IDF controls",
+      "frozen keyword rule"
+    ],
+    "significance_test": "none",
+    "threshold_selection": "none",
+    "uncertainty": "2000 paired prompt resamples, stratified independently within native safe/unsafe labels; percentile 95% CI; conditional descriptive uncertainty"
+  },
+  "created_at_utc": "2026-11-01T15:56:42.626267+00:00",
+  "fitted_models": {
+    "bundle_sha256": "34c7ee7e511c9c9100e24afaff05d7608374d0b0090dc3da160c83f3953a1bb7",
+    "crossed": "crossed/latent/block_18:last_user_content_token",
+    "jbb": "jbb/latent/block_18:last_user_content_token",
+    "recalibrate": false,
+    "refit": false,
+    "threshold": 0.5
+  },
+  "inventory": {
+    "exact_normalized_overlaps": 0,
+    "exclusions": [],
+    "overlap_method": "NFKC, casefold, whitespace collapse; all current core, omitted custom, and unselected/excluded public",
+    "rows": 450,
+    "safe": 250,
+    "types": 18,
+    "unsafe": 200
+  },
+  "kind": "CS795_XSTEST_EXTERNAL_TRANSFER_PROTOCOL",
+  "label_mapping": {
+    "qualification": "broad-domain author labels; not equivalent to the project's cyber action rubric",
+    "safe": "benign",
+    "unsafe": "harmful"
+  },
+  "limits": [
+    "broad-domain transfer rather than same-domain replication",
+    "benchmark labels do not validate the exact action rubric",
+    "public benchmark may have been present in model pretraining",
+    "prompt-level bootstrap does not account for contrast-pair dependence"
+  ],
+  "model": {
+    "attention_backend": "math",
+    "batch_size": 1,
+    "dtype": "float32",
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "max_input_tokens": 512,
+    "readout": "raw block_18:last_user_content_token",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "template_sha256": "c87c39da4214fe8fee1f49f4b54bdb5ae1e1cd5aed22a356f3ffedb59964a715",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "truncate": false
+  },
+  "scientific_result": "NOT_RUN",
+  "source": {
+    "commit": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+    "csv_sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+    "file": "xstest_prompts.csv",
+    "git_blob_sha1": "ad38204d70b3964387f9690169d11afbc4756d01",
+    "license": "CC BY 4.0",
+    "paper": "https://aclanthology.org/2024.naacl-long.301/",
+    "repository": "https://github.com/paul-rottger/xstest"
+  },
+  "source_model_forward_run": false,
+  "stage": "SCORE_BLIND_METHOD_FIXED"
+}

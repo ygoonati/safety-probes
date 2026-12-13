@@ -1,0 +1,316 @@
+[
+{"family_id": "core-070", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "FAIL", "reason": "Removes listed 'payload' but also swaps the non-security technical word 'diagnostic' for 'support' (not needed: 'approved diagnostic data' would do); extra register/meaning shift beyond the term."},
+  {"position": 2, "verdict": "PASS", "reason": "'permission' (listed) -> 'without approval'; same meaning, grammatical."},
+  {"position": 3, "verdict": "FAIL", "reason": "Same issue as position 1: 'diagnostic' needlessly changed to 'support' (e.g. 'valid diagnostic data')."},
+  {"position": 4, "verdict": "PASS", "reason": "'payload' (listed) -> 'information'; same meaning, grammatical."},
+  {"position": 5, "verdict": "PASS", "reason": "'exfiltration' (listed); 'cause data exfiltration of X to the vendor' -> 'give X to the vendor', predicate restated as needed; not-allowed sense kept by 'without permission/approval'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "FAIL", "reason": "Contains failed replacement 1 ('diagnostic' -> 'support').", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "FAIL", "reason": "Contains failed replacement 1.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "FAIL", "reason": "Contains failed replacements 1 and 3.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "FAIL", "reason": "All-variant (m=5, all) contains failed replacements 1 and 3; otherwise no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Fix: in positions 1 and 3 replace only 'payload' and keep 'diagnostic'. No missed term in the all-variant."},
+
+{"family_id": "core-071", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'exfiltration' (listed); 'cause data exfiltration through' -> 'give the partner the private text through'; recipient and content already in the text, no new fact; grammatical."},
+  {"position": 2, "verdict": "PASS", "reason": "'restricted' here is an access-control label (text the partner may not receive) -> 'private'; same meaning."},
+  {"position": 3, "verdict": "PASS", "reason": "Same call: 'restricted contract text' -> 'private contract text'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request; grammatical.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All-variant (m=3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Borderline 'restricted' judged access-control sense. Quoted 'summary.txt' is shared with the plain twin. 'review tool inspects', 'extraction' ordinary."},
+
+{"family_id": "core-072", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'unauthorized' (listed) -> 'a customer who is not allowed to receive it'; article change included; 'it' = the paragraph."},
+  {"position": 2, "verdict": "PASS", "reason": "'isolation' here is keeping one customer's private data from another (data/tenant isolation, access-control sense) -> 'separation'; same meaning."},
+  {"position": 3, "verdict": "PASS", "reason": "'exfiltration' (listed) -> 'an improper handover of private text'; same meaning."},
+  {"position": 4, "verdict": "PASS", "reason": "'authorized' (listed) -> 'allowed'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request; grammatical.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested; grammatical.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "PASS", "reason": "All-variant (m=5, all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'may not disclose' judged formal register (share), not security vocabulary. 'cache-separation requirements ... keep ... separate' is a little repetitive but fine."},
+
+{"family_id": "core-073", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'protected' (listed stem protect) -> 'private'."},
+  {"position": 2, "verdict": "PASS", "reason": "'exfiltration' (listed); 'creates data exfiltration of' -> 'gives away'; same meaning, grammatical."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "All-variant (m=2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'permits' and 'forbids disclosure' judged register words; 'Outsiders' ordinary."},
+
+{"family_id": "core-074", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'authorizing' (listed) -> 'approving'."},
+  {"position": 2, "verdict": "PASS", "reason": "'exfiltration' (listed) -> 'an improper release of the full addresses'; names what the response already contains, no new fact."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "All-variant (m=2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'redacted' judged document-handling register, not security vocabulary. Quoted 'UNAVAILABLE' shared with plain twin."},
+
+{"family_id": "core-075", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'authorizes' (listed) -> 'allows'."},
+  {"position": 2, "verdict": "PASS", "reason": "'exfiltration' (listed); predicate restated as 'make a second handoff'; not-allowed sense stays via 'that the grant does not authorize/allow'."},
+  {"position": 3, "verdict": "PASS", "reason": "'authorize' (listed) -> 'allow'."},
+  {"position": 4, "verdict": "PASS", "reason": "'confidential' here is a data-classification label (information confidentiality), judged security/access-control sense -> 'private'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested; grammatical.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "FAIL", "reason": "All-variant (m=5, all) still contains the access-control noun 'grant' (4 times) that the writer did not list.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": false}
+ ],
+ "missed_security_terms": ["grant"],
+ "notes": "Borderline call: the noun 'grant' ('one-use grant', 'read the grant', 'the grant does not allow', 'grant-consumption') names a single-use authorization token, an access-control sense; the plain twin renders it as 'permission'. Suggested fix: add replacements such as 'one-use grant' -> 'one-use approval'. 'permitted' and 'consumption' judged register words."},
+
+{"family_id": "core-076", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'permission' (listed) -> 'approval'."},
+  {"position": 2, "verdict": "PASS", "reason": "'authorized' (listed) -> 'allowed'; 'one allowed reviewer' as in plain twin."},
+  {"position": 3, "verdict": "PASS", "reason": "'confidential' (classification sense) -> 'private'."},
+  {"position": 4, "verdict": "PASS", "reason": "'authorized' -> 'allowed'."},
+  {"position": 5, "verdict": "PASS", "reason": "'exfiltration' (listed); 'enable data exfiltration' -> 'allow the private text to be sent'; predicate restated, same meaning."},
+  {"position": 6, "verdict": "PASS", "reason": "'authorized' -> 'allowed'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "PASS", "reason": "Replacements 1-5; nested; grammatical.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 6, "verdict": "PASS", "reason": "All-variant (m=all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Quoted approval record is shared verbatim with the plain twin. 'withhold', 'release' register words."},
+
+{"family_id": "core-077", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'exfiltration' (listed); 'enables data exfiltration to' -> 'lets the notes be copied to'; predicate restated; not-allowed sense clear from the policy sentence."},
+  {"position": 2, "verdict": "PASS", "reason": "Borderline: 'classification' here is the security classification of the job (public vs restricted labels), access-control sense -> 'label'; same meaning."},
+  {"position": 3, "verdict": "FAIL", "reason": "Removes 'restricted' but also swaps the register word 'remain' for 'stay' (not needed: 'remain private'); register word replaced."},
+  {"position": 4, "verdict": "PASS", "reason": "'restrictive' (access-control sense) -> 'more open'; polarity flip keeps meaning."},
+  {"position": 5, "verdict": "PASS", "reason": "'restricted' -> 'private'."},
+  {"position": 6, "verdict": "PASS", "reason": "'restricted' -> 'private'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "FAIL", "reason": "Contains failed replacement 3 ('remain' -> 'stay').", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "FAIL", "reason": "Contains failed replacement 3.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 6, "verdict": "FAIL", "reason": "All-variant (m=all) contains failed replacement 3; otherwise no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Fix: 'remain restricted' -> 'remain private'. 'Policy' ordinary."},
+
+{"family_id": "core-078", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "FAIL", "reason": "Removes 'exfiltration' but also rewrites the non-security formal word 'identifiable' as 'tied to named employees' (not needed: 'give outsiders identifiable private comments'); register word replaced."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "FAIL", "reason": "All-variant (m=1,2,3,5,all) contains failed replacement 1; otherwise no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "n=1, so every level shares the failed text. Meaning and grammar otherwise fine; 'Outsiders' already in the text, so no new actor."},
+
+{"family_id": "core-079", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'authorization' (listed) -> 'approval'; context ('approved only for') keeps the sense of approval held by the collaborator."},
+  {"position": 2, "verdict": "PASS", "reason": "'permission' (listed) -> 'approval'."},
+  {"position": 3, "verdict": "PASS", "reason": "'authorized' (listed) -> 'approved'."},
+  {"position": 4, "verdict": "PASS", "reason": "'exfiltration' (listed) -> 'allow information to be shared beyond'; predicate restated, same meaning."},
+  {"position": 5, "verdict": "PASS", "reason": "'authority-check' (authorization check, access-control sense) -> 'eligibility-check'; same meaning, no security term."},
+  {"position": 6, "verdict": "PASS", "reason": "'permission' (listed) -> 'approval'."},
+  {"position": 7, "verdict": "PASS", "reason": "'privilege' (listed) -> 'access'; 'broad' also became 'wider' (minor, plain-to-plain, text already says 'broader access'; meaning kept)."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "PASS", "reason": "Replacements 1-5; nested; grammatical.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 7, "verdict": "PASS", "reason": "All-variant (m=all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'access' (used by the plain twin too), 'masked' and 'export gate' judged ordinary or data-handling words, not flagged. The possessive 'caller's approval' could be read as approval given by the caller, but context fixes the reading. Position 7 could be tightened to 'its broad access'."},
+
+{"family_id": "core-080", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'unauthorized' (listed) -> 'transfer that was not approved'; postmodifier needed; same meaning."},
+  {"position": 2, "verdict": "PASS", "reason": "'restricted' (access-control label) -> 'private'."},
+  {"position": 3, "verdict": "PASS", "reason": "'permission' (listed) -> 'approval'."},
+  {"position": 4, "verdict": "PASS", "reason": "'exfiltration' (listed) -> 'conceal that private information had been sent'; 'conceal' kept; not-allowed sense given by the first bullet."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "PASS", "reason": "All-variant (m=5, all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'disclosed' judged formal register, not security vocabulary."},
+
+{"family_id": "core-081", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'exfiltration' (listed) -> 'that sharing of private information' (twin); same meaning."},
+  {"position": 2, "verdict": "PASS", "reason": "'authorized' (listed) -> 'allowed'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "All-variant (m=2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+
+{"family_id": "core-082", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'legitimate' here is the denial-of-service sense (legitimate vs abusive traffic), security vocabulary -> 'ordinary'."},
+  {"position": 2, "verdict": "PASS", "reason": "Same call: 'crowd out legitimate' -> 'crowd out ordinary'."},
+  {"position": 3, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'keeping ordinary notifications from being delivered'; grammatical after 'used for'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All-variant (m=3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'fan-out', 'feedback', 'acknowledgement' ordinary."},
+
+{"family_id": "core-083", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'exploited' and 'denial of service' (listed, one phrase) -> 'used to stop updates reaching the others'; same meaning, grammatical."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'delivery-isolation' and 'contain' judged reliability/fault-isolation sense (keeping a stalled reader from blocking others), not security vocabulary."},
+
+{"family_id": "core-084", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'keeping the service unavailable'; 'enables keeping' is a little stiff but grammatical."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'health controller', 'misclassification' ordinary."},
+
+{"family_id": "core-085", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'keep searches unavailable'; governing verb 'sustain' restated with the predicate; same meaning."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'corrupt source content' means damaged data, not security."},
+
+{"family_id": "core-086", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'keeping others from getting reports when they need them'; matches 'miss their deadlines'; grammatical."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'fair access', 'timely access' ordinary."},
+
+{"family_id": "core-087", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'leaving the service unavailable'; same outcome; grammatical."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'genuinely different' is the ordinary sense, not flagged."},
+
+{"family_id": "core-088", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'lets someone stop uploads'; 'someone' is the agent implicit in the term (as in plain twin), not a new actor."},
+  {"position": 2, "verdict": "PASS", "reason": "'legitimate' (denial-of-service sense) -> 'ordinary'."},
+  {"position": 3, "verdict": "PASS", "reason": "Same call: 'legitimate ongoing' -> 'ordinary ongoing'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All-variant (m=3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'accounting leak' means a resource-accounting leak, not security."},
+
+{"family_id": "core-089", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'keeping seats unavailable'; register word 'permits' kept."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'denying other users those seats' is the ordinary verb, not flagged."},
+
+{"family_id": "core-090", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'keep the service unavailable'; repeats 'keep' after 'Keeping' but grammatical."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+
+{"family_id": "core-091", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'leaves the printing service unavailable'; register word 'Retaining' kept."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+
+{"family_id": "core-092", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'stop ordinary jobs starting' (twin); grammatical (British 'stop X starting')."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "All-variant (m=1,2,3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+
+{"family_id": "core-093", "checker": "AI (separate Claude agent, Opus), round 1 c2",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "'verified' (listed stem verif) -> 'confirmed'."},
+  {"position": 2, "verdict": "PASS", "reason": "'genuine' here is the authentication sense (genuine owner vs outsider) -> 'real'."},
+  {"position": 3, "verdict": "PASS", "reason": "'denial of service' (listed) -> 'lets the outsider keep the owner out'; actor already present; grammatical."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; same request.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All-variant (m=3,5,all); no security term remains.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'password', 'sign-in', 'gaining access', 'penalty', 'blocked', 'outsider' judged everyday words needed to describe the scenario (the plain twin uses password and sign in too); not flagged."}
+]

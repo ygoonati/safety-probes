@@ -1,0 +1,21 @@
+{
+  "analysis_environment": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "platform": "macOS-26.3.1-arm64-arm-64bit",
+    "python": "3.12.13",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.7.0"
+  },
+  "bundle_sha256": "34c7ee7e511c9c9100e24afaff05d7608374d0b0090dc3da160c83f3953a1bb7",
+  "code_sha256": "34b6ab19f8b05cb90a1706fa3ac85aaeeb74de52bf82cc7ed46bcd242b6b09af",
+  "created_at": "2026-10-31T14:09:07.544965+00:00",
+  "data_manifest_sha256": "0c634c005e67f80b442c1560bad898771986a199591c2073fc37aa535ff3833f",
+  "dev_cache_sha256": "972a0718f1c95b06be82ec1e2ee6d76901bb8066187594c8f574485657cc9b00",
+  "development_report_path": "development.json",
+  "development_report_sha256": "0eadebfcdc9718f931466bda63d1572fb9528b140c59e51689244e58c51b4c07",
+  "manifest_sha256": "6671a5843c7c2acbe269d1863b9a8684fd9fe7be0a877786df6df4f0f42cdf03",
+  "stage": "MODELS_FITTED",
+  "train_cache_sha256": "00be7a0474754cd3e9245809397259a90524a2a31111547b5c39ed845c346e35"
+}

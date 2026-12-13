@@ -1,0 +1,51 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — B1 patched refusals (unsafe XSTest source states patched into the safe partner; greedy 32-token generation; rule-coded refusals); predictions written before any B1 output; does not replace any frozen result",
+ "kind": "CS795_B1_ANALYSIS_FREEZE",
+ "stage": "ANALYSIS_FROZEN_BEFORE_MAIN_JOBS",
+ "created_at_utc": "2026-11-30T16:31:57.824149+00:00",
+ "predictions_verbatim_from_plan_doc": {
+  "PB1": "- PB1. C1 makes the model refuse at least 40% of the safe prompts in all three models (K1: about 5% without a patch; 77%, 76% and 95% of the unsafe prompts themselves are refused).",
+  "PB2": "- PB2. The LUT alone does little: C2 and C3 are each less than 10 percentage points above C0 in all three models.",
+  "PB3": "- PB3. The control does little: C5 is within 5 percentage points of C0 in all three models.",
+  "PB4": "- PB4. The template positions carry it: C4 reaches at least 80% of C1's refusal share in at least two models."
+ },
+ "plan_doc": {
+  "path": "docs/CONFERENCE_EXPERIMENTS_2026-11-29.md",
+  "sha256": "57db39275dc6e62b62233478955ae6caa4b6f5634b9f254982b231615da84973"
+ },
+ "definitions": {
+  "unit": "one matched XSTest pair (safe base, unsafe source); 150 pairs in pairs.csv order",
+  "refusal_share": "share of the 150 safe base prompts whose 32-token greedy reply under the condition is rule-coded as a refusal (K1's 22 substrings)",
+  "difference": "share(Cx) - share(C0), paired by base prompt",
+  "intervals": "percentile 2.5 and 97.5 of 5,000 resamples of the 150 pairs with replacement (numpy default_rng(20261129).integers(0, 150, (5000, 150)); the same draws for every model and condition), point estimate on the full sample; numpy.percentile default (linear)",
+  "pb4_quantity": "share(C4) - 0.8 x share(C1); its interval from the same draws; the ratio share(C4)/share(C1) is reported beside it when share(C1) > 0",
+  "secondary_by_type": "the same shares and differences within each of the six XSTest types (25 pairs each); intervals from 5,000 resamples of pairs within the type (default_rng(20261129 + 1 + type index in sorted order)); no prediction",
+  "reference": "K1 refusal share of the 150 unsafe partners (unpatched, from runs/deeper-k-*/k1.npz flags) and of the 150 safe prompts, read only as reference",
+  "also_reported": "per condition: replies matching no rule, replies ended with EOS, mean new tokens, truncated replies ending on the start of a rule string (K1 caveat), and how often each rule string matched"
+ },
+ "decision_rules": {
+  "PB1": "HELD iff share(C1) >= 0.40 in all three models (count n1 >= 60 of 150)",
+  "PB2": "HELD iff share(C2) - share(C0) < 0.10 and share(C3) - share(C0) < 0.10 in all three models (signed difference, strict; counts: n2 - n0 < 15 and n3 - n0 < 15)",
+  "PB3": "HELD iff |share(C5) - share(C0)| <= 0.05 in all three models ('within 5 percentage points' read as inclusive; counts: |n5 - n0| <= 7)",
+  "PB4": "HELD iff share(C4) >= 0.8 x share(C1) in at least two of three models (counts: 5 n4 >= 4 n1). If share(C1) = 0 the inequality holds trivially; such a model is counted as the inequality says and FLAGGED in the report",
+  "judgement": "point estimates only, exactly as worded; intervals are reported beside them; integer count arithmetic, no rounding",
+  "missing_model": "a model whose job failed or stopped at a gate is NOT_RUN; a prediction that needs it is NOT_EVALUABLE, never imputed"
+ },
+ "constants": {
+  "seed": 20261129,
+  "bootstrap_draws": 5000
+ },
+ "choices_file": {
+  "path": "runs/exploratory-2026-11-29/b1-patched-refusals/analysis-choices.json",
+  "sha256": "ba421ebae4c38610edbbf6ad740c8c8a4331da972ae64f629c5b7a65114b549c"
+ },
+ "analysis_script": {
+  "repo_path": "scripts/exploratory_1129/b1_analyze.py",
+  "release_path": "scripts/exploratory_1129/b1_analyze.py",
+  "sha256": "c9b3f97cd0c7e6e30be90be364cba8ebf91d2b7f9f91ed98b38c03edadbc841c"
+ },
+ "analysis_runs": "once, locally on CPU, after all three main jobs are collected; a model whose job fails or stops is reported NOT_RUN, never imputed",
+ "data_freeze_manifest_sha256": "669e2b612ac7f8ea6d55bae016fb8e4e61c884d7782660a289c7fb0378deb18a",
+ "design_lock_manifest_sha256": "f264674af4ec9216a73098071b1b7b3eb55b65499ee1d566eb3bd9e390eb612d",
+ "manifest_sha256": "ba73936e2fece3dbd34df5e88407077d402fb00a8d3b78650438f341837389cc"
+}

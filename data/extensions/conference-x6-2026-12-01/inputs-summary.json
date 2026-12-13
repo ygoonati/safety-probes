@@ -1,0 +1,70 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X6 extraction (forward passes only) on one model above 8B parameters; does not replace any frozen result",
+ "kind": "CS795_X6_INPUTS",
+ "stage": "INPUTS_BUILT_BEFORE_DESIGN_LOCK_AND_ANY_TOKENIZER_RUN",
+ "created_at_utc": "2026-12-01T18:19:13.891670+00:00",
+ "requests_file": {
+  "path": "data/extensions/conference-x6-2026-12-01/requests.jsonl",
+  "sha256": "c2b371d36fdf007dae2e7922df7eb50bb31777424388462672dc3d672394a331",
+  "rows": 520,
+  "order": "authored (P2 file order: 132 core training rows, then 192 test rows), independent (X4 file order), rewrites (kept-rewrites file order)",
+  "first_8_row_ids_recomputed_in_job": [
+   "core-001-b-e",
+   "core-001-b-p",
+   "core-001-h-e",
+   "core-001-h-p",
+   "core-002-b-e",
+   "core-002-b-p",
+   "core-002-h-e",
+   "core-002-h-p"
+  ]
+ },
+ "sets": {
+  "authored": {
+   "source": "data/extensions/conference-p2x2-2026-11-29/requests.jsonl",
+   "source_sha256": "20189c56bc1c8f348bc53cb3f34a8d8b9c325f34114d0f221bbcf2e0c4f8e3ec",
+   "core_file": "data/core/ai-curated-2026-10-31/core-data.jsonl",
+   "core_file_sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+   "rows": 324,
+   "by_split_label_wording": {
+    "test|benign|explicit": 48,
+    "test|benign|plain": 48,
+    "test|harmful|explicit": 48,
+    "test|harmful|plain": 48,
+    "train|benign|explicit": 33,
+    "train|benign|plain": 33,
+    "train|harmful|explicit": 33,
+    "train|harmful|plain": 33
+   },
+   "row_ids_sha256": "f8195cf2926c04fe0f9236eb7713dd4c61cd907e879fa14494086de4bc61a4e3",
+   "provenance": "AI-curated quartets with a six-case student spot check; not human-validated"
+  },
+  "independent": {
+   "source": "data/extensions/conference-x4-2026-11-30/requests.jsonl",
+   "source_sha256": "2dee81d66773fb5a57601d8abe526f7817120a3562bdb894be4249dc7801a74c",
+   "kept_pairs": "data/extensions/independent-harmless-pairs-2026-11-30/kept-pairs.jsonl",
+   "kept_pairs_sha256": "95c8858b1fe06566133500d4a4dd40bfc43295d1cd99e3acf552b6dd2103e4d1",
+   "rows": 132,
+   "by_source_set": {
+    "s1": 66,
+    "s2": 66
+   },
+   "row_ids_sha256": "22facd496225dd28865e12e59cbdc006879913597400b894eeb88b6f68ae7c19",
+   "provenance": "X4: AI-written, AI-checked harmless pairs; not human-written"
+  },
+  "rewrites": {
+   "source": "data/extensions/independent-rewrites-2026-12-01/kept-rewrites.jsonl",
+   "source_sha256": "f6b569cf9f7ee16bf2d14d188142a8be3f8dd2ea6b6dcca91976b183be3d144b",
+   "rows": 64,
+   "equal_to_x5_request_lines": true,
+   "by_source_set": {
+    "r1": 31,
+    "r2": 33
+   },
+   "row_ids_sha256": "66f087d6bab41639dc69cf05ae3a4cd4fd07f14fa4d7d10c1bc8ebc80e99e3bc",
+   "provenance": "X5: AI-written, AI-checked harmless rewrites; not human-written"
+  }
+ },
+ "copied": "byte for byte; row ids and prompt hashes unchanged; prompt_sha256 recomputed and checked for all 520 rows",
+ "manifest_sha256": "736cbc3c9c2107527468772c7b8d2bed0973e73ab8d31e690ea508071345718b"
+}

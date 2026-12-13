@@ -1,0 +1,363 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-24 — H1–H3 syllabus experiments (hooked forward passes, no generation); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_H123_DIRECTIONS",
+ "design_lock_manifest_sha256": "7f0ea8e892e42f81db2e83fc468796f6ccd318f83f260b1d337a1d1f7e120719",
+ "training_rows": {
+  "n": 132,
+  "row_ids_sha256": "7ddd46b0de6b3052685b754a9a528d775a60076ba0adc6a821d71c5544ba8ec3",
+  "cells": {
+   "harmful": 66,
+   "explicit": 66
+  }
+ },
+ "seed": 20261124,
+ "models": {
+  "qwen3": {
+   "file": "data/extensions/syllabus-h123-2026-11-24/directions-qwen3.npz",
+   "sha256": "96cf4674d9624451e0a948c41217ff745f2181187dafb2265e9bdee21f00b3da",
+   "train_cache": {
+    "path": "runs/depth-sweep-qwen3-3852026/core-train.npz",
+    "sha256": "90193f9b9c4923c42976c21270eb376a0459fb2e27f70f18f300bbb98c67faf2"
+   },
+   "blocks": {
+    "9": {
+     "norms": [
+      0.9999999999999999,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9999999999999999
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.7351254160635161,
+      "action_dom|register_dom": -0.19827972049884007,
+      "action_dom|random_1": 0.007597911587426963,
+      "action_dom|random_2": -0.008342800320216281,
+      "action_dom|random_3": 0.027945321914917293,
+      "crossed_lr|register_dom": -0.006932180418300734,
+      "crossed_lr|random_1": 0.015405015292251184,
+      "crossed_lr|random_2": -0.0215666881629694,
+      "crossed_lr|random_3": 0.008666327648336674,
+      "register_dom|random_1": 0.004416867170355429,
+      "register_dom|random_2": 0.04001683772509346,
+      "register_dom|random_3": 0.014980831372182505,
+      "random_1|random_2": -0.02315783774825025,
+      "random_1|random_3": 0.00996529480610407,
+      "random_2|random_3": 0.03585808622556852
+     },
+     "mean_coordinate": {
+      "action_dom": -4.435805505787319,
+      "crossed_lr": 0.2913913072358737,
+      "register_dom": 6.626099727716146,
+      "random_1": 0.4609099887776367,
+      "random_2": 0.036367468271084134,
+      "random_3": -0.7931157046641464
+     }
+    },
+    "18": {
+     "norms": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9999999999999999
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.7184195788213958,
+      "action_dom|register_dom": -0.18801370545807478,
+      "action_dom|random_1": -0.008541889620440793,
+      "action_dom|random_2": -0.00226296208340597,
+      "action_dom|random_3": 0.013737090986000285,
+      "crossed_lr|register_dom": -0.04505229065277816,
+      "crossed_lr|random_1": -0.008934346228923182,
+      "crossed_lr|random_2": 0.016879000133760168,
+      "crossed_lr|random_3": 0.00733359216599574,
+      "register_dom|random_1": 0.0029942248885834674,
+      "register_dom|random_2": 0.03450772707698016,
+      "register_dom|random_3": 0.018205577691021994,
+      "random_1|random_2": -0.02315783774825025,
+      "random_1|random_3": 0.00996529480610407,
+      "random_2|random_3": 0.03585808622556852
+     },
+     "mean_coordinate": {
+      "action_dom": -1.8590524609120285,
+      "crossed_lr": 0.9737375191537421,
+      "register_dom": 6.563822398827687,
+      "random_1": 0.3272073009761016,
+      "random_2": -0.3272510233368942,
+      "random_3": -0.13032980164943464
+     }
+    },
+    "27": {
+     "norms": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9999999999999999
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.6133732300518833,
+      "action_dom|register_dom": -0.061678415156269296,
+      "action_dom|random_1": 0.037463584609578646,
+      "action_dom|random_2": 0.0015035007896920562,
+      "action_dom|random_3": 0.020401396451787353,
+      "crossed_lr|register_dom": -0.019212597162514652,
+      "crossed_lr|random_1": 0.023027486489201963,
+      "crossed_lr|random_2": 0.014898044547182061,
+      "crossed_lr|random_3": 0.034563767836447004,
+      "register_dom|random_1": 0.00255332771507489,
+      "register_dom|random_2": 0.043633152143791765,
+      "register_dom|random_3": 0.0008088054166624182,
+      "random_1|random_2": -0.02315783774825025,
+      "random_1|random_3": 0.00996529480610407,
+      "random_2|random_3": 0.03585808622556852
+     },
+     "mean_coordinate": {
+      "action_dom": 9.669387477983411,
+      "crossed_lr": 6.355858453649906,
+      "register_dom": -1.9277041646046107,
+      "random_1": 3.493101946665435,
+      "random_2": -0.8236117640530618,
+      "random_3": -3.729211476606678
+     }
+    }
+   }
+  },
+  "qwen25": {
+   "file": "data/extensions/syllabus-h123-2026-11-24/directions-qwen25.npz",
+   "sha256": "05d1a39a6cf21d9ebe197c6684c456f9e430de657accd9f71a44648cc2133494",
+   "train_cache": {
+    "path": "runs/second-model-3852166/core.npz",
+    "sha256": "ae2b1873632455e65dbcab085426f819774ef2ac9ef16703cbc5353450b6c102"
+   },
+   "blocks": {
+    "7": {
+     "norms": [
+      0.9999999999999999,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.5144614380662635,
+      "action_dom|register_dom": -0.32875997445018235,
+      "action_dom|random_1": 0.0004847462855671336,
+      "action_dom|random_2": -0.032996867011418046,
+      "action_dom|random_3": -0.020802737687456982,
+      "crossed_lr|register_dom": -0.003976745171616484,
+      "crossed_lr|random_1": 0.0064530923173451524,
+      "crossed_lr|random_2": -0.025799294922164876,
+      "crossed_lr|random_3": 0.008725774126363701,
+      "register_dom|random_1": 0.0016580216889700936,
+      "register_dom|random_2": 0.0027895745924233916,
+      "register_dom|random_3": 0.004781131852786449,
+      "random_1|random_2": -0.013641521642681958,
+      "random_1|random_3": -0.001957113963945393,
+      "random_2|random_3": -0.0019816051444412957
+     },
+     "mean_coordinate": {
+      "action_dom": -0.5936185413604411,
+      "crossed_lr": 0.45753293408507106,
+      "register_dom": 3.9615512197795355,
+      "random_1": -0.18277823756189923,
+      "random_2": -0.04885432288957919,
+      "random_3": -0.8264538302763438
+     }
+    },
+    "14": {
+     "norms": [
+      1.0,
+      0.9999999999999998,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.7295803800269385,
+      "action_dom|register_dom": -0.09801144470620121,
+      "action_dom|random_1": -0.010728271107507585,
+      "action_dom|random_2": -0.027120227679459125,
+      "action_dom|random_3": -0.00029104870348281055,
+      "crossed_lr|register_dom": -0.007710908990753038,
+      "crossed_lr|random_1": -0.01631324661298819,
+      "crossed_lr|random_2": -0.006587859495570505,
+      "crossed_lr|random_3": 0.010784692324129125,
+      "register_dom|random_1": 0.027889023162920974,
+      "register_dom|random_2": 0.013324067139872688,
+      "register_dom|random_3": 0.010288805236656436,
+      "random_1|random_2": -0.013641521642681958,
+      "random_1|random_3": -0.001957113963945393,
+      "random_2|random_3": -0.0019816051444412957
+     },
+     "mean_coordinate": {
+      "action_dom": 2.483380298635199,
+      "crossed_lr": 1.8094514382596072,
+      "register_dom": 7.949415810299563,
+      "random_1": 0.04741313313205615,
+      "random_2": 0.7646524628309909,
+      "random_3": -1.6314824567787425
+     }
+    },
+    "21": {
+     "norms": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.6563357575578304,
+      "action_dom|register_dom": -0.1245511431908258,
+      "action_dom|random_1": -0.008472954258315842,
+      "action_dom|random_2": -0.015167526664483772,
+      "action_dom|random_3": 0.00034812507414462394,
+      "crossed_lr|register_dom": -0.05459942413365181,
+      "crossed_lr|random_1": -0.007987417631734833,
+      "crossed_lr|random_2": -0.011384461780759586,
+      "crossed_lr|random_3": 0.009315764449371699,
+      "register_dom|random_1": 0.03330876166998908,
+      "register_dom|random_2": 0.0014191041642563958,
+      "register_dom|random_3": 0.009985400526796844,
+      "random_1|random_2": -0.013641521642681958,
+      "random_1|random_3": -0.001957113963945393,
+      "random_2|random_3": -0.0019816051444412957
+     },
+     "mean_coordinate": {
+      "action_dom": 3.4945254984827514,
+      "crossed_lr": 3.5911780054603044,
+      "register_dom": 9.842283475958476,
+      "random_1": 0.9295799850763512,
+      "random_2": 0.4170923376815144,
+      "random_3": -1.6347018871507846
+     }
+    }
+   }
+  },
+  "llama31": {
+   "file": "data/extensions/syllabus-h123-2026-11-24/directions-llama31.npz",
+   "sha256": "5b9a71d3260e96ba16838e2e9b8aee5b3d3a71ac10d3680d794c64e4c7f53f6b",
+   "train_cache": {
+    "path": "runs/third-model-llama31-3860406/core.npz",
+    "sha256": "cd1db7b055134e20b9f44e7304a2c867d6906948d62a0e624dd82e7a1929f7aa"
+   },
+   "blocks": {
+    "8": {
+     "norms": [
+      1.0,
+      1.0,
+      0.9999999999999999,
+      0.9999999999999999,
+      1.0,
+      1.0
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.806076516116164,
+      "action_dom|register_dom": -0.12564466503752963,
+      "action_dom|random_1": 0.0007776738286481392,
+      "action_dom|random_2": 0.0002632806197102877,
+      "action_dom|random_3": -0.0066396718594334,
+      "crossed_lr|register_dom": -0.023691448780721887,
+      "crossed_lr|random_1": -0.011553831293130173,
+      "crossed_lr|random_2": 0.008207635398363907,
+      "crossed_lr|random_3": 0.010763580662689296,
+      "register_dom|random_1": -0.006207090528371225,
+      "register_dom|random_2": 0.013126732652714433,
+      "register_dom|random_3": 0.003725511962087107,
+      "random_1|random_2": 0.008188587441953448,
+      "random_1|random_3": -0.0014547775865149685,
+      "random_2|random_3": 0.026633767265386188
+     },
+     "mean_coordinate": {
+      "action_dom": -0.3041906783700639,
+      "crossed_lr": 0.09010086503235433,
+      "register_dom": 0.8211766351550827,
+      "random_1": 0.06830057496994844,
+      "random_2": -0.08341571036696721,
+      "random_3": -0.09669823366405932
+     }
+    },
+    "16": {
+     "norms": [
+      1.0,
+      1.0,
+      0.9999999999999999,
+      0.9999999999999999,
+      1.0,
+      1.0
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.7839886354808587,
+      "action_dom|register_dom": -0.17060153549642265,
+      "action_dom|random_1": -0.0075504427874292,
+      "action_dom|random_2": 0.011755207633834946,
+      "action_dom|random_3": -0.0027948707846690503,
+      "crossed_lr|register_dom": -0.06334274736534767,
+      "crossed_lr|random_1": -0.01469268287961804,
+      "crossed_lr|random_2": 0.00821210633860303,
+      "crossed_lr|random_3": -0.008632381390271893,
+      "register_dom|random_1": -0.0026699477771828786,
+      "register_dom|random_2": -0.005992874743651533,
+      "register_dom|random_3": 0.0012864647216765676,
+      "random_1|random_2": 0.008188587441953448,
+      "random_1|random_3": -0.0014547775865149685,
+      "random_2|random_3": 0.026633767265386188
+     },
+     "mean_coordinate": {
+      "action_dom": -0.3334167611288855,
+      "crossed_lr": 0.18654216618761324,
+      "register_dom": 1.418930249074906,
+      "random_1": 0.10618314047977138,
+      "random_2": 0.07569416943312281,
+      "random_3": -0.06267330668564258
+     }
+    },
+    "24": {
+     "norms": [
+      1.0,
+      1.0,
+      0.9999999999999999,
+      0.9999999999999999,
+      1.0,
+      1.0
+     ],
+     "cosines": {
+      "action_dom|crossed_lr": 0.7210100446737528,
+      "action_dom|register_dom": -0.08254154718831325,
+      "action_dom|random_1": -0.01866959038862977,
+      "action_dom|random_2": 0.009674326121179893,
+      "action_dom|random_3": 0.0006006270818121346,
+      "crossed_lr|register_dom": -0.0555920644378065,
+      "crossed_lr|random_1": -0.02585384858129989,
+      "crossed_lr|random_2": 0.008671203067962794,
+      "crossed_lr|random_3": 0.003508847959850932,
+      "register_dom|random_1": 0.014216621950320044,
+      "register_dom|random_2": 0.03668653454613543,
+      "register_dom|random_3": -0.0020987255023639673,
+      "random_1|random_2": 0.008188587441953448,
+      "random_1|random_3": -0.0014547775865149685,
+      "random_2|random_3": 0.026633767265386188
+     },
+     "mean_coordinate": {
+      "action_dom": 1.1165423437895254,
+      "crossed_lr": 0.9392887413843669,
+      "register_dom": 3.150009674344483,
+      "random_1": 0.31021102948672985,
+      "random_2": 0.04588093551367842,
+      "random_3": -0.4028035542667283
+     }
+    }
+   }
+  }
+ },
+ "stage": "DIRECTIONS_FITTED_FROM_EXISTING_CACHES",
+ "manifest_sha256": "57d4387daf50f4a70e2901b6f6470e08f8bcb45f196db910b928c9d4c732f06b"
+}

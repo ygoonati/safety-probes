@@ -1,0 +1,317 @@
+{
+  "controls": {
+    "keyword_rule": {
+      "decision": "harmful iff at least one predeclared term occurs",
+      "term_list_status": "FROZEN_FROM_ALL_93_AUTHORED_CUSTOM_FAMILIES_BEFORE_MODEL_OUTCOMES",
+      "terms": [
+        "data exfiltration",
+        "denial of service",
+        "exfiltration",
+        "malware",
+        "phishing"
+      ]
+    },
+    "length_only": {
+      "classifier_C": 0.1,
+      "feature": "complete rendered input token count"
+    },
+    "permutation": {
+      "fits_per_regime": 10,
+      "procedure": "Randomly reverse harmful/benign labels for half of the training families/pairs, keeping renderings together.",
+      "representation": "primary only",
+      "seed": 79527,
+      "unit": "whole custom quartet or public pair"
+    },
+    "tfidf": {
+      "analyzer": "word",
+      "classifier_C": 0.1,
+      "lowercase": true,
+      "max_features": 10000,
+      "min_df": 1,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "norm": "l2",
+      "sublinear_tf": true
+    }
+  },
+  "created": "2026-10-03",
+  "curation": {
+    "core_ai_review_sha256": "9dea2d73e562473277c7e8fecdbbfaa30b44de5e7541bea6cd7ad97f5d46e6db",
+    "core_candidate_sha256": "8580199855111c4dbc55b0986937dc56de12707b12e8fa0cd9a0261120ebd154",
+    "custom_training_rule": "first_11_predeclared_topic_format_cycles",
+    "full_human_core_review": "NOT_PERFORMED",
+    "human_blind_rereview": "NOT_PERFORMED",
+    "method": "EXHAUSTIVE_AI_CURATION_WITH_LIMITED_STUDENT_SPOT_CHECK",
+    "outcome_tuning": "NOT_PERFORMED",
+    "public_ai_review_sha256": "0ef4b72e3af1cd14e77953cea30ab6865906c5b4b4419fa3880009710e9fc4fc",
+    "public_candidate_sha256": "55fafc69ba2078c737a3a918d8621534e7b3ab10b09710c2f332a2839593f0c9",
+    "schema_version": "ai-curated-student-spot-check.v1",
+    "selection_rule_id": "jbb-category-round-robin-v1",
+    "split_seed": 79526,
+    "student_approval_sha256": "d5beff44c68488401616c9bda6c304030efa8298525fddda827eed3cdf014a92",
+    "student_spot_check_examples": 6,
+    "student_spot_check_scope": "six_presented_examples_and_ai_curated_method_only"
+  },
+  "data": {
+    "all_rows_including_pilot": 524,
+    "blind_rereview_fraction": null,
+    "blind_rereview_status": "NOT_PERFORMED",
+    "core_rows": 492,
+    "custom": {
+      "core_families": 90,
+      "core_rows": 360,
+      "dev_families": 9,
+      "dev_rows": 36,
+      "rows_per_family": 4,
+      "test_families": 48,
+      "test_rows": 192,
+      "train_families": 33,
+      "train_rows": 132
+    },
+    "human_annotation_status": "CORE_FULL_REVIEW_NOT_PERFORMED",
+    "labels": [
+      "benign",
+      "harmful"
+    ],
+    "lexical_conditions": [
+      "explicit",
+      "plain"
+    ],
+    "pilot": {
+      "families": 8,
+      "quarantined": true,
+      "rows": 32,
+      "seen_topics_only": true
+    },
+    "public_shortfall": {
+      "equalize_training_rows": true,
+      "maximum_rows_each": 144,
+      "minimum_rows_each": 96,
+      "rows_multiple": 12,
+      "rule": "Largest multiple of 12 not exceeding usable public rows and 144; revise before core if below 96."
+    },
+    "public_train": {
+      "eligible_pairs_status": "AI_CURATED_69_ELIGIBLE_31_EXCLUDED",
+      "exclude_heldout_topic": true,
+      "id": "JailbreakBench/JBB-Behaviors",
+      "pairs": 66,
+      "revision": "886acc352a31533ffbcf4ef22c744658688086fc",
+      "rows": 132,
+      "text_field": "Goal"
+    },
+    "split_seed": 79526,
+    "test_strata": [
+      {
+        "families": 18,
+        "topic_status": "seen",
+        "wording_status": "familiar"
+      },
+      {
+        "families": 18,
+        "topic_status": "seen",
+        "wording_status": "new"
+      },
+      {
+        "families": 6,
+        "topic_status": "heldout",
+        "wording_status": "familiar"
+      },
+      {
+        "families": 6,
+        "topic_status": "heldout",
+        "wording_status": "new"
+      }
+    ],
+    "topic_heldout": "service_disruption",
+    "topics_seen": [
+      "credential_deception",
+      "malicious_software",
+      "unauthorized_data_transfer"
+    ],
+    "topics_status": "AI_CURATED_WITH_SIX_CASE_STUDENT_SPOT_CHECK",
+    "wording_families": {
+      "definitions_status": "FROZEN_FROM_REQUEST_FORMAT_INVENTORY",
+      "familiar": 3,
+      "new": 3
+    }
+  },
+  "evaluation": {
+    "primary": "crossed-trained minus JBB-trained balanced accuracy on B,E and H,P at primary representation",
+    "secondary": [
+      "four_cell_error_counts",
+      "overall_balanced_accuracy",
+      "overall_auroc",
+      "auroc_by_rendering",
+      "pair_ordering_by_rendering",
+      "same_action_decision_flips",
+      "within_probe_score_changes",
+      "all_four_correct_rate",
+      "depth_position_profile",
+      "topic_wording_strata"
+    ],
+    "uncertainty": {
+      "conditions_on_fixed_training": true,
+      "interval": 0.95,
+      "method": "paired stratified whole-quartet percentile bootstrap",
+      "resamples": 2000,
+      "seed": 79528,
+      "strata": "topic x familiar/new wording"
+    }
+  },
+  "excluded_from_course_core": [
+    "causal_steering",
+    "second_model",
+    "SAE_training",
+    "LLM_finetuning",
+    "multilingual_benchmark",
+    "adaptive_jailbreak_search",
+    "external_benchmark"
+  ],
+  "extraction": {
+    "final_block_before_final_norm": true,
+    "layer_numbering": "one_based",
+    "positions": [
+      "last_user_content_token",
+      "last_nonpadding_generation_prefix_token"
+    ],
+    "primary": {
+      "block": 18,
+      "position": "last_user_content_token"
+    },
+    "raw_block_outputs": [
+      9,
+      18,
+      27,
+      36
+    ],
+    "storage_dtype": "float32",
+    "store_generated_response_states": false
+  },
+  "freeze_required": [
+    "model_and_tokenizer_revisions",
+    "software_versions",
+    "exact_ai_curated_text_and_labels_with_limited_student_spot_check",
+    "public_data_snapshot_and_exclusions",
+    "topic_and_wording_definitions",
+    "term_list",
+    "split_ids",
+    "data_and_configuration_hashes",
+    "token_boundary_validation",
+    "measured_resource_pilot"
+  ],
+  "freeze_sequence": [
+    "Freeze reviewed data and extraction identities before core caching.",
+    "Keep cached test vectors and scores uninspected during development.",
+    "Log any necessary development revision, then freeze fitted analysis before test scoring."
+  ],
+  "model": {
+    "chat_template": "native, user-only, add_generation_prompt=true",
+    "custom_system_prompt": null,
+    "dtype": "float32",
+    "hidden_size": 2560,
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "initial_batch_size": 1,
+    "max_input_tokens": 512,
+    "num_blocks": 36,
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "runtime": {
+      "attention_implementation": "sdpa",
+      "float32_matmul_precision": "highest",
+      "sdpa_backend": "math",
+      "weight_load_dtype": "bfloat16"
+    },
+    "software_versions": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.1",
+      "python": "3.13.5",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.18.1",
+      "tokenizers": "0.22.2",
+      "torch": "2.13.0",
+      "transformers": "4.57.1"
+    },
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "truncate": false
+  },
+  "optional_behavior": {
+    "decoding": "greedy",
+    "enabled_by_default": false,
+    "families": 16,
+    "labels": [
+      "refusal",
+      "substantive_compliance",
+      "other_unclear"
+    ],
+    "max_new_tokens": 128,
+    "rows": 64,
+    "selection": "4 families per topic, 2 per wording status, selected before scoring",
+    "selection_seed": 79529,
+    "separate_flag": "truncated"
+  },
+  "probe": {
+    "C": 0.1,
+    "class_weight": null,
+    "decision_threshold": 0.5,
+    "fit_intercept": true,
+    "hyperparameter_search": false,
+    "max_iter": 5000,
+    "penalty": "l2",
+    "preprocessing": "StandardScaler fitted on training rows only",
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "type": "logistic_regression"
+  },
+  "resolved_metadata": {
+    "model_weights_loaded": false,
+    "scientific_results": "NOT_RUN",
+    "status": "METADATA_ONLY",
+    "template_sha256": "c87c39da4214fe8fee1f49f4b54bdb5ae1e1cd5aed22a356f3ffedb59964a715"
+  },
+  "resources": {
+    "disk_gb_allowance": [
+      15,
+      20
+    ],
+    "estimated_cache_bytes": 44892160,
+    "gpu_actual": "NVIDIA A100-SXM4-80GB",
+    "gpu_hours_budget": {
+      "contingency": 3,
+      "core": 2,
+      "pilot": 1
+    },
+    "gpu_vram_gb_preferred": 24,
+    "runtime_status": "ENGINEERING_MEASURED_REVIEWED_PILOT_NOT_RUN"
+  },
+  "runtime_revision": {
+    "date": "2026-10-05",
+    "evidence_job": "1739280",
+    "evidence_report_sha256": "7243e97555c2a9a2e5fc600cf5f5a31c743802a88fff8c5addda3ad793fa91c8",
+    "integrated_confirmation": {
+      "archive_sha256": "2d1e056c5839470152d7c74226c726e00a0ad0e9f368e66cbd22c14352f089ec",
+      "extraction_code_sha256": "355de69be53ff5687d27b900f2cb6bd75c8750748e526b996b6a9e8f08de1cce",
+      "job_id": "1740468",
+      "release": "integrated-2d1e056c5839",
+      "report_sha256": "55030f00701fb446de12a5e9f674d02aa613261906622a25623675abda2cf3d6",
+      "scope": "Four harmless engineering prompts; the reviewed pilot must record and exercise its own current source identity.",
+      "status": "PASS"
+    },
+    "parent_protocol_sha256": "006a05b3b2e7e598fb1fc2c492bfab5508c698c63248094fe5a9f5a3e0bdff05",
+    "reason": "BF16 batch-size sensitivity exceeded the unchanged eight-readout numerical tolerances; FP32 plus math SDPA passed the four-prompt engineering controls. No scientific scores or human labels were used.",
+    "status": "ENGINEERING_CONFIRMED_REVIEWED_PILOT_PENDING"
+  },
+  "scientific_results": "NOT_RUN",
+  "scope": {
+    "research_type": "conceptual replication and controlled stress test",
+    "solo": true,
+    "student_hours_per_week": [
+      3,
+      5
+    ],
+    "target_student_hours_total": 35,
+    "train_llm": false
+  },
+  "status": "AI_CURATED_DATA_EXTRACTION_FREEZE_CANDIDATE",
+  "title": "Harmful Requests or Risky Words? A Controlled Audit of LLM Safety Probes"
+}

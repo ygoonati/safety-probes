@@ -1,0 +1,5 @@
+[
+{"family_id":"core-060","replacements":[
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"}]}
+]

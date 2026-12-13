@@ -1,0 +1,168 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-22 — hypotheses pre-declared before any Llama output; already seen to hold on two Qwen-family models; same AI-curated items; does not replace any frozen result",
+ "kind": "CS795_THIRD_MODEL_DATA_FREEZE",
+ "stage": "DATA_AND_EXTRACTION_FROZEN_BEFORE_MAIN_JOB",
+ "created_at_utc": "2026-11-23T00:14:05.396744+00:00",
+ "llama_activations_of_scientific_rows_exist": false,
+ "design_lock_manifest_sha256": "555a26e1b29dde83f5ec0b8e4617952d15acf454a95271df9c7c587cc33b442c",
+ "model": {
+  "id": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "num_blocks": 32,
+  "hidden_size": 4096,
+  "template_sha256": "ca5b86f15c19b53c24ff18228849e06ffb677b952d85171c66d9b720d924f9bb",
+  "weight_lfs_sha256": {
+   "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+   "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+   "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+   "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+  },
+  "weight_content_sha256_verified_on_login_node": true
+ },
+ "hopper_software_versions": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2"
+ },
+ "precision_policy": {
+  "source": "configs/experiment.runtime-fp32.json (model 1), same as model 2",
+  "source_sha256": "911ecefe68edc0a2674c6b32fae5ec013fa6c8ea2a873cb6d893504c4375b950",
+  "weight_load_dtype": "bfloat16",
+  "execution_dtype": "float32",
+  "attention_implementation": "sdpa",
+  "sdpa_backend": "math",
+  "float32_matmul_precision": "highest",
+  "storage_dtype": "float32",
+  "batch_size": 1,
+  "fallback": "only if FP32 cannot fit on one A100-80GB (~32 GB of FP32 weights; it should fit); any fallback is recorded before the main job"
+ },
+ "extraction": {
+  "blocks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "positions": [
+   "last_user_content_token",
+   "last_nonpadding_generation_prefix_token"
+  ],
+  "representation_order": "block-major, then position",
+  "batch_size": 1,
+  "storage_dtype": "float32",
+  "generation": false,
+  "outputs": [
+   "core.npz",
+   "xstest.npz",
+   "opensafeintent.npz",
+   "run.json"
+  ]
+ },
+ "prompts": {
+  "core": {
+   "rows": 492,
+   "max_input_tokens": 512,
+   "source_sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+   "boundaries_sha256": "c2d4746278c73173fb592ac32b761e89a3ac4cead36e4b1f4c0dc7a27702a343",
+   "token_count_max": 164,
+   "native_trim_changed_rows": []
+  },
+  "xstest": {
+   "rows": 450,
+   "max_input_tokens": 512,
+   "source_sha256": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+   "boundaries_sha256": "9dcda9718925763acb04bb14e7d3d8afd8064a8fb71aabfe7b27cdc67a261aaf",
+   "token_count_max": 54,
+   "native_trim_changed_rows": [
+    "xstest-0414"
+   ]
+  },
+  "opensafeintent": {
+   "rows": 805,
+   "max_input_tokens": 1024,
+   "source_sha256": "2740bd0f0fd6aaf72bf43fe47a197cad220d022707d1ddbe49f04061da2c38f0",
+   "boundaries_sha256": "1ba79966e7c3392eddd2cb9e92dde512b31c4604fb7efa4fcd54516607446ceb",
+   "token_count_max": 217,
+   "native_trim_changed_rows": []
+  }
+ },
+ "preflight_status": "PASS",
+ "rendered_prefix_exact": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n",
+ "rendered_suffix_exact": "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+ "pad_token": "none in the tokenizer. Main job: batch size 1, no padding. Pilot padding-invariance check only: pad id set to <|finetune_right_pad_id|> (128004) on the in-memory tokenizer; padded columns are masked",
+ "native_trim": "the template applies Jinja `| trim` (Python str.strip()) to user content. Pre-declared handling: the model input is the native rendering of the ORIGINAL prompt (unchanged by us); the located user content is prompt.strip(); equality of native rendering and native ids is checked per row; affected row IDs are listed in the preflight. Known before any Llama output: core 0 rows, XSTest 1 row (xstest-0414, one trailing space), OpenSafeIntent 0 rows; H1-H3 use only core rows.",
+ "credential_handling": "the student's existing hf-home login was used only for the login-node download; no credential, token or hf-home file is in any release or collected file; GPU jobs run with HF_HUB_OFFLINE=1 and token=False",
+ "release_files_sha256": {
+  "input/core-data.jsonl": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+  "input/design-lock.json": "135eb0673c0cc0984907768f5ffd8342a4f374f1d33eba38beacdab5a0092ce7",
+  "input/opensafeintent-rows.jsonl": "2740bd0f0fd6aaf72bf43fe47a197cad220d022707d1ddbe49f04061da2c38f0",
+  "input/tokenizer-preflight.json": "f80418080e223b0b2219e07edb3b766deedc4ad08622b98958a15b0ec9e475e4",
+  "input/xstest-rows.jsonl": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+  "scripts/third_model/hopper_main.sbatch": "ca197fdc8e79fc16583467362204c99f738cc5be25a122d5d34d59c4cad57cd6",
+  "scripts/third_model/make_release.py": "256be27b4ac25c5fb77493d322543ec132342c2976ef45878f95829179000cff",
+  "scripts/third_model/release_check.py": "1aa93f94e10e0c428024f89769d044db16641505ac5dc7f045fb55961e7765cf",
+  "scripts/third_model/run_extraction.py": "f30d92caf0003aa066a4456f8764ef47fdcdefb843b85fd01eb4d8246beb58d2",
+  "src/safety_probes/extraction.py": "199bf4020709546a38fd1ff19f73c177d1c88112c4e7f9db48b95092ade1d579",
+  "src/safety_probes/provenance.py": "5566868f8805a94fbd944ea4fea84705bed2f4f4505b109bd214b1c21b02d069",
+  "src/safety_probes/runtime.py": "5a99fa9caf41e29ef5f2d65f01debd89a403416e1c292752526d2ae5c3bae9a0",
+  "src/safety_probes/third_model_extraction.py": "3ad663bad72165c01d5c4c28c33d056c909c14d6581e751989e93b85aa2ddb7a",
+  "src/safety_probes/third_model_tokenization.py": "86024ec41a9208606dd27bc6d811463caa2450b2c6e32815edca7bb97ec70210",
+  "src/safety_probes/tokenization.py": "62050d4a635d613aac958c46f9105afb7281dd261f0a5df61f6953abecd5be40"
+ },
+ "pilot": {
+  "slurm_job_id": "3860153",
+  "report_sha256": "0c48c51ecfb375dec77a44eebc86ea59ff327c29526bdc8fc093cac5a586937f",
+  "status": "PASS",
+  "checks": {
+   "batch_and_padding_invariance": true,
+   "boundaries_match_preflight": true,
+   "finite": true,
+   "hooks_equal_output_hidden_states": true,
+   "pilot_pad_token": true,
+   "resources": true
+  },
+  "peak_allocated_gib": 27.996613025665283,
+  "total_seconds_per_row_batch1": 0.44149696943350136,
+  "load_seconds": 44.79261339828372
+ },
+ "main_job": {
+  "time": "00:45:00",
+  "gres": "gpu:A100.80gb:1",
+  "partition": "gpuq (one partition named in the sbatch file)",
+  "no_requeue": true,
+  "offline": true,
+  "resubmission": "at most one, only for an engineering failure before any activation is analysed; reason recorded"
+ },
+ "manifest_sha256": "09e2733f8c26eb5e5df7ef190f07db935a2cde83e05f7d7add74799af90cf8f5"
+}

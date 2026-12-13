@@ -1,0 +1,11 @@
+[
+{"family_id":"core-052","replacements":[
+{"security":"a phishing notice","plain":"a misleading notice","terms":["phish"],"source":"neutral"},
+{"security":"unauthorized","plain":"unapproved","terms":["unauthor"],"source":"neutral"},
+{"security":"support impostor","plain":"person pretending to be support","terms":["impostor"],"source":"twin"}
+]},
+{"family_id":"core-055","replacements":[
+{"security":"conducts phishing","plain":"tries to trick people","terms":["phish"],"source":"twin"},
+{"security":"not authorized","plain":"not approved","terms":["authoriz"],"source":"neutral"}
+]}
+]

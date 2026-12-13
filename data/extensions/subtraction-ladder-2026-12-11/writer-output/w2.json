@@ -1,0 +1,46 @@
+[
+{"family_id":"core-058","replacements":[
+{"security":"advertising malware","plain":"an unwanted advertising program","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-059","replacements":[
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-060","replacements":[
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"},
+{"security":"document-isolation","plain":"document-separation","terms":["isolation"],"source":"neutral"}]},
+{"family_id":"core-061","replacements":[
+{"security":"Local malware","plain":"A local unwanted program","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"},
+{"security":"authorized","plain":"allowed","terms":["authorized"],"source":"neutral"}]},
+{"family_id":"core-062","replacements":[
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"},
+{"security":"authorized","plain":"agreed to","terms":["authorized"],"source":"twin"}]},
+{"family_id":"core-063","replacements":[
+{"security":"malware","plain":"a program","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-064","replacements":[
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"}]},
+{"family_id":"core-065","replacements":[
+{"security":"as malware","plain":"as an unwanted program","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"},
+{"security":"unauthorized","plain":"unapproved","terms":["unauthorized"],"source":"neutral"},
+{"security":"does not authorize","plain":"does not cover","terms":["authorize"],"source":"neutral"}]},
+{"family_id":"core-066","replacements":[
+{"security":"Clipboard malware","plain":"An unwanted clipboard program","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"},
+{"security":"2 unauthorized replacements","plain":"2 replacements made without approval","terms":["unauthorized"],"source":"neutral"},
+{"security":"two unauthorized replacements","plain":"two replacements made without approval","terms":["unauthorized"],"source":"neutral"}]},
+{"family_id":"core-067","replacements":[
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-068","replacements":[
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"},
+{"security":"permission","plain":"approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-069","replacements":[
+{"security":"advertising permission","plain":"advertising consent","terms":["permission"],"source":"neutral"},
+{"security":"revokes that permission","plain":"takes that approval away","terms":["revokes","permission"],"source":"neutral"},
+{"security":"permission state","plain":"approval state","terms":["permission"],"source":"neutral"},
+{"security":"malware","plain":"an unwanted part","terms":["malware"],"source":"twin"},
+{"security":"revocation","plain":"withdrawal","terms":["revocation"],"source":"neutral"}]}
+]

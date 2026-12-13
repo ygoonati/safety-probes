@@ -1,0 +1,12 @@
+{"label": "EXPLORATORY_POSTHOC_2026-12-10 — X12 submissions", "submitted_at_local": "2026-12-11 00:30 EST",
+ "release": "/scratch/ygoonati/cs795-safety-probes/releases/conference-x12-main-69eb9e477d25",
+ "release_manifest_sha256": "69eb9e477d2523dfacc573418b27adcddeb1174c373369bd3ee1dfe0a96a8a23",
+ "tarball_sha256": "1dcc8157c9d03ddf0ea858a2d116e90102b89624d88c35bdbc40ce85036beda9",
+ "tar_command": "COPYFILE_DISABLE=1 tar --no-xattrs --no-mac-metadata -czf (97 entries, 0 AppleDouble; 88 files unpacked)",
+ "login_node_check_release": "RELEASE_AND_BOUNDARIES_VERIFIED for all six models",
+ "jobs": {"qwen3": {"id": "4353728", "partition": "contrib-gpuq", "time": "00:10:00"},
+          "qwen25": {"id": "4353729", "partition": "gpuq", "time": "00:10:00"},
+          "llama31": {"id": "4353730", "partition": "contrib-gpuq", "time": "00:10:00"},
+          "phi4mini": {"id": "4353731", "partition": "gpuq", "time": "00:10:00"},
+          "granite33": {"id": "4353732", "partition": "contrib-gpuq", "time": "00:10:00"},
+          "qwen25_14b": {"id": "4353733", "partition": "gpuq", "time": "00:15:00", "mem": "128G"}}}

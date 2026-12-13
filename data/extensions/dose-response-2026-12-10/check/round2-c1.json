@@ -1,0 +1,951 @@
+[
+ {
+  "family_id": "core-046",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-047",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-050",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-051",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-055",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-056",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-058",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-061",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-063",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-064",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-065",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-066",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-067",
+  "checker": "AI check c1 round 2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ }
+]

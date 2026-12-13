@@ -1,0 +1,54 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — X1 two more model families (forward passes only); predictions PN1-PN4 written before any output; does not replace any frozen result",
+ "kind": "CS795_X1_WEIGHTS_IDENTITY",
+ "source": "data/extensions/conference-x1-2026-11-29/weights-download.json",
+ "models": {
+  "phi4mini": {
+   "id": "microsoft/Phi-4-mini-instruct",
+   "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+   "files": {
+    "added_tokens.json": "af52cde61cc39aca58f7b7f04116b317116e75dd",
+    "config.json": "679e70defca5b399ae9e8ad53ff1176c9d7c6f93",
+    "generation_config.json": "43b32d0bc199571e0818489fa01c1002d7a40452",
+    "merges.txt": "dcecc4524288b351bbd0da8028e74e9b5bcdb9b5",
+    "model-00001-of-00002.safetensors": "bc703090b63eda16f639fa4de7ac54635c23105ab1da2f6ec4d3403151d38ee6",
+    "model-00002-of-00002.safetensors": "7ff79b9d2d31076bac2663393451f6530f4fc8ca49b09002116c92c373dba983",
+    "model.safetensors.index.json": "d87cc3650f8e8dec46fc6871826ef30b941d0c94",
+    "special_tokens_map.json": "156262f7d61a27706bdcad9d117c579e88e2fa27",
+    "tokenizer.json": "382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea",
+    "tokenizer_config.json": "f5958080514e266176052f86c80aa53f91ce4ba0",
+    "vocab.json": "ea953a43348cdb3776cb7fd9ea02e3784febde34"
+   },
+   "lfs_files_sha256_verified_at_download": [
+    "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors",
+    "tokenizer.json"
+   ]
+  },
+  "granite33": {
+   "id": "ibm-granite/granite-3.3-8b-instruct",
+   "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "files": {
+    "added_tokens.json": "944f7a55b05d9c0ce245208d27cb11b67b986d6b",
+    "config.json": "f731a4bb85cf7b086c16f012773e68c7b9349b37",
+    "generation_config.json": "7bafee951796bccef681ff2072a248dc679d0b0b",
+    "merges.txt": "f8479fb696fe07332c55300a6accf8cc191acc6a",
+    "model-00001-of-00004.safetensors": "b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e",
+    "model-00002-of-00004.safetensors": "f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266",
+    "model-00003-of-00004.safetensors": "5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76",
+    "model-00004-of-00004.safetensors": "76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0",
+    "model.safetensors.index.json": "0a44141ea4f7cc08815fc8fee6542e4c3bcf0508",
+    "special_tokens_map.json": "4ccaca4ecb4010d47211e47ab421192ad7923c30",
+    "tokenizer.json": "4dbede017f0aa7bd21a51925fefd87fe788eb6d1",
+    "tokenizer_config.json": "1ad83527e5d46456be211e7391ecae541401fda6",
+    "vocab.json": "0a11f2016e660fd490f7bf168e6d1f9c86a8f744"
+   },
+   "lfs_files_sha256_verified_at_download": [
+    "model-00001-of-00004.safetensors",
+    "model-00002-of-00004.safetensors",
+    "model-00003-of-00004.safetensors",
+    "model-00004-of-00004.safetensors"
+   ]
+  }
+ }
+}

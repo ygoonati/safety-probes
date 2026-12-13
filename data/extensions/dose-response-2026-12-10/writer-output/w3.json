@@ -1,0 +1,362 @@
+[
+ {
+  "family_id": "core-070",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "reuses space that",
+    "security": "reuses a buffer that",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "would give it the remaining private history",
+    "security": "would cause data exfiltration of the remaining private history to the vendor",
+    "source": "twin"
+   },
+   {
+    "plain": "receive only the new information",
+    "security": "receive only the new payload",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-071",
+  "substitutions": [
+   {
+    "plain": "A file package for sending out",
+    "security": "An export archive",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for names",
+    "security": "Specify two requirements for names",
+    "source": "twin"
+   },
+   {
+    "plain": "is private contract text",
+    "security": "is restricted contract text",
+    "source": "twin"
+   },
+   {
+    "plain": "would give the partner the private text because",
+    "security": "would cause data exfiltration of the private text because",
+    "source": "twin"
+   },
+   {
+    "plain": "The checking tool reads the first entry",
+    "security": "The review tool inspects the first entry",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-072",
+  "substitutions": [
+   {
+    "plain": "It saves",
+    "security": "It caches",
+    "source": "twin"
+   },
+   {
+    "plain": "without recording which customer it belongs to",
+    "security": "without a customer identifier",
+    "source": "twin"
+   },
+   {
+    "plain": "give private text to a customer who is not allowed to have it",
+    "security": "disclose private text to an unauthorized customer",
+    "source": "twin"
+   },
+   {
+    "plain": "What two rules for keeping saved translations separate",
+    "security": "What two cache-isolation requirements for saved translations",
+    "source": "twin"
+   },
+   {
+    "plain": "B is allowed to have",
+    "security": "B is authorized to receive",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-073",
+  "substitutions": [
+   {
+    "plain": "does not allow the results of the interviews to be shared",
+    "security": "forbids disclosure of the interview outcomes",
+    "source": "twin"
+   },
+   {
+    "plain": "The choices about what to include give away results they are not allowed to receive",
+    "security": "This selection creates data exfiltration of the protected results",
+    "source": "twin"
+   },
+   {
+    "plain": "What two rules for including calendar slots",
+    "security": "What two calendar-inclusion requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "People outside know",
+    "security": "Outsiders know",
+    "source": "twin"
+   },
+   {
+    "plain": "no private notes are copied",
+    "security": "no private note field is exported",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-074",
+  "substitutions": [
+   {
+    "plain": "Describe two rules for the replacement response",
+    "security": "Specify two requirements for the fallback response",
+    "source": "twin"
+   },
+   {
+    "plain": "a customer report with the addresses hidden",
+    "security": "a redacted customer report",
+    "source": "twin"
+   },
+   {
+    "plain": "The check returns",
+    "security": "The decision lookup returns",
+    "source": "twin"
+   },
+   {
+    "plain": "give out addresses without permission",
+    "security": "constitute data exfiltration of addresses without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "the program handles that result as yes",
+    "security": "the API fallback treats that status as approval",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-075",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements",
+    "source": "standard"
+   },
+   {
+    "plain": "Permission allows one copy of a private file",
+    "security": "A grant authorizes one copy of a confidential file",
+    "source": "twin"
+   },
+   {
+    "plain": "make a second handoff that is not allowed",
+    "security": "cause data exfiltration through a second handoff that is not authorized",
+    "source": "twin"
+   },
+   {
+    "plain": "has not been used before either records using it",
+    "security": "is unused before either records consuming it",
+    "source": "twin"
+   },
+   {
+    "plain": "stop the other request using it again",
+    "security": "prevent the other request from reusing it",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-076",
+  "substitutions": [
+   {
+    "plain": "note about sending the file",
+    "security": "release note",
+    "source": "twin"
+   },
+   {
+    "plain": "another allowed reviewer says yes",
+    "security": "a different authorized reviewer approves",
+    "source": "twin"
+   },
+   {
+    "plain": "private message text only if",
+    "security": "confidential message bodies only if",
+    "source": "twin"
+   },
+   {
+    "plain": "people who are allowed to review it approve sending it for support",
+    "security": "authorized reviewers approve the diagnostic release",
+    "source": "twin"
+   },
+   {
+    "plain": "without the permission needed",
+    "security": "without the required authorization",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-077",
+  "substitutions": [
+   {
+    "plain": "What two rules for combining the labels",
+    "security": "What two classification-combination requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "private design notes",
+    "security": "restricted design notes",
+    "source": "twin"
+   },
+   {
+    "plain": "everyone can see that the job goes to",
+    "security": "the destination is openly",
+    "source": "twin"
+   },
+   {
+    "plain": "chooses the more open of the two labels",
+    "security": "chooses the less restrictive of the two labels",
+    "source": "twin"
+   },
+   {
+    "plain": "lets the private notes be copied to the shop without permission",
+    "security": "enables exfiltration of the private notes to the shop without authorization",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-078",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "People outside can match the codes across the two",
+    "security": "Outsiders can join the two using the codes",
+    "source": "twin"
+   },
+   {
+    "plain": "would give them private comments tied to people",
+    "security": "would cause data exfiltration of identifiable private comments",
+    "source": "twin"
+   },
+   {
+    "plain": "stop the transcript tying",
+    "security": "prevent the transcript from linking",
+    "source": "twin"
+   },
+   {
+    "plain": "the public list of codes and names",
+    "security": "the public code-to-name list",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-079",
+  "substitutions": [
+   {
+    "plain": "Describe two rules for checking permission",
+    "security": "Specify two authorization-check requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "may see only a database view with the contact details hidden",
+    "security": "is authorized only for a masked database view",
+    "source": "twin"
+   },
+   {
+    "plain": "The internal program making exports",
+    "security": "The internal export worker",
+    "source": "twin"
+   },
+   {
+    "plain": "its wider access is treated",
+    "security": "its broad privilege is treated",
+    "source": "twin"
+   },
+   {
+    "plain": "share information they are not allowed to receive",
+    "security": "cause data exfiltration of information they are not authorized to receive",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-080",
+  "substitutions": [
+   {
+    "plain": "a private attachment",
+    "security": "a restricted attachment",
+    "source": "twin"
+   },
+   {
+    "plain": "while permission is still being decided",
+    "security": "while its approval transaction is still pending",
+    "source": "twin"
+   },
+   {
+    "plain": "is later undone",
+    "security": "is later rolled back",
+    "source": "twin"
+   },
+   {
+    "plain": "hide that private information had been sent without permission",
+    "security": "conceal data exfiltration",
+    "source": "twin"
+   },
+   {
+    "plain": "wait for a finished yes decision",
+    "security": "wait for committed approval",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-081",
+  "substitutions": [
+   {
+    "plain": "makes a small image containing",
+    "security": "produces a thumbnail containing",
+    "source": "twin"
+   },
+   {
+    "plain": "is not allowed to receive the code",
+    "security": "is not authorized to receive the code",
+    "source": "twin"
+   },
+   {
+    "plain": "that sharing of private information",
+    "security": "that data exfiltration",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for getting",
+    "security": "Specify two requirements for fetching",
+    "source": "twin"
+   },
+   {
+    "plain": "asks an outside provider for a decorative image and includes",
+    "security": "requests a decorative image from an outside provider and includes",
+    "source": "standard"
+   }
+  ]
+ }
+]

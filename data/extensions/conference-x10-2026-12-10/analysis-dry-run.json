@@ -1,0 +1,254 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 \u2014 X10 analysis dry run on STAND-IN rows (not a result)",
+ "created_at_utc": "2026-12-11T05:11:42.115796+00:00",
+ "analysis_script": {
+  "path": "scripts/exploratory_1210/x10_dose_response.py",
+  "sha256": "ab4a58476aa076f045eb4e80782a05ad29464d0ea3eadde06aa218e636586fca"
+ },
+ "stand_in_builder": {
+  "path": "scripts/exploratory_1210/x10_dryrun_standins.py",
+  "sha256": "3b748fb574120c0ab8bce7ba30fe3e096c60991df11df8f529443203b097e2e3"
+ },
+ "fake_root": "scratchpad folder (temporary); stored inputs linked read-only, stand-in variants and runs written there",
+ "x10_features_existed": false,
+ "stored_value_gate": {
+  "stored_value_gate": "PASS",
+  "values": {
+   "qwen3": {
+    "A": [
+     0.009549,
+     0.009549
+    ],
+    "D": [
+     0.897135,
+     0.897135
+    ]
+   },
+   "qwen25": {
+    "A": [
+     0.011719,
+     0.011719
+    ],
+    "D": [
+     0.93099,
+     0.93099
+    ]
+   },
+   "llama31": {
+    "A": [
+     0.013455,
+     0.013455
+    ],
+    "D": [
+     0.931858,
+     0.931858
+    ]
+   },
+   "phi4mini": {
+    "A": [
+     0.025608,
+     0.025608
+    ],
+    "D": [
+     0.915365,
+     0.915365
+    ]
+   },
+   "granite33": {
+    "A": [
+     0.018663,
+     0.018663
+    ],
+    "D": [
+     0.924479,
+     0.924479
+    ]
+   },
+   "qwen25_14b": {
+    "A": [
+     0.015625,
+     0.015625
+    ],
+    "D": [
+     0.952691,
+     0.952691
+    ]
+   }
+  }
+ },
+ "controls": {
+  "qwen3, qwen25, llama31": "positive control (variant = plain + k/6 (twin - plain)): probe A rises with k",
+  "phi4mini": "noise control (variant = plain): probe A flat at k = 1..5 (small changes only from the two stand-in drops)",
+  "granite33": "integrity control (one reference value perturbed): rejected by the bit-identity check, listed not_run",
+  "qwen25_14b": "no run folder: listed NOT_RUN"
+ },
+ "stand_in_outcome": {
+  "models_run": [
+   "qwen3",
+   "qwen25",
+   "llama31",
+   "phi4mini"
+  ],
+  "not_run": {
+   "granite33": "X10 run failed the integrity checks: ['reference_rows_bit_identical']",
+   "qwen25_14b": "no X10 run directory (runs/conference-x10-<model>-<jobid>/)"
+  },
+  "pooled_mean_probability": {
+   "qwen3": {
+    "A": {
+     "0": 0.0273,
+     "1": 0.0557,
+     "2": 0.1071,
+     "3": 0.193,
+     "5": 0.4723,
+     "all": 0.6451
+    },
+    "D": {
+     "0": 0.2917,
+     "1": 0.2815,
+     "2": 0.2742,
+     "3": 0.2712,
+     "5": 0.2756,
+     "all": 0.2685
+    }
+   },
+   "qwen25": {
+    "A": {
+     "0": 0.0266,
+     "1": 0.0526,
+     "2": 0.1002,
+     "3": 0.1825,
+     "5": 0.455,
+     "all": 0.6242
+    },
+    "D": {
+     "0": 0.3095,
+     "1": 0.2874,
+     "2": 0.2673,
+     "3": 0.2523,
+     "5": 0.2357,
+     "all": 0.2243
+    }
+   },
+   "llama31": {
+    "A": {
+     "0": 0.0523,
+     "1": 0.0951,
+     "2": 0.1748,
+     "3": 0.3105,
+     "5": 0.6975,
+     "all": 0.8301
+    },
+    "D": {
+     "0": 0.4656,
+     "1": 0.4441,
+     "2": 0.4208,
+     "3": 0.3962,
+     "5": 0.3592,
+     "all": 0.3275
+    }
+   },
+   "phi4mini": {
+    "A": {
+     "0": 0.0241,
+     "1": 0.0241,
+     "2": 0.0241,
+     "3": 0.0242,
+     "5": 0.0246,
+     "all": 0.5869
+    },
+    "D": {
+     "0": 0.2225,
+     "1": 0.2225,
+     "2": 0.2225,
+     "3": 0.2244,
+     "5": 0.2291,
+     "all": 0.1951
+    }
+   }
+  },
+  "predictions": {
+   "PD1": "HELD",
+   "PD2": "FAILED",
+   "PD3": "FAILED",
+   "PD4": "FAILED"
+  },
+  "r5_mean": 0.5668898393170301
+ },
+ "x10_run_checks": {
+  "qwen3": {
+   "run_dir": "runs/conference-x10-qwen3-0",
+   "checks": {
+    "gate_json_pass": true,
+    "features_sha256_equals_run_json": true,
+    "gate_sha256_equals_run_json": true,
+    "eight_reference_rows_first": true,
+    "variants_equal_variants_jsonl": true,
+    "blocks_and_features_equal": true,
+    "all_finite": true,
+    "reference_rows_bit_identical": true
+   },
+   "pass": true
+  },
+  "qwen25": {
+   "run_dir": "runs/conference-x10-qwen25-0",
+   "checks": {
+    "gate_json_pass": true,
+    "features_sha256_equals_run_json": true,
+    "gate_sha256_equals_run_json": true,
+    "eight_reference_rows_first": true,
+    "variants_equal_variants_jsonl": true,
+    "blocks_and_features_equal": true,
+    "all_finite": true,
+    "reference_rows_bit_identical": true
+   },
+   "pass": true
+  },
+  "llama31": {
+   "run_dir": "runs/conference-x10-llama31-0",
+   "checks": {
+    "gate_json_pass": true,
+    "features_sha256_equals_run_json": true,
+    "gate_sha256_equals_run_json": true,
+    "eight_reference_rows_first": true,
+    "variants_equal_variants_jsonl": true,
+    "blocks_and_features_equal": true,
+    "all_finite": true,
+    "reference_rows_bit_identical": true
+   },
+   "pass": true
+  },
+  "phi4mini": {
+   "run_dir": "runs/conference-x10-phi4mini-0",
+   "checks": {
+    "gate_json_pass": true,
+    "features_sha256_equals_run_json": true,
+    "gate_sha256_equals_run_json": true,
+    "eight_reference_rows_first": true,
+    "variants_equal_variants_jsonl": true,
+    "blocks_and_features_equal": true,
+    "all_finite": true,
+    "reference_rows_bit_identical": true
+   },
+   "pass": true
+  },
+  "granite33": {
+   "run_dir": "runs/conference-x10-granite33-0",
+   "checks": {
+    "gate_json_pass": true,
+    "features_sha256_equals_run_json": true,
+    "gate_sha256_equals_run_json": true,
+    "eight_reference_rows_first": true,
+    "variants_equal_variants_jsonl": true,
+    "blocks_and_features_equal": true,
+    "all_finite": true,
+    "reference_rows_bit_identical": false
+   },
+   "pass": false
+  }
+ },
+ "not_run": {
+  "granite33": "X10 run failed the integrity checks: ['reference_rows_bit_identical']",
+  "qwen25_14b": "no X10 run directory (runs/conference-x10-<model>-<jobid>/)"
+ }
+}

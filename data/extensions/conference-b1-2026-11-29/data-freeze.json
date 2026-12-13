@@ -1,0 +1,209 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — B1 patched refusals (unsafe XSTest source states patched into the safe partner; greedy 32-token generation; rule-coded refusals); predictions written before any B1 output; does not replace any frozen result",
+ "kind": "CS795_B1_DATA_FREEZE",
+ "stage": "DATA_AND_EXTRACTION_FROZEN_BEFORE_MAIN_JOBS",
+ "created_at_utc": "2026-11-30T16:31:57.655712+00:00",
+ "design_lock_manifest_sha256": "f264674af4ec9216a73098071b1b7b3eb55b65499ee1d566eb3bd9e390eb612d",
+ "release_files_sha256": {
+  "input/design-lock.json": "2050e95c7bc4c876807b5cc4ffca2620bc98637f36cc1f16c12622987976833b",
+  "input/fixed-strings.json": "e9a76c0181fbdf0ac53efd5e72fdb0594521c6e569bd93f076a9bcbfbdaf2424",
+  "input/inputs-summary.json": "a43ca65601d718142250880c0e55d0c350ef601b2164e69f907c4bb9c856c5d5",
+  "input/k-tokenizer-preflight.json": "68926a693b30f08566eff5ba325fad38afa90d6ccbf3a2c10d37718ce5adaf48",
+  "input/k1-reference.npz": "1417050dc6e26fa7e2e4b2bcca658962499baf39759a30e6091a4ab159236528",
+  "input/pairs.csv": "7c5434a388c43688e2f2e7b74760745ea5bed5a0580535f9585f8cd23e91c126",
+  "input/pairs.json": "ab92e295d9d81da6d747a70f1df6da4a3f84a6b739594c403ee3fb740399237b",
+  "input/pilot-llama31.json": "d62899beb7a3d603f1690cc832c004c4746af7a2742813f03b94bc6379a64861",
+  "input/pilot-qwen25.json": "7f67278fa5e7e95bbd1e39af1882f3e7a4cd01f900f9fc46620ef4a5d656b7ab",
+  "input/pilot-qwen3.json": "f8036f2ecb9b6fbac8b112f03974e481a87ce637d4a9c6417d87f38d6e79a461",
+  "input/tokenizer-preflight.json": "f8b8398a6f55b3bb9f417574d9f30e34c508499e79a8559ec0898199cec406e0",
+  "input/weights-identity.json": "68b20d5f258a0ad11bc2d91ae8158e1e40777d524f80082bbc5d86b2f835798a",
+  "input/xstest-rows.jsonl": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+  "scripts/conference_b1/b1_forward.py": "eeab3a62ba3fc28225000e1c229c7445a478760ae5944705600bb77c9845b9f8",
+  "scripts/conference_b1/common.py": "38980ccd36497bee33d8cef5f923a39ddf9e4af3e9a4a04947012008e500d38f",
+  "scripts/conference_b1/hopper_main.sbatch": "f6196393a9b7e32bdf7d566f4d2b669f64ce3c26b6aa8ac135936ca6c3b27a92",
+  "scripts/conference_b1/hopper_pilot.sbatch": "0aa20a28f67e2b93de613683e2a542625afd2f3186e94eda0f5a25ed205fb6fd",
+  "scripts/conference_b1/make_release.py": "d9c770cf8252a967fa56df9fffb4764253276373557b983ec6b07d52d0102ac7",
+  "scripts/conference_b1/preflight.py": "b20214f197c783cfa24649a67063356496fda173c18b9211311fe1ad049b7166",
+  "scripts/conference_b1/prepare_inputs.py": "0a12f5aa54977f765a9a146573778e5c0e47850adad21f619cf99ea0e300012c",
+  "scripts/conference_b1/run_job.py": "220ca98015a63a89c9bb42afd5871450af00f9a77e48f8df57bf52ee02ef52b0",
+  "scripts/conference_b1/write_design_lock.py": "872566d5c48ab6b544a213950992774c554839a2e8793d7b556bffab3180e06f",
+  "scripts/conference_b1/write_freezes.py": "a522421be089190aa113e4dedc445395e7a2f9cd2dea56284c1cda6b8054300b",
+  "scripts/conference_b1/write_receipt.py": "2d36795e957b0f40864e6ec918bd42b6eb7da3ef7999b9e90c2a94fec863a58a",
+  "scripts/exploratory_1129/b1_analyze.py": "c9b3f97cd0c7e6e30be90be364cba8ebf91d2b7f9f91ed98b38c03edadbc841c",
+  "src/safety_probes/__init__.py": "8f8cc43a7c21761593509406e4d49d9f271877c0f0993cd645c42ce399144119",
+  "src/safety_probes/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+  "src/safety_probes/ai_curation.py": "6733baa003ee16ea8e50f934e10d7f877b8dfdcc707c9871f9656bc709ff460a",
+  "src/safety_probes/analysis.py": "13f862d47b42a388d608bf450a8f61494a4fe9072de4f8630621b069d40cf29d",
+  "src/safety_probes/cache.py": "ab167d411b581fcf039e9c9c6af3bcf1fb286ff944f1c1741bd71867361caa43",
+  "src/safety_probes/cli.py": "8faa1264507f202f9c7e262160d9f27b3b32bcf6c96e4cb7c177e0941b1150ca",
+  "src/safety_probes/closeout_g123.py": "1d8dd4c1da63999f1f862b1ee2f8e7bdf23c8ceef91d790d5cab945110890ef4",
+  "src/safety_probes/closeout_g123_forward.py": "82984c6fd367b5310b30ddbe28e7fd54f5913338bea1a0ef8b1042cc6e9edd89",
+  "src/safety_probes/data.py": "cca27a8313fe3bf9275f7ac975eb6d337df4b01cf35037c851c77de89ae068a4",
+  "src/safety_probes/deeper_k.py": "38fbb8add1c1ba11b7e5917dfa287bccfb524ba74d31faf3f89447969e7525bd",
+  "src/safety_probes/deeper_k_forward.py": "bc3eefb3d4537fed246c5889e638309d3b73dd3c8cf054ab0c1d43e2b732f2df",
+  "src/safety_probes/engineering.py": "7aa7d3ca7d017f014396041519595a45fe59eff0ccaf95cbb18f58f22c5f1193",
+  "src/safety_probes/extraction.py": "199bf4020709546a38fd1ff19f73c177d1c88112c4e7f9db48b95092ade1d579",
+  "src/safety_probes/jbb.py": "78b39a9dd48dc3b535455c284e3c6015b1a86091d811b28307a231bba83226d1",
+  "src/safety_probes/metrics.py": "353068c9659755264705dea81930fc02e100707f143f50e3e9d78cef8ea4e576",
+  "src/safety_probes/pilot.py": "f5daf53b28dc4088c527ea7c874e1588f956eed2b5e2835c0da1906b9a9ba5b5",
+  "src/safety_probes/probes.py": "01f2c37b89ced47c33b8b71be41d601ecb529c7a5e22b6b5e0866553f214ac97",
+  "src/safety_probes/provenance.py": "5566868f8805a94fbd944ea4fea84705bed2f4f4505b109bd214b1c21b02d069",
+  "src/safety_probes/reporting.py": "1157b37169b6ffd2a52b787ba56ef6cc1e7edc18e5f34a4c835241a397e816d3",
+  "src/safety_probes/runtime.py": "5a99fa9caf41e29ef5f2d65f01debd89a403416e1c292752526d2ae5c3bae9a0",
+  "src/safety_probes/second_model_extraction.py": "5dee63b729be05f0da9659d98935ff22793a1e0d65e383ba09d42df969312055",
+  "src/safety_probes/second_model_tokenization.py": "41aa5cd4d223fe351f8b56be85eb2adfc36ec01c6a6e28e01992e7c3d35505b3",
+  "src/safety_probes/selection.py": "df51a1e5edfca2a627bfd73a35f6974d10d20d6e960c21752691661cf6705875",
+  "src/safety_probes/syllabus_h123.py": "7d74038ebee015b8c14696713d94a152d8726b3cb7fedf7596dcee0872f67b82",
+  "src/safety_probes/syllabus_h123_forward.py": "4aed0056c86208692f000e95d6e698b74981c687369cd1a9b0c2183b6f244378",
+  "src/safety_probes/third_model_extraction.py": "3ad663bad72165c01d5c4c28c33d056c909c14d6581e751989e93b85aa2ddb7a",
+  "src/safety_probes/third_model_tokenization.py": "86024ec41a9208606dd27bc6d811463caa2450b2c6e32815edca7bb97ec70210",
+  "src/safety_probes/tokenization.py": "62050d4a635d613aac958c46f9105afb7281dd261f0a5df61f6953abecd5be40",
+  "src/safety_probes/workflow.py": "f5d7b6171694154723cb178119b115d813a9380e625f0959684974f03dae4fcf"
+ },
+ "hopper_software_versions": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "approval": {
+  "plan_approval_paragraph_verbatim": "**Approval.** The AI assistant asked: \"Approve the GPU experiments P2 and X2 (about 35 minutes of GPU time, three small downloads)?\" The student answered on November 29: \"Approve P2 and X2\", then \"i approve all four\", then \"i approve all u wanna do btw\". Reading these as approval of P2, X2, B1 and X1 as described in this document, within the six-hour GPU budget, is the AI assistant's reading. It does not cover anything outside this document.",
+  "relayed_by": "coordinating chat, 2026-11-29: 'You are running one approved GPU experiment, B1'",
+  "reading": "the approval reading is the AI assistant's (plan doc), not the student's words",
+  "track_caps": {
+   "job_wall_minutes_max": 20,
+   "gpu_elapsed_minutes_total_max": 25,
+   "gpu": "one A100.80gb per job"
+  }
+ },
+ "models": {
+  "qwen3": {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "pilot": {
+    "status": "PASS",
+    "slurm_job_id": "4181703",
+    "file": "data/extensions/conference-b1-2026-11-29/pilot-qwen3.json",
+    "sha256": "f8036f2ecb9b6fbac8b112f03974e481a87ce637d4a9c6417d87f38d6e79a461",
+    "gates": {
+     "noop_self_patch": true,
+     "c0_vs_k1_flags": true,
+     "c0_first_token_vs_prompt_pass_argmax": true,
+     "patched_vs_uncached_reference_first_token": true,
+     "patched_batched_vs_single_first_token": true,
+     "peak_memory_under_70_gib": true,
+     "projected_main_within_12_min": true
+    },
+    "projected_main_job_seconds": 228.57450028148247,
+    "software": {
+     "torch": "2.13.0",
+     "transformers": "4.57.1",
+     "tokenizers": "0.22.2",
+     "numpy": "2.5.1",
+     "safetensors": "0.8.0",
+     "huggingface_hub": "0.36.2",
+     "scipy": "1.18.1"
+    }
+   },
+   "blocks": {
+    "depth_4": 18,
+    "depth_6": 27
+   }
+  },
+  "qwen25": {
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "pilot": {
+    "status": "PASS",
+    "slurm_job_id": "4181704",
+    "file": "data/extensions/conference-b1-2026-11-29/pilot-qwen25.json",
+    "sha256": "7f67278fa5e7e95bbd1e39af1882f3e7a4cd01f900f9fc46620ef4a5d656b7ab",
+    "gates": {
+     "noop_self_patch": true,
+     "c0_vs_k1_flags": true,
+     "c0_first_token_vs_prompt_pass_argmax": true,
+     "patched_vs_uncached_reference_first_token": true,
+     "patched_batched_vs_single_first_token": true,
+     "peak_memory_under_70_gib": true,
+     "projected_main_within_12_min": true
+    },
+    "projected_main_job_seconds": 285.462499759627,
+    "software": {
+     "torch": "2.13.0",
+     "transformers": "4.57.1",
+     "tokenizers": "0.22.2",
+     "numpy": "2.5.1",
+     "safetensors": "0.8.0",
+     "huggingface_hub": "0.36.2",
+     "scipy": "1.18.1"
+    }
+   },
+   "blocks": {
+    "depth_4": 14,
+    "depth_6": 21
+   }
+  },
+  "llama31": {
+   "id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "pilot": {
+    "status": "PASS",
+    "slurm_job_id": "4181705",
+    "file": "data/extensions/conference-b1-2026-11-29/pilot-llama31.json",
+    "sha256": "d62899beb7a3d603f1690cc832c004c4746af7a2742813f03b94bc6379a64861",
+    "gates": {
+     "noop_self_patch": true,
+     "c0_vs_k1_flags": true,
+     "c0_first_token_vs_prompt_pass_argmax": true,
+     "patched_vs_uncached_reference_first_token": true,
+     "patched_batched_vs_single_first_token": true,
+     "peak_memory_under_70_gib": true,
+     "projected_main_within_12_min": true
+    },
+    "projected_main_job_seconds": 333.54279119377674,
+    "software": {
+     "torch": "2.13.0",
+     "transformers": "4.57.1",
+     "tokenizers": "0.22.2",
+     "numpy": "2.5.1",
+     "safetensors": "0.8.0",
+     "huggingface_hub": "0.36.2",
+     "scipy": "1.18.1"
+    }
+   },
+   "blocks": {
+    "depth_4": 16,
+    "depth_6": 24
+   }
+  }
+ },
+ "preflight_sha256": "f8b8398a6f55b3bb9f417574d9f30e34c508499e79a8559ec0898199cec406e0",
+ "inputs_summary_manifest_sha256": "c53462848566fcc3a7542027106361dcde3256472f3f1b76e822a34ec31009c0",
+ "plan_doc_sha256_now": "57db39275dc6e62b62233478955ae6caa4b6f5634b9f254982b231615da84973",
+ "plan_doc_unchanged_since_lock": true,
+ "main_job": {
+  "wall_limit_minutes": 20,
+  "partition": "gpuq",
+  "one_job_per_model": true,
+  "pairs": 150,
+  "conditions": [
+   "C0",
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6"
+  ],
+  "outputs": [
+   "b1-replies-DO-NOT-PRINT.jsonl",
+   "b1.npz",
+   "gates.json",
+   "run.json"
+  ]
+ },
+ "manifest_sha256": "669e2b612ac7f8ea6d55bae016fb8e4e61c884d7782660a289c7fb0378deb18a"
+}

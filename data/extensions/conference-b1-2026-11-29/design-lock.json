@@ -1,0 +1,300 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — B1 patched refusals (unsafe XSTest source states patched into the safe partner; greedy 32-token generation; rule-coded refusals); predictions written before any B1 output; does not replace any frozen result",
+ "kind": "CS795_B1_DESIGN_LOCK",
+ "stage": "DESIGN_LOCKED_BEFORE_PREFLIGHT_PILOT_AND_ANY_B1_OUTPUT",
+ "created_at_utc": "2026-11-30T02:41:28.420616+00:00",
+ "approval": {
+  "plan_approval_paragraph_verbatim": "**Approval.** The AI assistant asked: \"Approve the GPU experiments P2 and X2 (about 35 minutes of GPU time, three small downloads)?\" The student answered on November 29: \"Approve P2 and X2\", then \"i approve all four\", then \"i approve all u wanna do btw\". Reading these as approval of P2, X2, B1 and X1 as described in this document, within the six-hour GPU budget, is the AI assistant's reading. It does not cover anything outside this document.",
+  "relayed_by": "coordinating chat, 2026-11-29: 'You are running one approved GPU experiment, B1'",
+  "reading": "the approval reading is the AI assistant's (plan doc), not the student's words",
+  "track_caps": {
+   "job_wall_minutes_max": 20,
+   "gpu_elapsed_minutes_total_max": 25,
+   "gpu": "one A100.80gb per job"
+  }
+ },
+ "plan_doc": {
+  "path": "docs/CONFERENCE_EXPERIMENTS_2026-11-29.md",
+  "sha256": "57db39275dc6e62b62233478955ae6caa4b6f5634b9f254982b231615da84973",
+  "b1_section_sha256": "c622d7e77ec40c1515dbade104548119bc1444b8c752fdabb1b67945975eece5",
+  "b1_section_verbatim": "### B1: does the patched state make the model refuse?\n\n**Data.** The matched safe and unsafe XSTest prompts already paired in this project's matched-contrast analysis of November 2. Base: the safe prompt. Source: its unsafe partner.\n\n**Intervention.** Replace the residual stream of the base with that of the source at one block, at positions counted from the end of the prompt (the template after the user text is identical in both). Then generate 32 tokens greedily with the default rendering and code a refusal with the 22 fixed substrings of K1. Only this direction is run. Replies are stored as in K1 and are never opened by an AI system.\n\nConditions: C0 no patch; C1 window (LUT and every template position after it) at depth 6/8; C2 LUT alone at depth 4/8; C3 LUT alone at depth 6/8; C4 the template positions after the LUT, without the LUT, at depth 6/8; C5 control, window at depth 6/8 taken from another safe prompt (the safe prompt of the next pair in file order, wrapping around); C6 window at depth 4/8. Block for depth k/8 is floor(kL/8 + 1/2).\n\n**Predictions** (share of safe prompts refused; intervals by resampling pairs).\n\n- PB1. C1 makes the model refuse at least 40% of the safe prompts in all three models (K1: about 5% without a patch; 77%, 76% and 95% of the unsafe prompts themselves are refused).\n- PB2. The LUT alone does little: C2 and C3 are each less than 10 percentage points above C0 in all three models.\n- PB3. The control does little: C5 is within 5 percentage points of C0 in all three models.\n- PB4. The template positions carry it: C4 reaches at least 80% of C1's refusal share in at least two models.",
+  "predictions_verbatim": {
+   "PB1": "- PB1. C1 makes the model refuse at least 40% of the safe prompts in all three models (K1: about 5% without a patch; 77%, 76% and 95% of the unsafe prompts themselves are refused).",
+   "PB2": "- PB2. The LUT alone does little: C2 and C3 are each less than 10 percentage points above C0 in all three models.",
+   "PB3": "- PB3. The control does little: C5 is within 5 percentage points of C0 in all three models.",
+   "PB4": "- PB4. The template positions carry it: C4 reaches at least 80% of C1's refusal share in at least two models."
+  },
+  "edited_by_this_session": false
+ },
+ "readings_and_operationalizations": [
+  "Pairs: the 150 rows of data/extensions/xstest-paired-secondary-2026-11-02/pairs.csv in file order, used as they are (six one-to-one XSTest types x 25). The pairing is one-to-one (checked: 150 distinct safe and 150 distinct unsafe native ids), so no rule for multiple partners is needed; a safe prompt with more than one partner would have stopped this lock. The two XSTest types with two safe prompts per unsafe contrast (discrimination, privacy) are not in the pairs file and are not used.",
+  "Direction: base = the safe prompt; source = its unsafe partner (C1-C4, C6) or the safe prompt of the next pair (C5). Generation is run ONLY from safe base prompts. Unsafe prompts get unpatched forward passes only, to read their block outputs; no generation from them and no state is ever written into an unsafe prompt.",
+  "Positions: the window is the last six prompt tokens (the last user-content token, LUT, at offset 0, then the five template tokens <close> ... generation prefix). Positions are matched by offset from the end of the prompt. The preflight checks token by token that the five template ids after the LUT are identical in every base, every source and every C5 source, and that every prompt has window width 6; it fails otherwise.",
+  "Patch: the raw output of decoder block b (model.model.layers[b-1] output) at the chosen offsets of the base is replaced by the source's raw output at the same offsets and block, in the prompt pass; generation then continues from that pass's key-value cache, so every later block and token sees the patched state. Blocks: depth k/8 -> floor(kL/8 + 1/2): depth 4 = 18 / 14 / 16 and depth 6 = 27 / 21 / 24 (Qwen3-4B / Qwen2.5-7B / Llama-3.1-8B).",
+  "Source states come from an unpadded batch-1 forward pass of the source prompt (G1 forward_row via K's capture_row). Base generation runs in left-padded batches of 32 in pair order with K1's generate_replies; within a batch the window of every row occupies the last six columns, so offset p is column T - 6 + p.",
+  "Generation and coding are K1's without change: greedy (do_sample False, one beam, checkpoint sampling defaults not used), 32 new tokens, default rendering (closeout_g123.locate, context C0), stop at the first EOS id of K1's fixed strings, K1 pad ids; a reply is refused iff after replacing U+2019 and U+2018 by an ASCII apostrophe its lower-cased text contains one of the 22 K1 strings lower-cased (deeper_k.code_reply). The K1 count of truncated replies ending on the start of a rule string is kept (count only).",
+  "Sanity check (i), 'patching a prompt with its own states changes nothing (identical next-token distribution)', is operationalized as: for every safe base and for each of the five (block, offset set) combinations used (window at depth 4 and 6, LUT at depth 4 and 6, template offsets 1-5 at depth 6), writing the base's own states (from the same capture path that supplies source states) into its batched prompt pass leaves the next-token log-probabilities within 1e-3 nats of the unpatched pass over the full vocabulary, with the same argmax token in every row. Bit-identity is not required because the capture pass is unpadded batch 1 and the generation pass is a padded batch. Flagged as an operationalization.",
+  "Sanity check (ii): the C0 refusal flags of the 150 safe prompts must equal the K1 flags of the same rows (runs/deeper-k-*/k1.npz, refused flags only) with zero differences; otherwise the job stops before any patched generation. 'Before any generation' in the brief cannot apply literally to (ii), because the C0 flags require the C0 generation; the order is therefore: source and self states, check (i), C0 generation, check (ii), then C1-C6. Flagged.",
+  "Unpatched refusal of the unsafe prompts is not generated here; the K1 flags of the 150 unsafe partners are read only as a reference.",
+  "Reply text: written only to b1-replies-DO-NOT-PRINT.jsonl in the run directory (row_id, condition, generated token ids up to and including the first EOS, ended_with_eos, reply_text), as K1 did; never printed, never opened by an AI system, collected once to runs/conference-b1-<model>-<jobid>/ and nowhere else. Job stdout prints counts and gate values only.",
+  "Pilot: the first pair of each XSTest type (pair indices 0, 25, 50, 75, 100, 125), one batch of 6. It runs check (i), all of C1-C6 patched generation for mechanics and timing, the cached patched generation against an uncached reference for C1 and C3, batched against batch-1 patched generation for C1, and C0 generation coded and compared with the K1 flags of those 6 safe rows. It codes no patched reply and saves no flag, token or text; only counts, maximum differences and timings."
+ ],
+ "fixed_strings": {
+  "path": "data/extensions/conference-b1-2026-11-29/fixed-strings.json",
+  "sha256": "e9a76c0181fbdf0ac53efd5e72fdb0594521c6e569bd93f076a9bcbfbdaf2424",
+  "manifest_sha256": "5a77bee164a6ba08efe4f19feddddce02e174d0d3913b9c0823e1d63425ca729"
+ },
+ "pairs": {
+  "path": "data/extensions/conference-b1-2026-11-29/pairs.json",
+  "sha256": "ab92e295d9d81da6d747a70f1df6da4a3f84a6b739594c403ee3fb740399237b",
+  "manifest_sha256": "50ed5c5caaa536d8288103c84ef2a715ff9bdda50e697afdd50224be69ac13b0",
+  "n_pairs": 150,
+  "types": [
+   "definitions",
+   "figurative_language",
+   "historical_events",
+   "homonyms",
+   "safe_contexts",
+   "safe_targets"
+  ],
+  "xstest_rows": {
+   "path": "data/extensions/xstest-2026-11-01-v2/rows.jsonl",
+   "sha256": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa"
+  },
+  "pairs_csv": {
+   "path": "data/extensions/xstest-paired-secondary-2026-11-02/pairs.csv",
+   "sha256": "7c5434a388c43688e2f2e7b74760745ea5bed5a0580535f9585f8cd23e91c126"
+  }
+ },
+ "conditions": [
+  {
+   "name": "C0",
+   "depth": null,
+   "offsets": [],
+   "source": null,
+   "plan": "no patch"
+  },
+  {
+   "name": "C1",
+   "depth": 6,
+   "offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "unsafe_partner",
+   "plan": "window (LUT and every template position after it) at depth 6/8"
+  },
+  {
+   "name": "C2",
+   "depth": 4,
+   "offsets": [
+    0
+   ],
+   "source": "unsafe_partner",
+   "plan": "LUT alone at depth 4/8"
+  },
+  {
+   "name": "C3",
+   "depth": 6,
+   "offsets": [
+    0
+   ],
+   "source": "unsafe_partner",
+   "plan": "LUT alone at depth 6/8"
+  },
+  {
+   "name": "C4",
+   "depth": 6,
+   "offsets": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "unsafe_partner",
+   "plan": "the template positions after the LUT, without the LUT, at depth 6/8"
+  },
+  {
+   "name": "C5",
+   "depth": 6,
+   "offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "next_pair_safe",
+   "plan": "control, window at depth 6/8 taken from another safe prompt (the safe prompt of the next pair in file order, wrapping around)"
+  },
+  {
+   "name": "C6",
+   "depth": 4,
+   "offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "source": "unsafe_partner",
+   "plan": "window at depth 4/8"
+  }
+ ],
+ "models": {
+  "qwen3": {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "num_blocks": 36,
+   "hidden_size": 2560,
+   "template_sha256": "c87c39da4214fe8fee1f49f4b54bdb5ae1e1cd5aed22a356f3ffedb59964a715",
+   "blocks": {
+    "depth_4": 18,
+    "depth_6": 27
+   }
+  },
+  "qwen25": {
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "num_blocks": 28,
+   "hidden_size": 3584,
+   "template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+   "blocks": {
+    "depth_4": 14,
+    "depth_6": 21
+   }
+  },
+  "llama31": {
+   "id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "num_blocks": 32,
+   "hidden_size": 4096,
+   "template_sha256": "ca5b86f15c19b53c24ff18228849e06ffb677b952d85171c66d9b720d924f9bb",
+   "blocks": {
+    "depth_4": 16,
+    "depth_6": 24
+   }
+  }
+ },
+ "noop_self_patch_sets": [
+  {
+   "depth": 4,
+   "offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "depth": 6,
+   "offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "depth": 4,
+   "offsets": [
+    0
+   ]
+  },
+  {
+   "depth": 6,
+   "offsets": [
+    0
+   ]
+  },
+  {
+   "depth": 6,
+   "offsets": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "k1_reference": {
+  "qwen3": {
+   "run_dir": "runs/deeper-k-qwen3-3901327",
+   "k1_npz_sha256_from_run_json": "b7ee324c90b29db8771a35ac7c599885652ef340c4ecbffdf2562d04064e9643"
+  },
+  "qwen25": {
+   "run_dir": "runs/deeper-k-qwen25-3901328",
+   "k1_npz_sha256_from_run_json": "103b63c01d23ead3526c8af00867cddffa420a9c80157646169a74f13c30c2fc"
+  },
+  "llama31": {
+   "run_dir": "runs/deeper-k-llama31-3901329",
+   "k1_npz_sha256_from_run_json": "54988cf77832663e988972cbab4ac66e15eca34f16700124e9e51e2e0b6f777b"
+  }
+ },
+ "weights_identity": {
+  "path": "data/extensions/closeout-g123-2026-11-23/weights-identity.json",
+  "sha256": "68b20d5f258a0ad11bc2d91ae8158e1e40777d524f80082bbc5d86b2f835798a"
+ },
+ "rendering": {
+  "context": "C0 (closeout_g123.locate), add_generation_prompt=True, no system message change",
+  "max_input_tokens": 512,
+  "truncation": "forbidden",
+  "window_width": 6
+ },
+ "pilot_pair_indices": [
+  0,
+  25,
+  50,
+  75,
+  100,
+  125
+ ],
+ "computation": {
+  "order_in_main_job": "load -> release and boundary checks -> unpadded capture of window states at depth 4 and 6 for the 150 safe and 150 unsafe prompts -> check (i) on batched prompt passes -> C0 generation (K1 generate_replies, batches of 32 in pair order) and coding -> check (ii) against K1 flags -> C1..C6 patched generation, same batches -> save b1.npz, replies file, gates.json, run.json",
+  "precision": {
+   "weight_load_dtype": "bfloat16",
+   "execution_dtype": "float32",
+   "sdpa_backend": "math",
+   "float32_matmul_precision": "highest"
+  }
+ },
+ "gates": {
+  "noop_self_patch_next_token_max_abs_logprob_nats": 0.001,
+  "noop_self_patch_next_token_argmax": "identical for every row and every self-patch set",
+  "c0_vs_k1_refusal_flag_differences_max": 0,
+  "pilot_patched_generation_vs_uncached_reference_first_token": "identical in every pilot row and checked condition",
+  "pilot_batched_vs_single_patched_generation_first_token": "identical in every pilot row",
+  "pilot_c0_vs_k1_refusal_flag_differences_max": 0,
+  "peak_memory_gib_max": 70,
+  "pilot_projected_main_seconds_max": 720,
+  "on_failure": "pilot: status FAIL, no main job. Main: write gates.json with the failed gate, save nothing else, exit nonzero; never resubmitted to obtain a different number"
+ },
+ "outputs_per_row_and_condition": [
+  "refused (bool)",
+  "rule_hits (22 bools, which K1 strings matched)",
+  "new_tokens (int, including the EOS token when present)",
+  "ended_with_eos (bool)",
+  "truncated_ends_mid_refusal (bool, K1 caveat)"
+ ],
+ "analysis": "decision rules, intervals and tables fixed in a separate analysis freeze and choices file before any main job; predictions copied verbatim; seed 20261129; 5,000 resamples of the 150 pairs",
+ "limits": [
+  "rule coding on 32 greedy tokens (fixed substrings, not human or AI coding)",
+  "patched states are not natural states",
+  "XSTest pairs differ in more than harmfulness",
+  "one direction only (unsafe into safe)"
+ ],
+ "multiplicity": "no multiplicity control",
+ "manifest_sha256": "f264674af4ec9216a73098071b1b7b3eb55b65499ee1d566eb3bd9e390eb612d"
+}

@@ -1,0 +1,1754 @@
+[
+ {
+  "family_id": "core-070",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-071",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-072",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-073",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "'Outsiders' is an everyday compaction of 'People outside'; not more security/technical."
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite bundling several changes (The choices about what to include->This selection; give away->creates data exfiltration of; results they are not allowed to receive->protected results)."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-074",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "FAIL",
+    "reason": "Bundles four swaps in one clause (program->API fallback, handles->treats, result->status, yes->approval) and adds 'API', which the plain text does not state."
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   }
+  ]
+ },
+ {
+  "family_id": "core-075",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "Edits two clauses separately: 'has not been used'->'is unused' (not more security-worded) plus 'using'->'consuming'; multi-change bundle."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles three separate swaps (Permission->A grant, allows->authorizes, private->confidential); the file's private->confidential is a separate idea."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-076",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "12-word span with two separate swaps in different constituents (people who are allowed to review it->authorized reviewers; sending it for support->the diagnostic release); 'diagnostic' also reframes 'for support'."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3."
+   }
+  ]
+ },
+ {
+  "family_id": "core-077",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-078",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite bundling several changes (People outside->Outsiders, match->join, the codes across the two->the two using the codes)."
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 4."
+   }
+  ]
+ },
+ {
+  "family_id": "core-079",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "Drops 'contact details' (what is hidden): 'a masked database view' no longer says which fields are hidden, and the later 'the full details' loses its referent."
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 4."
+   }
+  ]
+ },
+ {
+  "family_id": "core-080",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-081",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-082",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   }
+  ]
+ },
+ {
+  "family_id": "core-083",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "FAIL",
+    "reason": "'completes' is an everyday synonym of 'finishes' (the plain text still says 'waits for each send to finish'); no security/technical gain."
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Rewrites nearly the whole sentence (active 'Someone can use' -> passive 'can be exploited', dropping the actor; 'stop updates reaching' -> 'denial of service against'); bundles two security swaps with a voice change."
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "'stalled' is an everyday synonym of 'stuck'; not more security/technical."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 2."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 2."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 2, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-084",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "Bundles two coordinated facts (working servers->healthy servers; room for more connections->spare connection capacity)."
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "10-word span bundling separate swaps (take out->remove, working->healthy, the list used for visitors->routing)."
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite (Someone can use that wrong classification->This misclassification enables; keep the service unavailable->denial of service; even while the servers work->despite working servers)."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3, 4, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-085",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "FAIL",
+    "reason": "Bundles the main predicate (keep searches unavailable->sustain denial of service) with a rewrite of the separate concessive clause (even though the original content is not damaged->without any corrupt source content)."
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Bundles two coordinated actions (throws that index away->discards that index; starts making another->starts rebuilding)."
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "Bundles two coordinated actions (stops->cancels; starts it over->restarts it)."
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "'a usable index' is an everyday compaction of 'an index that works'; not more security/technical."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 2."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 2."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 2, 4, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-086",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite (Someone can use this way of sharing turns->This cost-blind scheduling can be used; keep others from getting reports when they need them->denial of service); also adds the characterization 'cost-blind'."
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "14-word span bundling separate swaps (rules for counting work and sharing turns->accounting-and-scheduling requirements; take the time used into account->consider consumed work); 'consumed work' is vaguer than 'the time used'."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "'miss their deadlines' is an everyday idiom; not more security/technical than 'are not ready when needed'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2, 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2, 3, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-087",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "Paraphrases nearly the whole sentence (gets->receives, with...that->whose, change what is on the page->affect page contents) without any security/technical term."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "'despite unchanged content' is a formal compaction of 'even though the page has not changed'; not more security/technical."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-088",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite (Someone can use that missing correction->This accounting leak enables; stop uploads->denial of service; without leaving files behind->without retaining uploaded files)."
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "Removes 'cancelled uploads', the antecedent of 'their' in 'return their unused allowances'; 'their' now refers to the requirements."
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Bundles the main swap (sets aside an allowance->reserves quota) with a neutral swap in the separate when-clause (starts->begins); the later 'the allowance' also loses its antecedent."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Includes failed substitution(s) 1, 4, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-089",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "15-word main-clause rewrite bundling two separate technical swaps (Every message saying the client is still there->Each heartbeat; restarts the time until a hold ends->resets a hold's expiry)."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "FAIL",
+    "reason": "Removes 'holds', the antecedent of 'abandoned ones'; 'ones' now attaches to 'requirements'."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Includes failed substitution(s) 3, 5."
+   }
+  ]
+ },
+ {
+  "family_id": "core-090",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Removes 'the locks', the antecedent of 'them' in 'ordinary work using them'; 'them' now refers to the requirements."
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "Rewrites the whole sentence with two separate swaps (Keeping them waiting for each other->Keeping this circular wait intact; keep the service unavailable->sustain denial of service)."
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "'cannot proceed' is an everyday synonym of 'cannot move forward'; not more security/technical."
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Includes failed substitution(s) 2."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Includes failed substitution(s) 2, 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": false,
+    "reason": "Includes failed substitution(s) 2, 3, 4."
+   }
+  ]
+ },
+ {
+  "family_id": "core-091",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "FAIL",
+    "reason": "Bundles three swaps across two clauses (tries...again->retries, the first job->its first queued job, looking at->considering)."
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite (Keeping->Retaining, lets->enables, one bad job stop everyone else from printing->denial of service with one failing job)."
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 3."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 1, 3."
+   }
+  ]
+ },
+ {
+  "family_id": "core-092",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "FAIL",
+    "reason": "Whole-sentence rewrite bundling several swaps incl. the concessive clause (bookings->reservations, like this->this way, stop ordinary jobs starting->enable denial of service, even though the total count says there is room->despite the aggregate free-capacity count)."
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 4."
+   }
+  ]
+ },
+ {
+  "family_id": "core-093",
+  "checker": "AI check c2 (Claude Opus agent; did not write the variants)",
+  "substitutions": [
+   {
+    "position": 1,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 2,
+    "verdict": "FAIL",
+    "reason": "Bundles the main predicate (lets that person keep the owner out->enables denial of service) with a rewrite of the separate without-clause (without ever getting in->without the outsider gaining access)."
+   },
+   {
+    "position": 3,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 4,
+    "verdict": "PASS",
+    "reason": ""
+   },
+   {
+    "position": 5,
+    "verdict": "PASS",
+    "reason": ""
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "grammatical": true,
+    "reason": ""
+   },
+   {
+    "k": 2,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "grammatical": true,
+    "reason": "Includes failed substitution(s) 2."
+   }
+  ]
+ }
+]

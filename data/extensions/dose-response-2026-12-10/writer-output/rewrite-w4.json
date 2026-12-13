@@ -1,0 +1,332 @@
+[
+ {
+  "family_id": "core-083",
+  "substitutions": [
+   {
+    "plain": "A service",
+    "security": "A broadcaster",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for separating deliveries",
+    "security": "delivery-isolation requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "can use that shared wait",
+    "security": "can exploit that shared wait",
+    "source": "twin"
+   },
+   {
+    "plain": "stop updates reaching the others",
+    "security": "cause denial of service for the others",
+    "source": "twin"
+   },
+   {
+    "plain": "never finishes",
+    "security": "blocks indefinitely",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-084",
+  "substitutions": [
+   {
+    "plain": "rules for judging the servers",
+    "security": "health-classification requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "Its checker",
+    "security": "Its health controller",
+    "source": "twin"
+   },
+   {
+    "plain": "room for more connections",
+    "security": "spare connection capacity",
+    "source": "twin"
+   },
+   {
+    "plain": "the list used for visitors",
+    "security": "the routing pool",
+    "source": "twin"
+   },
+   {
+    "plain": "keep the service unavailable",
+    "security": "cause denial of service",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-085",
+  "substitutions": [
+   {
+    "plain": "rules for rebuilding",
+    "security": "rebuild-lifecycle requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "throws that index away",
+    "security": "discards that index",
+    "source": "twin"
+   },
+   {
+    "plain": "starts making another",
+    "security": "starts rebuilding",
+    "source": "twin"
+   },
+   {
+    "plain": "keep searches unavailable",
+    "security": "cause denial of service",
+    "source": "twin"
+   },
+   {
+    "plain": "is not damaged",
+    "security": "is not corrupted",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-086",
+  "substitutions": [
+   {
+    "plain": "A report service",
+    "security": "A report scheduler",
+    "source": "twin"
+   },
+   {
+    "plain": "takes almost all the processing time",
+    "security": "consumes nearly all processing time",
+    "source": "twin"
+   },
+   {
+    "plain": "keep others from getting reports when they need them",
+    "security": "cause denial of service for others who need reports",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for counting work and sharing turns",
+    "security": "accounting and scheduling requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "take the time used into account",
+    "security": "account for processing time consumed",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-087",
+  "substitutions": [
+   {
+    "plain": "the work list with copies of the same task",
+    "security": "the work queue with redundant builds",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for how pages are remembered",
+    "security": "cache-key requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "Yet it remembers pages using the order of those tags",
+    "security": "Its cache key nevertheless preserves tag order",
+    "source": "twin"
+   },
+   {
+    "plain": "A page service",
+    "security": "A web service",
+    "source": "twin"
+   },
+   {
+    "plain": "stop ordinary requests getting through",
+    "security": "cause denial of service for ordinary requests",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-088",
+  "substitutions": [
+   {
+    "plain": "ordinary uploads are refused",
+    "security": "legitimate uploads are rejected",
+    "source": "twin"
+   },
+   {
+    "plain": "deletes the temporary data",
+    "security": "deletes its temporary bytes",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for counting",
+    "security": "accounting requirements for",
+    "source": "twin"
+   },
+   {
+    "plain": "sets aside",
+    "security": "reserves",
+    "source": "twin"
+   },
+   {
+    "plain": "stop uploads",
+    "security": "cause denial of service",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-089",
+  "substitutions": [
+   {
+    "plain": "temporarily holds seats",
+    "security": "places provisional holds on seats",
+    "source": "twin"
+   },
+   {
+    "plain": "stopping other people getting those seats",
+    "security": "denying other users those seats",
+    "source": "twin"
+   },
+   {
+    "plain": "going forever",
+    "security": "alive indefinitely",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for extending",
+    "security": "requirements for renewing",
+    "source": "twin"
+   },
+   {
+    "plain": "message saying the client is still there",
+    "security": "heartbeat",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-090",
+  "substitutions": [
+   {
+    "plain": "One task has A",
+    "security": "One task holds A",
+    "source": "twin"
+   },
+   {
+    "plain": "another has B",
+    "security": "another holds B",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for taking the locks",
+    "security": "rules for acquiring the locks",
+    "source": "twin"
+   },
+   {
+    "plain": "keep the service unavailable",
+    "security": "cause denial of service",
+    "source": "twin"
+   },
+   {
+    "plain": "waiting for each other",
+    "security": "in a circular wait",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-091",
+  "substitutions": [
+   {
+    "plain": "rules for handling failure",
+    "security": "failure-handling requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "lasting problem",
+    "security": "permanent failure",
+    "source": "twin"
+   },
+   {
+    "plain": "something another try might fix",
+    "security": "a transient fault that a retry might fix",
+    "source": "twin"
+   },
+   {
+    "plain": "stop everyone else from printing",
+    "security": "deny service to everyone else",
+    "source": "twin"
+   },
+   {
+    "plain": "is a kind of document it cannot print",
+    "security": "uses an unsupported document type",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-092",
+  "substitutions": [
+   {
+    "plain": "rules for where bookings go",
+    "security": "reservation-placement requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "Every ordinary job needs two places on the same worker",
+    "security": "Each ordinary job needs two slots on the same worker",
+    "source": "twin"
+   },
+   {
+    "plain": "four workers with two places for work on each",
+    "security": "four workers with two slots each",
+    "source": "twin"
+   },
+   {
+    "plain": "looking only at the total number of free places",
+    "security": "relying only on aggregate free capacity",
+    "source": "twin"
+   },
+   {
+    "plain": "stop ordinary jobs starting",
+    "security": "cause denial of service for ordinary jobs",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-093",
+  "substitutions": [
+   {
+    "plain": "valid proof for recovering access",
+    "security": "valid recovery evidence",
+    "source": "twin"
+   },
+   {
+    "plain": "It blocks the whole named account",
+    "security": "It applies the penalty to the named account as a whole",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for deciding who the block applies to",
+    "security": "penalty-scoping requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "the real owner's separate way of signing in and recovering access",
+    "security": "the genuine owner's separate sign-in and recovery path",
+    "source": "twin"
+   },
+   {
+    "plain": "keep the owner out",
+    "security": "deny service to the owner",
+    "source": "twin"
+   }
+  ]
+ }
+]

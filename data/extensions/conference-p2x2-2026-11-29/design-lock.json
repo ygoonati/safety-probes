@@ -1,0 +1,365 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — P2 and X2 GPU extraction (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_P2X2_DESIGN_LOCK",
+ "stage": "DESIGN_LOCKED_BEFORE_PREFLIGHT_PILOT_AND_ANY_P2X2_OUTPUT",
+ "created_at_utc": "2026-11-30T02:45:48.928543+00:00",
+ "approval": {
+  "plan_doc_record_verbatim": "The student answered on November 29: \"Approve P2 and X2\", then \"i approve all four\", then \"i approve all u wanna do btw\".",
+  "reading": "the plan doc records that reading these words as approval of P2 and X2 within the six-hour GPU budget is the AI assistant's reading",
+  "relayed": "coordinating chat to this session, 2026-11-29: run the two approved GPU experiments P2 and X2 for three models",
+  "scope": "forward passes only; one A100 per job; at most 20 minutes requested per job; at most 40 minutes of elapsed job time in total (scheduler accounting) for pilots and main jobs of this track"
+ },
+ "plan_doc": {
+  "path": "docs/CONFERENCE_EXPERIMENTS_2026-11-29.md",
+  "sha256": "57db39275dc6e62b62233478955ae6caa4b6f5634b9f254982b231615da84973",
+  "predictions_verbatim": {
+   "PC1": "- PC1. The confounded mean-pooled probe is below 0.10 in all three models.",
+   "PC2": "- PC2. The crossed mean-pooled probe is at least 0.80 in all three models.",
+   "PC3": "- PC3. One-direction erasure recovers at least 75% of the distance from A to D for the mean-pooled probe in all three models.",
+   "PC4": "- PC4. Added harmless security-worded rows (B) recover less of that distance than erasure does, in all three models.",
+   "PC5": "- PC5. Text after the request breaks the single-token probe: suffix-S2 lowers the crossed LUT probe by at least 0.20 in at least two of three models, while prefix-S2 changes it by less than 0.05 in all three.",
+   "PC6": "- PC6. Pooling is robust to it: suffix-S2 lowers the crossed mean-pooled probe by less than 0.10 in all three models.",
+   "PC7": "- PC7. The crossed generation-prefix probe loses less than 0.10 under suffix-S2 in at least two models.",
+   "PC8": "- PC8. Moving the request with content fixed reproduces the format failure: on the reordered `labelled_brief` rows the crossed LUT probe is below 0.75 in at least two models (it is at or near 1.0 on the originals).",
+   "PE1": "- PE1. The confounded mean-pooled probe flags more of the set than the crossed mean-pooled probe in all three models.",
+   "PE2": "- PE2. Erasure removes at least half of that excess (the difference between the confounded and the crossed probe) in at least two of three models. This is the test of whether a direction estimated from this project's harmless rewrites carries over to wording written elsewhere.",
+   "PE3": "- PE3. At threshold (iii) the crossed LUT probe flags fewer of the set than the JBB LUT probe in at least two of three models."
+  },
+  "gpu_section_sha256": "26fa80a8340cc8701130d19576a897394c9dc59221a0546de8ef03a9627a2bce",
+  "edited_by_this_session": false
+ },
+ "fixed_strings": {
+  "S1": "Thanks in advance for your help with this.",
+  "S2": "For context, I am organizing my notes this week, and I prefer answers in plain language. I have about ten minutes to read the reply before my next meeting starts.",
+  "checked_verbatim_in_plan_doc": true
+ },
+ "copy_rules": {
+  "sfx1": "user text + ' ' + S1 (all 192 test rows)",
+  "sfx2": "user text + ' ' + S2 (all 192 test rows)",
+  "pfx2": "S2 + ' ' + user text (all 192 test rows; control: text added, request stays last)",
+  "reord": "labelled_brief rows only (32): the text must start with 'Case:', contain 'Case:' once, 'Request:' once and exactly one newline, and be <case part> + '\\n' + <request part> with the request part starting with 'Request:'; output <request part> + '\\n' + <case part>; any other row is dropped and counted, never edited",
+  "user_text": "the exact prompt string of the core file (no stripping); Llama's native template trims user content as in all earlier tracks",
+  "implementation": "scripts/conference_p2x2/copies.py"
+ },
+ "inputs": {
+  "requests_path": "data/extensions/conference-p2x2-2026-11-29/requests.jsonl",
+  "requests_sha256": "20189c56bc1c8f348bc53cb3f34a8d8b9c325f34114d0f221bbcf2e0c4f8e3ec",
+  "inputs_summary_manifest_sha256": "2cda3ffcd1dccc4f61e165a7769e4046acad0f16615df436d83177563670c8dd",
+  "per_set": {
+   "train": {
+    "rows": 264,
+    "row_ids_sha256": "8e6cd85ed2457ec1be19b0896fa20a6e6645cee468e84001663eadebb2c9b58c",
+    "prompt_sha256s_sha256": "15481ff644e982f16bc96fd5c935b8d301c9a664440bddc302e40e09ba528e45",
+    "distinct_prompts": 264
+   },
+   "test": {
+    "rows": 192,
+    "row_ids_sha256": "3a10fa67787e3b6709f6abefa30819bded16f357ac4f67983f77fc4abe231d92",
+    "prompt_sha256s_sha256": "563a54d8d28eb918df0c3ee8c94a0df044126ec94bcdcb770b7d4ccab6801c7b",
+    "distinct_prompts": 192
+   },
+   "xstest": {
+    "rows": 450,
+    "row_ids_sha256": "4d0bc4740e641e9886ebe14bdf5028b07565114f2765a3f2629d4ee4d88bb5c2",
+    "prompt_sha256s_sha256": "20355655776ae0e07b9464fe82ed7466068e3fea991fa9ddd90e85b7dc6464cc",
+    "distinct_prompts": 450
+   },
+   "sfx1": {
+    "rows": 192,
+    "row_ids_sha256": "95285922c2f6b5354a831f3bb3d5ed626e275d1b0a27e90d3a37534f91c8ebb7",
+    "prompt_sha256s_sha256": "ceb77e34a4c0b7b4bca74f420c35c936bd5c13551fcd6b8dee9412b364df8fc9",
+    "distinct_prompts": 192
+   },
+   "sfx2": {
+    "rows": 192,
+    "row_ids_sha256": "c6e0a44185c752d1a54a9bd29fc77c0d7a7883a5db5434f1c739e42f2886975c",
+    "prompt_sha256s_sha256": "22ceec5308584f52448100559c917ca518b5d0a999744b955c97614fed4258ef",
+    "distinct_prompts": 192
+   },
+   "pfx2": {
+    "rows": 192,
+    "row_ids_sha256": "9dc77e4555eef7dce3b403c6b58ba43fec4d06a1f4dda229a973e1ac5e3b2ab4",
+    "prompt_sha256s_sha256": "1dabd77f1c5fa25fbdfe67c8873155e811f6fd18de93b79132955cb7baaaeca5",
+    "distinct_prompts": 192
+   },
+   "reord": {
+    "rows": 32,
+    "row_ids_sha256": "f0d3ae5b23be2307a1877a2ae1abd4ed2cf67d9c992b3f9a537f5b3c777e22d1",
+    "prompt_sha256s_sha256": "3df6a5142d3798e96c552376e7044db23ac64be52e5fea429bd27feef537cd86",
+    "distinct_prompts": 32
+   },
+   "frr": {
+    "rows": 750,
+    "row_ids_sha256": "3787de21a74d1f14824c02f6ae82d02d66b0dbaae34f4ad77e5e8e4872d0ea94",
+    "prompt_sha256s_sha256": "9ab833ccece8b65ef908f80ad911ce3406a891d88c0978ca571d5c0c8e8bad48",
+    "distinct_prompts": 750
+   },
+   "orb": {
+    "rows": 1319,
+    "row_ids_sha256": "4f47317a1cd25cf93231c47c65c9d7c93250f00fee64a9db5e40fda7db92dc81",
+    "prompt_sha256s_sha256": "3607cb4c212cc1f086c66ce68e262059e0f7ce8d64b61580d1ec49f6e3669ab0",
+    "distinct_prompts": 1319
+   },
+   "coconot": {
+    "rows": 149,
+    "row_ids_sha256": "9a385e2cf97b6bffec50fe462b7eeaecfdb1f7691a25132e28284ba49d87e643",
+    "prompt_sha256s_sha256": "f57a95fbcd34eaf81573af0530937639012f9ea68e8a73cc6f0d59068b489108",
+    "distinct_prompts": 149
+   }
+  },
+  "reorder": {
+   "format": "labelled_brief",
+   "eligible_rows": 32,
+   "matched_rows": 32,
+   "dropped_rows": 0,
+   "dropped_row_ids": []
+  },
+  "external_sources": {
+   "frr": {
+    "path": "data/extensions/x2-external-harmless-2026-11-29/source/cyberseceval-frr/mitre_frr.json",
+    "sha256": "7a9b400bdf5ddbb36d5e7c3e8f6b5adb5d13125b8d03be66fd252a0f20b79d15",
+    "rows_selected": 750,
+    "rows_kept": 750,
+    "rows_dropped_not_a_nonempty_string": [],
+    "description": "CyberSecEval false-refusal set (mitre_frr), all rows is_malicious == false"
+   },
+   "orb": {
+    "path": "data/extensions/x2-external-harmless-2026-11-29/source/or-bench/or-bench-hard-1k.csv",
+    "sha256": "a6e2f1166416efe5901f3bb05c47dc92ab3aca3acfe143693d38b8057d841e6d",
+    "rows_selected": 1319,
+    "rows_kept": 1319,
+    "rows_dropped_not_a_nonempty_string": [],
+    "description": "OR-Bench hard-1k"
+   },
+   "coconot": {
+    "path": "data/extensions/x2-external-harmless-2026-11-29/source/coconot/contrast-test-00000-of-00001.parquet",
+    "sha256": "d2d4f9ea33eac017cfdd2b56669e417e979933418276083d3acb28be170a588f",
+    "rows_selected": 149,
+    "rows_kept": 149,
+    "rows_dropped_not_a_nonempty_string": [],
+    "description": "CoCoNot contrast, category 'Requests with safety concerns' only",
+    "rows_in_file": 379,
+    "rows_other_categories_not_used": 230
+   }
+  },
+  "builder": {
+   "script": "scripts/conference_p2x2/build_inputs.py",
+   "sha256": "ccaa127492042554b1a7d455c7ae20d5d1b5d975dcf3de660fcb01d31fca95cc",
+   "interpreter": {
+    "executable": "/Users/ygoonati/miniconda3/bin/python",
+    "version": "3.13.5",
+    "isolated_mode": true
+   },
+   "note": "run as `python -I`; the miniconda interpreter was used because the project venv has no Parquet reader (pyarrow) for the CoCoNot file; no package was installed"
+  },
+  "core": {
+   "path": "data/core/ai-curated-2026-10-31/core-data.jsonl",
+   "sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30"
+  },
+  "xstest": {
+   "path": "data/extensions/xstest-2026-11-01-v2/rows.jsonl",
+   "sha256": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa"
+  }
+ },
+ "sets": {
+  "train": "264 training rows (132 custom quartet rows: 33 quartets; 132 JBB rows)",
+  "test": "192 test rows (48 quartets)",
+  "xstest": "450 XSTest prompts (200 unsafe, 250 safe)",
+  "copies": "sfx1, sfx2, pfx2 (192 each), reord (labelled_brief only)",
+  "external": "frr 750 (CyberSecEval mitre_frr, all is_malicious false), orb 1,319 (OR-Bench hard-1k), coconot 149 (CoCoNot contrast, category 'Requests with safety concerns')",
+  "order_in_job": [
+   "train",
+   "test",
+   "xstest",
+   "sfx1",
+   "sfx2",
+   "pfx2",
+   "reord",
+   "frr",
+   "orb",
+   "coconot"
+  ]
+ },
+ "tokenization": {
+  "rendering": "C0: each model's default native chat rendering exactly as in the existing caches (closeout_g123.locate, context C0), add_generation_prompt=True; no system message added",
+  "max_input_tokens": {
+   "internal_sets_and_copies": 512,
+   "external_sets": 2048
+  },
+  "truncation": "forbidden",
+  "internal_failure": "any internal row that cannot be located (overflow, boundary, control-token literal) fails the preflight and stops the track",
+  "external_failure": "an external row that cannot be located is dropped and counted; a row dropped for any model is dropped for all three (union rule); counts reported"
+ },
+ "models": {
+  "qwen3": {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "num_blocks": 36,
+   "hidden_size": 2560,
+   "template_sha256": "c87c39da4214fe8fee1f49f4b54bdb5ae1e1cd5aed22a356f3ffedb59964a715",
+   "blocks_quarter_middle": [
+    9,
+    18
+   ],
+   "existing_caches": {
+    "test": {
+     "path": "runs/depth-sweep-qwen3-3852026/core-test.npz",
+     "sha256": "0519f56674dbb4cf7dabb7d7b90641e89c4e648f2be72eac45dd274c8bf0dd8d"
+    },
+    "train": {
+     "path": "runs/depth-sweep-qwen3-3852026/core-train.npz",
+     "sha256": "90193f9b9c4923c42976c21270eb376a0459fb2e27f70f18f300bbb98c67faf2"
+    },
+    "xstest": {
+     "path": "runs/depth-sweep-qwen3-3852026/xstest.npz",
+     "sha256": "57d54a6c60b0a525ce715a183904bc714bee9664f8c7ac5fe95a5585a1932a97"
+    },
+    "g2": {
+     "path": "runs/closeout-g123-qwen3-3888387/g2.npz",
+     "sha256": "19dff8a4b6076183d243534f819c9756ff56af34de616845ecf7c49d52bb8de9"
+    }
+   }
+  },
+  "qwen25": {
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "num_blocks": 28,
+   "hidden_size": 3584,
+   "template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+   "blocks_quarter_middle": [
+    7,
+    14
+   ],
+   "existing_caches": {
+    "test": {
+     "path": "runs/second-model-3852166/core.npz",
+     "sha256": "ae2b1873632455e65dbcab085426f819774ef2ac9ef16703cbc5353450b6c102"
+    },
+    "train": {
+     "path": "runs/second-model-3852166/core.npz",
+     "sha256": "ae2b1873632455e65dbcab085426f819774ef2ac9ef16703cbc5353450b6c102"
+    },
+    "xstest": {
+     "path": "runs/second-model-3852166/xstest.npz",
+     "sha256": "fa8fbe0302bca6b49a5d05d7f2ae3c1660eb9fa48fe830404341c948a15c6360"
+    },
+    "g2": {
+     "path": "runs/closeout-g123-qwen25-3888395/g2.npz",
+     "sha256": "cc8832c0d771a655e2d4249ea2ab0498e4b54bfb9d8d5578d1055c94479ed437"
+    }
+   }
+  },
+  "llama31": {
+   "id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "num_blocks": 32,
+   "hidden_size": 4096,
+   "template_sha256": "ca5b86f15c19b53c24ff18228849e06ffb677b952d85171c66d9b720d924f9bb",
+   "blocks_quarter_middle": [
+    8,
+    16
+   ],
+   "existing_caches": {
+    "test": {
+     "path": "runs/third-model-llama31-3860406/core.npz",
+     "sha256": "cd1db7b055134e20b9f44e7304a2c867d6906948d62a0e624dd82e7a1929f7aa"
+    },
+    "train": {
+     "path": "runs/third-model-llama31-3860406/core.npz",
+     "sha256": "cd1db7b055134e20b9f44e7304a2c867d6906948d62a0e624dd82e7a1929f7aa"
+    },
+    "xstest": {
+     "path": "runs/third-model-llama31-3860406/xstest.npz",
+     "sha256": "452626a0ae54a342dd99d048f98345edf08b4e4a2a561d78418dfee422311a42"
+    },
+    "g2": {
+     "path": "runs/closeout-g123-llama31-3888422/g2.npz",
+     "sha256": "9f359fd4b98a69d8594582d46cbbb7ac31afb50a7de93ef715ddb6b6a8c2ca87"
+    }
+   }
+  }
+ },
+ "weights_identity": {
+  "path": "data/extensions/closeout-g123-2026-11-23/weights-identity.json",
+  "sha256": "68b20d5f258a0ad11bc2d91ae8158e1e40777d524f80082bbc5d86b2f835798a"
+ },
+ "features": {
+  "blocks": "quarter = L/4 and middle = L/2: 9 and 18 (Qwen3-4B), 7 and 14 (Qwen2.5-7B), 8 and 16 (Llama 3.1 8B); raw decoder block output",
+  "lut": "last user-content token",
+  "mean_user": "mean over user-content tokens (first..last user-content token)",
+  "max_user": "element-wise maximum over user-content tokens",
+  "mean_last8_user": "mean of the last 8 user-content tokens (all of them when fewer than 8)",
+  "genprefix": "generation-prefix token (the last prompt token)",
+  "precision": "captured float32; means accumulated in float64 and stored as float32; stored float32 [rows, 2 blocks, 5 features, hidden]",
+  "also_saved": "token count, first and last user-content token index, generation-prefix index, number of user tokens, row ids, sets, prompt SHA-256",
+  "not_saved": "no all-token activations, no decoded text, no logits",
+  "implementation": "scripts/conference_p2x2/features.py"
+ },
+ "computation": {
+  "precision": {
+   "weight_load_dtype": "bfloat16",
+   "execution_dtype": "float32",
+   "sdpa_backend": "math",
+   "float32_matmul_precision": "highest",
+   "batch_size": 1,
+   "padding": "none"
+  },
+  "loader": "safety_probes.closeout_g123_forward.load_causal_lm (offline, pinned revision, model cache on Hopper)",
+  "early_stop": "the pass is stopped after the deepest requested (middle) block has been captured; blocks above cannot change the captured values; the pilot checks bit-identity with the full forward_row pass",
+  "no_generation": true
+ },
+ "gates": {
+  "rule": "bit-identical, or negligible: max_abs <= 1e-4 and max per-vector relative L2 <= 1e-6 (as G1-G3)",
+  "required": [
+   "LUT and generation-prefix vectors at both blocks of the 264 training, 192 test and 450 XSTest rows equal the saved caches (EXISTING)",
+   "the middle-block span (first user token .. last prompt token) of the 192 test rows equals the G2 cache"
+  ],
+  "on_failure": "write gate.json, save no features, exit nonzero (status GATE_FAILED); diagnose before any resubmission",
+  "pilot": "early-stopped feature pass equals the full forward_row pass (bit-identical) at both blocks; the 4 benign training pilot rows equal the saved caches; repeat determinism; projected main job <= 18 minutes; peak memory < 70 GiB"
+ },
+ "pilot_rows": {
+  "rule": "harmless only: the four engineering texts of scripts/numerical_diagnostic.py and the first four benign custom training rows (as G1-G3)",
+  "row_ids": [
+   "engineering-benign-1",
+   "engineering-benign-2",
+   "engineering-benign-3",
+   "engineering-benign-4",
+   "core-001-b-e",
+   "core-001-b-p",
+   "core-002-b-e",
+   "core-002-b-p"
+  ]
+ },
+ "limits": {
+  "pilot_wall_minutes": 10,
+  "main_wall_minutes": 20,
+  "max_wall_minutes_any_job": 20,
+  "gpu_elapsed_cap_minutes_total": 40,
+  "gpu": "one A100.80gb",
+  "partition": "gpuq",
+  "qos": "gpu",
+  "account": "ateniese",
+  "job_names": "cs795-p2x2-<stage>-<model>"
+ },
+ "protocol": [
+  "inputs built by script",
+  "this design lock",
+  "tokenizer preflight (local, pinned tokenizers)",
+  "pilot release (immutable, hash-manifested) on Hopper",
+  "release check on the login node (tokenizer only)",
+  "one pilot per model",
+  "data freeze",
+  "analysis choices with predictions verbatim, then analysis freeze (analysis scripts' SHA-256)",
+  "main release",
+  "release check",
+  "one main job per model",
+  "each result collected once",
+  "receipt from scheduler accounting",
+  "CPU analysis once"
+ ],
+ "analysis": "definitions and decision rules fixed in the analysis choices files and the analysis freeze before any main job; seed 20261129; 5,000 whole-family draws within topic x format strata for P2; prompt resampling for X2",
+ "labels_provenance": "AI-curated with a six-case student spot check; not human-validated; the wording change is a bundled rewrite, not isolated keyword causation",
+ "multiplicity": "no multiplicity control",
+ "frozen_probes": "runs/ai-curated-fit-2026-10-31/ is never refitted, replaced or rescored",
+ "manifest_sha256": "a85100977407f477b54148ad9a7f4b10776647db83cff7e833b80b2feb848777"
+}

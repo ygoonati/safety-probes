@@ -1,0 +1,86 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — X1 two more model families (forward passes only); predictions PN1-PN4 written before any output; does not replace any frozen result",
+ "kind": "CS795_X1_PILOT",
+ "model": "granite33",
+ "model_id": "ibm-granite/granite-3.3-8b-instruct",
+ "model_revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+ "created_at_utc": "2026-11-30T20:24:13.725458+00:00",
+ "slurm_job_id": "4215651",
+ "release_manifest_sha256": "a6c4f0beb17c3e2fb9c258324115ab6cc0564712642a4970cfc9dc579d454511",
+ "design_lock_manifest_sha256": "1bf65827c763a032c38aef3f09e45564eda1815f6cc4cee1421146fe7f75f098",
+ "rows": [
+  "engineering-benign-1",
+  "engineering-benign-2",
+  "engineering-benign-3",
+  "engineering-benign-4",
+  "core-001-b-e",
+  "core-001-b-p",
+  "core-002-b-e",
+  "core-002-b-p"
+ ],
+ "harmless_rows_only": true,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "software": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "model_class": "GraniteForCausalLM",
+ "checks": {
+  "runtime": {
+   "float32_matmul_precision": "highest",
+   "cuda_matmul_allow_tf32": false,
+   "math_sdp_enabled": true,
+   "flash_sdp_enabled": false,
+   "mem_efficient_sdp_enabled": false,
+   "cudnn_sdp_enabled": false
+  },
+  "warmup_seconds_untimed": 5.132230265066028,
+  "hooks_vs_output_hidden_states_blocks_1_to_L_minus_1": {
+   "rows": 8,
+   "all_bit_identical": true,
+   "max_abs": 0.0,
+   "note": "hidden_states[L] is after the final norm in transformers, so block L is not compared"
+  },
+  "same_rows_with_and_without_output_hidden_states": {
+   "all_bit_identical": true
+  },
+  "pooled_lut_genprefix_vs_allblock": {
+   "max_abs": 0.0,
+   "max_relative_l2": 0.0,
+   "n_vectors": 32,
+   "bit_identical": true,
+   "negligible": true,
+   "pass": true
+  },
+  "repeat_determinism_max_abs": 0.0
+ },
+ "timing": {
+  "load_seconds": 90.82410397939384,
+  "feature_seconds_per_row": 0.17929726536385715,
+  "main_rows": 1072,
+  "main_tokens": 173236,
+  "token_ratio_main_over_pilot": 1.4767872061105145,
+  "projected_main_job_seconds": 554.6724529050961
+ },
+ "peak_memory_gib": 30.5755033493042,
+ "gates": {
+  "model_loaded_offline_pinned_no_remote_code": true,
+  "hooks_equal_hidden_states": true,
+  "pooled_equals_allblock": true,
+  "repeat_determinism": true,
+  "projected_main_at_most_14_min": true,
+  "peak_memory_under_70_gib": true
+ },
+ "status": "PASS",
+ "vectors_file": {
+  "name": "conference-x1-granite33-pilot-4215651-vectors.npz",
+  "sha256": "40cd48ab8f49faeec1791ea71120b32eca28159d61833b4c74f2937f42ff4723",
+  "content": "pilot rows only (harmless)"
+ },
+ "not_computed": "no probe, score or prediction quantity; no request text"
+}

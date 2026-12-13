@@ -1,0 +1,144 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-23 — G1–G3 close-out experiments (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_G123_RECEIPT",
+ "created_at_utc": "2026-11-24T14:13:51.281327+00:00",
+ "sacct_file": "data/extensions/closeout-g123-2026-11-23/sacct.txt",
+ "sacct_sha256": "b6a3a36c493231d82a5c7f82a5903181174dc72be7f7a8d428d0e2b879e850f7",
+ "jobs": [
+  {
+   "JobID": "3886320",
+   "JobName": "cs795-g123-pilot-qwen3",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:36",
+   "Timelimit": "00:10:00",
+   "Start": "2026-11-24T05:11:25",
+   "End": "2026-11-24T05:13:01",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 96,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "3886321",
+   "JobName": "cs795-g123-pilot-qwen25",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:59",
+   "Timelimit": "00:10:00",
+   "Start": "2026-11-24T05:13:26",
+   "End": "2026-11-24T05:15:25",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 119,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "3886360",
+   "JobName": "cs795-g123-pilot-llama31",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:02:23",
+   "Timelimit": "00:10:00",
+   "Start": "2026-11-24T05:16:27",
+   "End": "2026-11-24T05:18:50",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 143,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "3888387",
+   "JobName": "cs795-g123-main-qwen3",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:03:22",
+   "Timelimit": "00:30:00",
+   "Start": "2026-11-24T08:56:00",
+   "End": "2026-11-24T08:59:22",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 202,
+   "timelimit_seconds": 1800
+  },
+  {
+   "JobID": "3888395",
+   "JobName": "cs795-g123-main-qwen25",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:04:45",
+   "Timelimit": "00:30:00",
+   "Start": "2026-11-24T09:00:31",
+   "End": "2026-11-24T09:05:16",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 285,
+   "timelimit_seconds": 1800
+  },
+  {
+   "JobID": "3888422",
+   "JobName": "cs795-g123-main-llama31",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:05:17",
+   "Timelimit": "00:30:00",
+   "Start": "2026-11-24T09:05:32",
+   "End": "2026-11-24T09:10:49",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 317,
+   "timelimit_seconds": 1800
+  }
+ ],
+ "totals": {
+  "requested_wall_seconds": 7200,
+  "elapsed_seconds": 1162,
+  "jobs": 6
+ },
+ "caps": {
+  "pilot_minutes": 10,
+  "main_minutes": 30,
+  "total_requested_minutes": 120
+ },
+ "runs": {
+  "qwen3": {
+   "run_dir": "runs/closeout-g123-qwen3-3888387",
+   "slurm_job_id": "3888387",
+   "files_sha256": {
+    "g3.npz": "7f77ab72c0a87b340c97bdfe8dc7f5b311f3e7844f382cfbb0dff5194afd56ab",
+    "g2.npz": "19dff8a4b6076183d243534f819c9756ff56af34de616845ecf7c49d52bb8de9",
+    "g1.npz": "c8f8b365550fe75e9c164bdb1511a3c15d2b7b1fb9c830e60bbc7d5c0e43edf9",
+    "c0-gate.json": "d845a32bf6bc218a5d519a17ebb938001e7a1bd3570795f7162265f8550847af"
+   },
+   "total_seconds_in_job": 194.10076354444027,
+   "peak_memory_gib": 15.479905128479004,
+   "c0_gate": "BIT_IDENTICAL"
+  },
+  "qwen25": {
+   "run_dir": "runs/closeout-g123-qwen25-3888395",
+   "slurm_job_id": "3888395",
+   "files_sha256": {
+    "g3.npz": "6dc248844704026f5169a59682ad73f7c7b5af71f04ca839caf5e11bddd06784",
+    "g2.npz": "cc8832c0d771a655e2d4249ea2ab0498e4b54bfb9d8d5578d1055c94479ed437",
+    "g1.npz": "62ead7162458b74b23e138f2827967b05e189d3b47da4ea7faab865d144d6e4a",
+    "c0-gate.json": "7ab668f7d1d8e560a78154e6d6dd8d9fee2833dde5b0d2c5f3c55c9d8ff097fe"
+   },
+   "total_seconds_in_job": 274.95555411092937,
+   "peak_memory_gib": 28.642136573791504,
+   "c0_gate": "BIT_IDENTICAL"
+  },
+  "llama31": {
+   "run_dir": "runs/closeout-g123-llama31-3888422",
+   "slurm_job_id": "3888422",
+   "files_sha256": {
+    "g3.npz": "545b3d60b16296e2be367026685e1717d071cc344040fe17700243072bd05454",
+    "g2.npz": "9f359fd4b98a69d8594582d46cbbb7ac31afb50a7de93ef715ddb6b6a8c2ca87",
+    "g1.npz": "9f6318cceab11fd9025ce04fa1271efaac04806efe0e90af99a3d21acba25673",
+    "c0-gate.json": "694b8c4b3a9d5137148cec8a340ea44efb3657a332596aadd0776cd435fc479c"
+   },
+   "total_seconds_in_job": 308.10979099199176,
+   "peak_memory_gib": 30.321567058563232,
+   "c0_gate": "BIT_IDENTICAL"
+  }
+ }
+}

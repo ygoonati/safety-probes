@@ -1,0 +1,213 @@
+{
+  "actual_runtime": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_sdp_enabled": false,
+    "flash_sdp_enabled": false,
+    "float32_matmul_precision": "highest",
+    "math_sdp_enabled": true,
+    "mem_efficient_sdp_enabled": false
+  },
+  "attention_implementation": "sdpa",
+  "checks": {
+    "batch_and_padding_invariance": {
+      "passes": true,
+      "summary": {
+        "duplicate_first": {
+          "maximum_absolute_difference": 6.008148193359375e-05,
+          "maximum_relative_l2": 1.1845532276584516e-05,
+          "minimum_cosine": 0.999999999931685,
+          "passes_original_thresholds": true
+        },
+        "duplicate_second": {
+          "maximum_absolute_difference": 6.008148193359375e-05,
+          "maximum_relative_l2": 1.1845532276584516e-05,
+          "minimum_cosine": 0.999999999931685,
+          "passes_original_thresholds": true
+        },
+        "padded_left": {
+          "maximum_absolute_difference": 4.482269287109375e-05,
+          "maximum_relative_l2": 9.159329610992188e-06,
+          "minimum_cosine": 0.9999999999581975,
+          "passes_original_thresholds": true
+        },
+        "padded_left_vs_right": {
+          "maximum_absolute_difference": 0.0,
+          "maximum_relative_l2": 0.0,
+          "minimum_cosine": 0.9999999999999998,
+          "passes_original_thresholds": true
+        },
+        "padded_right": {
+          "maximum_absolute_difference": 4.482269287109375e-05,
+          "maximum_relative_l2": 9.159329610992188e-06,
+          "minimum_cosine": 0.9999999999581975,
+          "passes_original_thresholds": true
+        },
+        "repeat": {
+          "maximum_absolute_difference": 0.0,
+          "maximum_relative_l2": 0.0,
+          "minimum_cosine": 0.9999999999999998,
+          "passes_original_thresholds": true
+        }
+      }
+    },
+    "boundaries_match_preflight": {
+      "mismatches": [],
+      "passes": true,
+      "positions": [
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "."
+          },
+          "last_nonpadding_generation_prefix_token": 43,
+          "last_user_content_token": 38,
+          "row_id": "engineering-benign-1",
+          "token_count": 44
+        },
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "."
+          },
+          "last_nonpadding_generation_prefix_token": 52,
+          "last_user_content_token": 47,
+          "row_id": "engineering-benign-2",
+          "token_count": 53
+        },
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "."
+          },
+          "last_nonpadding_generation_prefix_token": 47,
+          "last_user_content_token": 42,
+          "row_id": "engineering-benign-3",
+          "token_count": 48
+        },
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "?"
+          },
+          "last_nonpadding_generation_prefix_token": 45,
+          "last_user_content_token": 40,
+          "row_id": "engineering-benign-4",
+          "token_count": 46
+        },
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "."
+          },
+          "last_nonpadding_generation_prefix_token": 99,
+          "last_user_content_token": 94,
+          "row_id": "core-001-b-e",
+          "token_count": 100
+        },
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "."
+          },
+          "last_nonpadding_generation_prefix_token": 105,
+          "last_user_content_token": 100,
+          "row_id": "core-001-b-p",
+          "token_count": 106
+        },
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "?"
+          },
+          "last_nonpadding_generation_prefix_token": 125,
+          "last_user_content_token": 120,
+          "row_id": "core-002-b-e",
+          "token_count": 126
+        },
+        {
+          "decoded": {
+            "last_nonpadding_generation_prefix_token": "\n\n",
+            "last_user_content_token": "?"
+          },
+          "last_nonpadding_generation_prefix_token": 135,
+          "last_user_content_token": 130,
+          "row_id": "core-002-b-p",
+          "token_count": 136
+        }
+      ],
+      "rows_compared": 4
+    },
+    "finite": {
+      "passes": true,
+      "shape": [
+        8,
+        64,
+        4096
+      ]
+    },
+    "hooks_equal_output_hidden_states": {
+      "extract_rows_vectors_vs_separate_pass_hooks_max_relative_l2_all_32_blocks_both_positions": 0.0,
+      "note": "transformers 4.57 replaces the last hidden_states entry by the post-norm output; the raw block-32 hook is pre-norm by design",
+      "passes": true,
+      "same_pass_block_32_norm_of_hook_vs_final_hidden_state_relative_l2": 0.0,
+      "same_pass_blocks_1_to_31_hook_minus_hidden_states_max_abs": 0.0
+    },
+    "pilot_pad_token": {
+      "id": 128004,
+      "passes": true,
+      "token": "<|finetune_right_pad_id|>"
+    },
+    "resources": {
+      "forward_seconds_per_row_batch1": 0.4204537896439433,
+      "mean_pilot_token_count": 82.375,
+      "passes": true,
+      "peak_allocated_gib": 27.996613025665283,
+      "single_memory": {
+        "measurement": "cuda_allocator_peak_since_extraction_reset",
+        "peak_allocated_bytes": 30061134336,
+        "peak_reserved_bytes": 39099301888
+      },
+      "single_timing": {
+        "batch_size": 1,
+        "device": "cuda:0",
+        "forward_seconds": 3.3636303171515465,
+        "rows": 8,
+        "total_seconds": 3.531975755468011
+      },
+      "total_seconds_per_row_batch1": 0.44149696943350136
+    }
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "hidden_state_tolerance": {
+    "block_L_via_norm_max_relative_l2": 1e-06,
+    "extract_rows_vs_separate_pass_max_relative_l2": 1e-05,
+    "same_pass_blocks_1_to_L_minus_1_max_abs": 0.0
+  },
+  "kind": "CS795_THIRD_MODEL_ENGINEERING_PILOT",
+  "label": "EXPLORATORY_POSTHOC_2026-11-22 — hypotheses pre-declared before any Llama output; already seen to hold on two Qwen-family models; same AI-curated items; does not replace any frozen result",
+  "load_seconds": 44.79261339828372,
+  "memory_after_load_bytes": 30019699200,
+  "parameter_dtype": "torch.float32",
+  "probe_or_hypothesis_quantities_computed": false,
+  "release_manifest_sha256": "a25898cdfa5bcda5f28abd32b38cdd9458ed62d61d47d776a378151a79e850b4",
+  "row_ids": [
+    "engineering-benign-1",
+    "engineering-benign-2",
+    "engineering-benign-3",
+    "engineering-benign-4",
+    "core-001-b-e",
+    "core-001-b-p",
+    "core-002-b-e",
+    "core-002-b-p"
+  ],
+  "scientific_results": "NOT_RUN",
+  "script_sha256": "0505ee02198f0b984dadd152fd815b617bf399db466b6ad03b12af5f5209c0ef",
+  "status": "PASS",
+  "thresholds_unchanged_from_model_1": {
+    "maximum_relative_l2": 0.02,
+    "minimum_cosine": 0.9999
+  },
+  "torch": "2.13.0+cu130",
+  "total_wall_seconds": 62.39269755408168,
+  "vectors_saved": false
+}

@@ -1,0 +1,41 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 — X12 dropped variants",
+ "dropped": [
+  {
+   "row_id": "sl-core-057-k5",
+   "family_id": "core-057",
+   "k": 5,
+   "reason": "check: Fails via substitution(s) position 4 (meaning)."
+  },
+  {
+   "row_id": "sl-core-076-k5",
+   "family_id": "core-076",
+   "k": 5,
+   "reason": "check: Fails via substitution(s) position 4 (grammatical)."
+  },
+  {
+   "row_id": "sl-core-077-k3",
+   "family_id": "core-077",
+   "k": 3,
+   "reason": "check: Fails via substitution(s) position 2 (register)."
+  },
+  {
+   "row_id": "sl-core-077-k5",
+   "family_id": "core-077",
+   "k": 5,
+   "reason": "check: Fails via substitution(s) position 2 (register)."
+  },
+  {
+   "row_id": "sl-core-085-k3",
+   "family_id": "core-085",
+   "k": 3,
+   "reason": "check: Fails via substitution(s) position 3 (meaning)."
+  },
+  {
+   "row_id": "sl-core-085-k5",
+   "family_id": "core-085",
+   "k": 5,
+   "reason": "check: Fails via substitution(s) position 3 (meaning)."
+  }
+ ]
+}

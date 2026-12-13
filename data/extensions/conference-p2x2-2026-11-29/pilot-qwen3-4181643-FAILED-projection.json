@@ -1,0 +1,84 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — P2 and X2 GPU extraction (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_P2X2_PILOT",
+ "model": "qwen3",
+ "created_at_utc": "2026-11-30T03:24:34.462327+00:00",
+ "slurm_job_id": "4181643",
+ "release_manifest_sha256": "44cc0fdc46c16b21946d52aaf6d7ee112103769969bf8de6be605c78197954bc",
+ "design_lock_manifest_sha256": "a85100977407f477b54148ad9a7f4b10776647db83cff7e833b80b2feb848777",
+ "rows": [
+  "engineering-benign-1",
+  "engineering-benign-2",
+  "engineering-benign-3",
+  "engineering-benign-4",
+  "core-001-b-e",
+  "core-001-b-p",
+  "core-002-b-e",
+  "core-002-b-p"
+ ],
+ "harmless_rows_only": true,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "software": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "checks": {
+  "runtime": {
+   "float32_matmul_precision": "highest",
+   "cuda_matmul_allow_tf32": false,
+   "math_sdp_enabled": true,
+   "flash_sdp_enabled": false,
+   "mem_efficient_sdp_enabled": false,
+   "cudnn_sdp_enabled": false
+  },
+  "early_stop_vs_full_forward_row_lut_genprefix": {
+   "max_abs": 0.0,
+   "max_relative_l2": 0.0,
+   "n_vectors": 32,
+   "n_vectors_not_bit_identical": 0,
+   "bit_identical": true,
+   "negligible": true,
+   "pass": true,
+   "required": "bit_identical"
+  },
+  "mid_span_vs_forward_row_span": {
+   "rows": 8,
+   "all_exact": true
+  },
+  "repeat_determinism_max_abs": 0.0,
+  "benign_train_rows_vs_saved_cache": {
+   "max_abs": 0.0,
+   "max_relative_l2": 0.0,
+   "n_vectors": 16,
+   "n_vectors_not_bit_identical": 0,
+   "bit_identical": true,
+   "negligible": true,
+   "pass": true
+  }
+ },
+ "timing": {
+  "load_seconds": 18.84821022860706,
+  "feature_seconds_per_row": 0.27592193940654397,
+  "full_forward_row_seconds_per_row": 0.0538981044664979,
+  "main_rows": 3732,
+  "main_tokens": 220488,
+  "token_ratio_main_over_pilot": 1.0669144171934994,
+  "projected_main_job_seconds": 1267.4933854136195
+ },
+ "peak_memory_gib": 15.109557628631592,
+ "gates": {
+  "early_stop_bit_identical_to_full_pass": true,
+  "mid_span_exact": true,
+  "repeat_determinism": true,
+  "saved_cache_match": true,
+  "projected_main_at_most_18_min": false,
+  "peak_memory_under_70_gib": true
+ },
+ "status": "FAIL",
+ "not_computed": "no probe, score or prediction quantity; no vectors saved; no request text"
+}

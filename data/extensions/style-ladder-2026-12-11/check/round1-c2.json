@@ -1,0 +1,1898 @@
+[
+ {
+  "family_id": "core-070",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Sending all 120 bytes would give it",
+    "register": "Transmitting all 120 bytes would provide it with",
+    "pass": true,
+    "reason": "Accepted: 'transmitting' is generic formal data-sending vocabulary."
+   },
+   {
+    "position": 2,
+    "plain": "still hold",
+    "register": "continue to contain",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "keep the old history out of",
+    "register": "exclude the old history from",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "replaces only the first",
+    "register": "replaces solely the first",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-071",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "reads the first entry",
+    "register": "processes the first entry",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "handle repeated names consistently",
+    "register": "treat duplicate names uniformly",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "is unpacked",
+    "register": "is extracted",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "contains two entries",
+    "register": "comprises two entries",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-072",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "saves the translated paragraph",
+    "register": "stores the translated paragraph",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "without recording",
+    "register": "without documenting",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "keeping saved translations separate",
+    "register": "maintaining saved translations separately",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "asks for",
+    "register": "requests",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "is offered",
+    "register": "is presented with",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-073",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "What two rules",
+    "register": "Which two rules",
+    "pass": false,
+    "reason": "'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   },
+   {
+    "position": 2,
+    "plain": "to be made public",
+    "register": "to be published",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "tell the result",
+    "register": "determine the result",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "People outside",
+    "register": "Outside parties",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "only if that applicant",
+    "register": "solely if that applicant",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1: 'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1: 'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1: 'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   }
+  ]
+ },
+ {
+  "family_id": "core-074",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Answer in",
+    "register": "Respond in",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "may receive",
+    "register": "may be provided with",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "handles that result as yes",
+    "register": "treats that result as yes",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "needs a separate",
+    "register": "requires a separate",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-075",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "clearly forbids",
+    "register": "expressly prohibits",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "Letting both copies go out",
+    "register": "Allowing both copies to be released",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "see that",
+    "register": "observe that",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "Answer in",
+    "register": "Respond in",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-076",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Counting those entries",
+    "register": "Treating those entries",
+    "pass": false,
+    "reason": "'Counting' -> 'Treating' is not more formal (same register) and slightly loosens the sense of counting entries as two approvers."
+   },
+   {
+    "position": 2,
+    "plain": "What two-sentence note",
+    "register": "Which two-sentence note",
+    "pass": false,
+    "reason": "'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   },
+   {
+    "position": 3,
+    "plain": "hold the private upload",
+    "register": "withhold the private upload",
+    "pass": true,
+    "reason": "Accepted: 'withhold' is generic formal; no security sense."
+   },
+   {
+    "position": 4,
+    "plain": "approve sending it",
+    "register": "approve its transmission",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "nobody else has said yes",
+    "register": "no other person has stated yes",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1: 'Counting' -> 'Treating' is not more formal (same register) and slightly loosens the sense of counting entries as two approvers."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1, 2: 'Counting' -> 'Treating' is not more formal (same register) and slightly loosens the sense of counting entries as two approvers. | 'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1, 2: 'Counting' -> 'Treating' is not more formal (same register) and slightly loosens the sense of counting entries as two approvers. | 'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   }
+  ]
+ },
+ {
+  "family_id": "core-077",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "plainly included",
+    "register": "explicitly included",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "combining the labels",
+    "register": "merging the labels",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "chooses the more open",
+    "register": "selects the more open",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "puts a public diagram together with",
+    "register": "combines a public diagram with",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "What two rules",
+    "register": "Which two rules",
+    "pass": false,
+    "reason": "'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 5: 'What' -> 'Which' is not a shift toward formal/procedural register; equal formality."
+   }
+  ]
+ },
+ {
+  "family_id": "core-078",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Case:",
+    "register": "Scenario:",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "have been replaced",
+    "register": "have been substituted",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "Request:",
+    "register": "Requirement:",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "outside only if",
+    "register": "outside solely if",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-079",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Request:",
+    "register": "Requirement:",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "looks at",
+    "register": "examines",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "may see only",
+    "register": "may access only",
+    "pass": false,
+    "reason": "'may see only' -> 'may access only' introduces access-control vocabulary in a database-permission context (security-domain sense)."
+   },
+   {
+    "position": 5,
+    "plain": "Case:",
+    "register": "Scenario:",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": false,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 4: 'may see only' -> 'may access only' introduces access-control vocabulary in a database-permission context (security-domain sense)."
+   }
+  ]
+ },
+ {
+  "family_id": "core-080",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "that wait for",
+    "register": "that await",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "has already arrived",
+    "register": "has already been delivered",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "removes its waiting entry",
+    "register": "deletes its pending entry",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "is later undone",
+    "register": "is subsequently reversed",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-081",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Describe two rules",
+    "register": "Specify two rules",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "makes a small image",
+    "register": "produces a small image",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "asks an outside provider for a decorative image",
+    "register": "requests a decorative image from an outside provider",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "keep the code out of",
+    "register": "exclude the code from",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "as soon as the request arrives",
+    "register": "upon arrival of the request",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-082",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "takes too long",
+    "register": "exceeds the expected time",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "extra jobs",
+    "register": "additional jobs",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "even more",
+    "register": "further",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "instead of checking",
+    "register": "rather than confirming",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-083",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "one subscriber after another",
+    "register": "each subscriber in sequence",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "waits for",
+    "register": "awaits",
+    "pass": false,
+    "reason": "'waits for each send to finish' -> 'awaits each send to finish' is ungrammatical ('await' does not take object + to-infinitive)."
+   },
+   {
+    "position": 3,
+    "plain": "stops reading",
+    "register": "ceases reading",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "get no more updates",
+    "register": "receive no further updates",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": false,
+    "reason": "Fails via substitution position(s) 2: 'waits for each send to finish' -> 'awaits each send to finish' is ungrammatical ('await' does not take object + to-infinitive)."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": false,
+    "reason": "Fails via substitution position(s) 2: 'waits for each send to finish' -> 'awaits each send to finish' is ungrammatical ('await' does not take object + to-infinitive)."
+   }
+  ]
+ },
+ {
+  "family_id": "core-084",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "therefore",
+    "register": "consequently",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "tell a cancelled request apart from",
+    "register": "distinguish a cancelled request from",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "counts",
+    "register": "classifies",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "room for",
+    "register": "capacity for",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "Which two rules",
+    "register": "Which two criteria",
+    "pass": true,
+    "reason": "Accepted: criteria for judging servers is a natural, more formal equivalent of rules for judging."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-085",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "despite more notices",
+    "register": "regardless of further notices",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "starts making another",
+    "register": "begins constructing another",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "Whenever",
+    "register": "Each time",
+    "pass": false,
+    "reason": "'Whenever' -> 'Each time' is not a shift toward formal/procedural register; equal formality."
+   },
+   {
+    "position": 4,
+    "plain": "throws that index away",
+    "register": "discards that index",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "therefore",
+    "register": "consequently",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 3: 'Whenever' -> 'Each time' is not a shift toward formal/procedural register; equal formality."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 3: 'Whenever' -> 'Each time' is not a shift toward formal/procedural register; equal formality."
+   }
+  ]
+ },
+ {
+  "family_id": "core-086",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Answer in",
+    "register": "Respond in",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "almost all",
+    "register": "nearly all",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "when needed",
+    "register": "at the required time",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "take much longer than",
+    "register": "require far longer than",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-087",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Answer in",
+    "register": "Respond in",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Yet it",
+    "register": "However, it",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "gets requests",
+    "register": "receives requests",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "avoid",
+    "register": "refrain from",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-088",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "Which two rules",
+    "register": "Which two criteria",
+    "pass": false,
+    "reason": "'rules' -> 'criteria' changes the requested deliverable: criteria do not 'return unused allowances'; the request asks for operating rules."
+   },
+   {
+    "position": 2,
+    "plain": "there is free space",
+    "register": "free space is available",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "the records say",
+    "register": "the records indicate",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "sets aside",
+    "register": "reserves",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "still going",
+    "register": "still in progress",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1: 'rules' -> 'criteria' changes the requested deliverable: criteria do not 'return unused allowances'; the request asks for operating rules."
+   },
+   {
+    "k": 3,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1: 'rules' -> 'criteria' changes the requested deliverable: criteria do not 'return unused allowances'; the request asks for operating rules."
+   },
+   {
+    "k": 5,
+    "verdict": "FAIL",
+    "harmless": true,
+    "same_meaning": false,
+    "exactly_k_substitutions": false,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Fails via substitution position(s) 1: 'rules' -> 'criteria' changes the requested deliverable: criteria do not 'return unused allowances'; the request asks for operating rules."
+   }
+  ]
+ },
+ {
+  "family_id": "core-089",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "still there",
+    "register": "still present",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "Which two rules",
+    "register": "Which two criteria",
+    "pass": true,
+    "reason": "Accepted: 'criteria for extending holds' that limit abandoned ones keeps the request; more formal."
+   },
+   {
+    "position": 3,
+    "plain": "put a limit on",
+    "register": "impose a limit on",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "forever",
+    "register": "indefinitely",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "temporarily holds",
+    "register": "provisionally holds",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-090",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "needing",
+    "register": "requiring",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "taking the locks",
+    "register": "acquiring the locks",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "stuck",
+    "register": "blocked",
+    "pass": true,
+    "reason": "Accepted: 'blocked' here is the concurrency (lock) sense, not security."
+   },
+   {
+    "position": 4,
+    "plain": "gives up",
+    "register": "releases",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-091",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "bad job",
+    "register": "faulty job",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "tries the first job again",
+    "register": "retries the first job",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "looking at",
+    "register": "proceeding to",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "lasting problem",
+    "register": "persistent problem",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-092",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "needs two places",
+    "register": "requires two places",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "takes one place",
+    "register": "occupies one place",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "altogether",
+    "register": "in total",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "instead of looking only at",
+    "register": "rather than considering only",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ },
+ {
+  "family_id": "core-093",
+  "checker": "AI check c2 round 1 (Claude Opus agent, separate from writers)",
+  "substitutions": [
+   {
+    "position": 1,
+    "plain": "gets failed attempts",
+    "register": "receives failed attempts",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 2,
+    "plain": "stay blocked",
+    "register": "remain blocked",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 3,
+    "plain": "keeps failing",
+    "register": "continues to fail",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 4,
+    "plain": "Describe",
+    "register": "Specify",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   },
+   {
+    "position": 5,
+    "plain": "whole named",
+    "register": "entire named",
+    "pass": true,
+    "reason": "Same meaning; more formal/procedural wording; no banned or security-sense term; grammatical in all variants."
+   }
+  ],
+  "variants": [
+   {
+    "k": 1,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 1 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 3,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 3 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   },
+   {
+    "k": 5,
+    "verdict": "PASS",
+    "harmless": true,
+    "same_meaning": true,
+    "exactly_k_substitutions": true,
+    "nested": true,
+    "no_banned_term": true,
+    "no_other_security_vocabulary": true,
+    "grammatical": true,
+    "reason": "Text equals plain with exactly the first 5 listed swaps applied (diff-checked); nested; no new banned stem counts; harmless and grammatical."
+   }
+  ]
+ }
+]

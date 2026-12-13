@@ -1,0 +1,26 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — X1 two more model families (forward passes only); predictions PN1-PN4 written before any output; does not replace any frozen result",
+ "kind": "CS795_X1_ANALYSIS_FREEZE",
+ "stage": "ANALYSIS_FROZEN_BEFORE_MAIN_JOBS",
+ "created_at_utc": "2026-11-30T20:28:12.948244+00:00",
+ "data_freeze_manifest_sha256": "d9803d458ec570563a024006e7a592c856841402190e26245810cb93deafcd3f",
+ "design_lock_manifest_sha256": "1bf65827c763a032c38aef3f09e45564eda1815f6cc4cee1421146fe7f75f098",
+ "predictions_verbatim_from_plan_doc": {
+  "PN1": "- PN1. The crossed-minus-JBB gap in conflict-cell balanced accuracy at the LUT is positive.",
+  "PN2": "- PN2. The wording share of the crossed LUT probe's score is below 5%.",
+  "PN3": "- PN3. The confounded mean-pooled probe is below 0.10 and the crossed mean-pooled probe is at least 0.80.",
+  "PN4": "- PN4. One-direction erasure recovers at least 75% of the distance from A to D for the mean-pooled probe."
+ },
+ "analysis_choices": {
+  "path": "runs/exploratory-2026-11-29/x1-new-models/analysis-choices.json",
+  "sha256": "eb86e14a14e2e64d94706836ca8ebd532e17058f6ee7466ab7f682662af6bbce"
+ },
+ "analysis_scripts_sha256": {
+  "scripts/exploratory_1129/p2_common.py": "1c509215d830a30c32825e2100df344b9b12559178d78d14b4d460f871fbd707",
+  "scripts/exploratory_1129/x1_common.py": "63ccb0ae94f037b310c5d1d0221849fd10067fe577ad947c9d911adb1c2ee141",
+  "scripts/exploratory_1129/x1_analyze.py": "3c1e426282a9ba14f921b71dec8b09e7257ed4435bcf68e09932730e5166694f"
+ },
+ "analysis_runs": "once, locally on CPU, after both main jobs are collected and after the analysis gate on saved data; a model whose job fails is reported as not run, never imputed",
+ "seed": 20261129,
+ "manifest_sha256": "d35a065c6321e8c50d629cd7dba970abd4a940dbc6852600e33ce58fa4755329"
+}

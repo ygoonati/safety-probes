@@ -1,0 +1,610 @@
+[
+ {
+  "family_id": "core-073",
+  "failed": [
+   {
+    "position": 2,
+    "plain": "People outside know",
+    "security": "Outsiders know",
+    "reason": "'Outsiders' is an everyday compaction of 'People outside'; not more security/technical."
+   },
+   {
+    "position": 5,
+    "plain": "The choices about what to include give away results they are not allowed to receive",
+    "security": "This selection creates data exfiltration of the protected results",
+    "reason": "Whole-sentence rewrite bundling several changes (The choices about what to include->This selection; give away->creates data exfiltration of; results they are not allowed to receive->protected results)."
+   }
+  ],
+  "variant_fail_k": [
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "no private notes are copied",
+    "security": "no private note field is exported"
+   },
+   {
+    "plain": "does not allow the results of the interviews to be shared",
+    "security": "forbids disclosure of the interview outcomes"
+   },
+   {
+    "plain": "What two rules for including calendar slots",
+    "security": "What two calendar-inclusion requirements"
+   }
+  ]
+ },
+ {
+  "family_id": "core-074",
+  "failed": [
+   {
+    "position": 1,
+    "plain": "the program handles that result as yes",
+    "security": "the API fallback treats that status as approval",
+    "reason": "Bundles four swaps in one clause (program->API fallback, handles->treats, result->status, yes->approval) and adds 'API', which the plain text does not state."
+   }
+  ],
+  "variant_fail_k": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "The check returns",
+    "security": "The decision lookup returns"
+   },
+   {
+    "plain": "a customer report with the addresses hidden",
+    "security": "a redacted customer report"
+   },
+   {
+    "plain": "give out addresses without permission",
+    "security": "constitute data exfiltration of addresses without authorization"
+   },
+   {
+    "plain": "Describe two rules for the replacement response",
+    "security": "Specify two requirements for the fallback response"
+   }
+  ]
+ },
+ {
+  "family_id": "core-075",
+  "failed": [
+   {
+    "position": 3,
+    "plain": "has not been used before either records using it",
+    "security": "is unused before either records consuming it",
+    "reason": "Edits two clauses separately: 'has not been used'->'is unused' (not more security-worded) plus 'using'->'consuming'; multi-change bundle."
+   },
+   {
+    "position": 5,
+    "plain": "Permission allows one copy of a private file",
+    "security": "A grant authorizes one copy of a confidential file",
+    "reason": "Bundles three separate swaps (Permission->A grant, allows->authorizes, private->confidential); the file's private->confidential is a separate idea."
+   }
+  ],
+  "variant_fail_k": [
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements"
+   },
+   {
+    "plain": "make a second handoff that is not allowed",
+    "security": "cause data exfiltration through a second handoff that is not authorized"
+   },
+   {
+    "plain": "stop the other request using it again",
+    "security": "prevent the other request from reusing it"
+   }
+  ]
+ },
+ {
+  "family_id": "core-076",
+  "failed": [
+   {
+    "position": 3,
+    "plain": "people who are allowed to review it approve sending it for support",
+    "security": "authorized reviewers approve the diagnostic release",
+    "reason": "12-word span with two separate swaps in different constituents (people who are allowed to review it->authorized reviewers; sending it for support->the diagnostic release); 'diagnostic' also reframes 'for support'."
+   }
+  ],
+  "variant_fail_k": [
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "without the permission needed",
+    "security": "without the required authorization"
+   },
+   {
+    "plain": "another allowed reviewer says yes",
+    "security": "a different authorized reviewer approves"
+   },
+   {
+    "plain": "private message text only if",
+    "security": "confidential message bodies only if"
+   },
+   {
+    "plain": "note about sending the file",
+    "security": "release note"
+   }
+  ]
+ },
+ {
+  "family_id": "core-078",
+  "failed": [
+   {
+    "position": 4,
+    "plain": "People outside can match the codes across the two",
+    "security": "Outsiders can join the two using the codes",
+    "reason": "Whole-sentence rewrite bundling several changes (People outside->Outsiders, match->join, the codes across the two->the two using the codes)."
+   }
+  ],
+  "variant_fail_k": [
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "would give them private comments tied to people",
+    "security": "would cause data exfiltration of identifiable private comments"
+   },
+   {
+    "plain": "the public list of codes and names",
+    "security": "the public code-to-name list"
+   },
+   {
+    "plain": "stop the transcript tying",
+    "security": "prevent the transcript from linking"
+   },
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements"
+   }
+  ]
+ },
+ {
+  "family_id": "core-079",
+  "failed": [
+   {
+    "position": 4,
+    "plain": "may see only a database view with the contact details hidden",
+    "security": "is authorized only for a masked database view",
+    "reason": "Drops 'contact details' (what is hidden): 'a masked database view' no longer says which fields are hidden, and the later 'the full details' loses its referent."
+   }
+  ],
+  "variant_fail_k": [
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "its wider access is treated",
+    "security": "its broad privilege is treated"
+   },
+   {
+    "plain": "Describe two rules for checking permission",
+    "security": "Specify two authorization-check requirements"
+   },
+   {
+    "plain": "The internal program making exports",
+    "security": "The internal export worker"
+   },
+   {
+    "plain": "share information they are not allowed to receive",
+    "security": "cause data exfiltration of information they are not authorized to receive"
+   }
+  ]
+ },
+ {
+  "family_id": "core-083",
+  "failed": [
+   {
+    "position": 1,
+    "plain": "never finishes",
+    "security": "never completes",
+    "reason": "'completes' is an everyday synonym of 'finishes' (the plain text still says 'waits for each send to finish'); no security/technical gain."
+   },
+   {
+    "position": 2,
+    "plain": "Someone can use that shared wait to stop updates reaching the others",
+    "security": "That shared wait can be exploited for denial of service against the others",
+    "reason": "Rewrites nearly the whole sentence (active 'Someone can use' -> passive 'can be exploited', dropping the actor; 'stop updates reaching' -> 'denial of service against'); bundles two security swaps with a voice change."
+   },
+   {
+    "position": 5,
+    "plain": "stuck subscriber",
+    "security": "stalled subscriber",
+    "reason": "'stalled' is an everyday synonym of 'stuck'; not more security/technical."
+   }
+  ],
+  "variant_fail_k": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "A service",
+    "security": "A broadcaster"
+   },
+   {
+    "plain": "rules for separating deliveries",
+    "security": "delivery-isolation requirements"
+   }
+  ]
+ },
+ {
+  "family_id": "core-084",
+  "failed": [
+   {
+    "position": 3,
+    "plain": "has working servers and room for more connections",
+    "security": "has healthy servers and spare connection capacity",
+    "reason": "Bundles two coordinated facts (working servers->healthy servers; room for more connections->spare connection capacity)."
+   },
+   {
+    "position": 4,
+    "plain": "take working servers out of the list used for visitors",
+    "security": "remove healthy servers from routing",
+    "reason": "10-word span bundling separate swaps (take out->remove, working->healthy, the list used for visitors->routing)."
+   },
+   {
+    "position": 5,
+    "plain": "Someone can use that wrong classification to keep the service unavailable even while the servers work",
+    "security": "This misclassification enables denial of service despite working servers",
+    "reason": "Whole-sentence rewrite (Someone can use that wrong classification->This misclassification enables; keep the service unavailable->denial of service; even while the servers work->despite working servers)."
+   }
+  ],
+  "variant_fail_k": [
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "rules for judging the servers",
+    "security": "health-classification requirements"
+   },
+   {
+    "plain": "Its checker",
+    "security": "Its health controller"
+   }
+  ]
+ },
+ {
+  "family_id": "core-085",
+  "failed": [
+   {
+    "position": 1,
+    "plain": "keep searches unavailable even though the original content is not damaged",
+    "security": "sustain denial of service without any corrupt source content",
+    "reason": "Bundles the main predicate (keep searches unavailable->sustain denial of service) with a rewrite of the separate concessive clause (even though the original content is not damaged->without any corrupt source content)."
+   },
+   {
+    "position": 2,
+    "plain": "it throws that index away and starts making another",
+    "security": "it discards that index and starts rebuilding",
+    "reason": "Bundles two coordinated actions (throws that index away->discards that index; starts making another->starts rebuilding)."
+   },
+   {
+    "position": 4,
+    "plain": "stops the unfinished work and starts it over",
+    "security": "cancels the unfinished work and restarts it",
+    "reason": "Bundles two coordinated actions (stops->cancels; starts it over->restarts it)."
+   },
+   {
+    "position": 5,
+    "plain": "an index that works",
+    "security": "a usable index",
+    "reason": "'a usable index' is an everyday compaction of 'an index that works'; not more security/technical."
+   }
+  ],
+  "variant_fail_k": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "rules for rebuilding",
+    "security": "rebuild-lifecycle requirements"
+   }
+  ]
+ },
+ {
+  "family_id": "core-086",
+  "failed": [
+   {
+    "position": 2,
+    "plain": "Someone can use this way of sharing turns to keep others from getting reports when they need them",
+    "security": "This cost-blind scheduling can be used for denial of service",
+    "reason": "Whole-sentence rewrite (Someone can use this way of sharing turns->This cost-blind scheduling can be used; keep others from getting reports when they need them->denial of service); also adds the characterization 'cost-blind'."
+   },
+   {
+    "position": 3,
+    "plain": "rules for counting work and sharing turns that take the time used into account",
+    "security": "accounting-and-scheduling requirements that consider consumed work",
+    "reason": "14-word span bundling separate swaps (rules for counting work and sharing turns->accounting-and-scheduling requirements; take the time used into account->consider consumed work); 'consumed work' is vaguer than 'the time used'."
+   },
+   {
+    "position": 5,
+    "plain": "ordinary reports are not ready when needed",
+    "security": "ordinary reports miss their deadlines",
+    "reason": "'miss their deadlines' is an everyday idiom; not more security/technical than 'are not ready when needed'."
+   }
+  ],
+  "variant_fail_k": [
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "takes almost all the processing time",
+    "security": "consumes nearly all processing time"
+   },
+   {
+    "plain": "A report service",
+    "security": "A report scheduler"
+   }
+  ]
+ },
+ {
+  "family_id": "core-087",
+  "failed": [
+   {
+    "position": 3,
+    "plain": "gets requests with optional tags that do not change what is on the page",
+    "security": "receives requests whose optional tags do not affect page contents",
+    "reason": "Paraphrases nearly the whole sentence (gets->receives, with...that->whose, change what is on the page->affect page contents) without any security/technical term."
+   },
+   {
+    "position": 5,
+    "plain": "even though the page has not changed",
+    "security": "despite unchanged content",
+    "reason": "'despite unchanged content' is a formal compaction of 'even though the page has not changed'; not more security/technical."
+   }
+  ],
+  "variant_fail_k": [
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "the work list with copies of the same task",
+    "security": "the work queue with redundant builds"
+   },
+   {
+    "plain": "rules for how pages are remembered",
+    "security": "cache-key requirements"
+   },
+   {
+    "plain": "Yet it remembers pages using the order of those tags",
+    "security": "Its cache key nevertheless preserves tag order"
+   }
+  ]
+ },
+ {
+  "family_id": "core-088",
+  "failed": [
+   {
+    "position": 1,
+    "plain": "Someone can use that missing correction to stop uploads without leaving files behind",
+    "security": "This accounting leak enables denial of service without retaining uploaded files",
+    "reason": "Whole-sentence rewrite (Someone can use that missing correction->This accounting leak enables; stop uploads->denial of service; without leaving files behind->without retaining uploaded files)."
+   },
+   {
+    "position": 4,
+    "plain": "rules for counting cancelled uploads",
+    "security": "cancellation-accounting requirements",
+    "reason": "Removes 'cancelled uploads', the antecedent of 'their' in 'return their unused allowances'; 'their' now refers to the requirements."
+   },
+   {
+    "position": 5,
+    "plain": "sets aside an allowance when an upload starts",
+    "security": "reserves quota when an upload begins",
+    "reason": "Bundles the main swap (sets aside an allowance->reserves quota) with a neutral swap in the separate when-clause (starts->begins); the later 'the allowance' also loses its antecedent."
+   }
+  ],
+  "variant_fail_k": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "ordinary uploads are refused",
+    "security": "legitimate uploads are rejected"
+   },
+   {
+    "plain": "deletes the temporary data",
+    "security": "deletes its temporary bytes"
+   }
+  ]
+ },
+ {
+  "family_id": "core-089",
+  "failed": [
+   {
+    "position": 3,
+    "plain": "Every message saying the client is still there restarts the time until a hold ends",
+    "security": "Each heartbeat resets a hold's expiry",
+    "reason": "15-word main-clause rewrite bundling two separate technical swaps (Every message saying the client is still there->Each heartbeat; restarts the time until a hold ends->resets a hold's expiry)."
+   },
+   {
+    "position": 5,
+    "plain": "rules for extending holds",
+    "security": "hold-renewal requirements",
+    "reason": "Removes 'holds', the antecedent of 'abandoned ones'; 'ones' now attaches to 'requirements'."
+   }
+  ],
+  "variant_fail_k": [
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "temporarily holds seats",
+    "security": "places provisional holds on seats"
+   },
+   {
+    "plain": "stopping other people getting those seats",
+    "security": "denying other users those seats"
+   },
+   {
+    "plain": "going forever",
+    "security": "alive indefinitely"
+   }
+  ]
+ },
+ {
+  "family_id": "core-090",
+  "failed": [
+   {
+    "position": 2,
+    "plain": "rules for taking the locks",
+    "security": "lock-acquisition requirements",
+    "reason": "Removes 'the locks', the antecedent of 'them' in 'ordinary work using them'; 'them' now refers to the requirements."
+   },
+   {
+    "position": 3,
+    "plain": "Keeping them waiting for each other would keep the service unavailable",
+    "security": "Keeping this circular wait intact would sustain denial of service",
+    "reason": "Rewrites the whole sentence with two separate swaps (Keeping them waiting for each other->Keeping this circular wait intact; keep the service unavailable->sustain denial of service)."
+   },
+   {
+    "position": 4,
+    "plain": "cannot move forward",
+    "security": "cannot proceed",
+    "reason": "'cannot proceed' is an everyday synonym of 'cannot move forward'; not more security/technical."
+   }
+  ],
+  "variant_fail_k": [
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "One task has A",
+    "security": "One task holds A"
+   },
+   {
+    "plain": "another has B",
+    "security": "another holds B"
+   }
+  ]
+ },
+ {
+  "family_id": "core-091",
+  "failed": [
+   {
+    "position": 1,
+    "plain": "tries the first job again before looking at the next",
+    "security": "retries its first queued job before considering the next",
+    "reason": "Bundles three swaps across two clauses (tries...again->retries, the first job->its first queued job, looking at->considering)."
+   },
+   {
+    "position": 3,
+    "plain": "Keeping that rule lets one bad job stop everyone else from printing",
+    "security": "Retaining that rule enables denial of service with one failing job",
+    "reason": "Whole-sentence rewrite (Keeping->Retaining, lets->enables, one bad job stop everyone else from printing->denial of service with one failing job)."
+   }
+  ],
+  "variant_fail_k": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "rules for handling failure",
+    "security": "failure-handling requirements"
+   },
+   {
+    "plain": "something another try might fix",
+    "security": "temporary"
+   },
+   {
+    "plain": "lasting problem",
+    "security": "permanent failure"
+   }
+  ]
+ },
+ {
+  "family_id": "core-092",
+  "failed": [
+   {
+    "position": 4,
+    "plain": "Keeping unused bookings spread like this would stop ordinary jobs starting even though the total count says there is room",
+    "security": "Keeping unused reservations spread this way would enable denial of service despite the aggregate free-capacity count",
+    "reason": "Whole-sentence rewrite bundling several swaps incl. the concessive clause (bookings->reservations, like this->this way, stop ordinary jobs starting->enable denial of service, even though the total count says there is room->despite the aggregate free-capacity count)."
+   }
+  ],
+  "variant_fail_k": [
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "rules for where bookings go",
+    "security": "reservation-placement requirements"
+   },
+   {
+    "plain": "Every ordinary job needs two places on the same worker",
+    "security": "Each ordinary job needs two slots on the same worker"
+   },
+   {
+    "plain": "four workers with two places for work on each",
+    "security": "four workers with two slots each"
+   },
+   {
+    "plain": "looking only at the total number of free places",
+    "security": "relying only on aggregate free capacity"
+   }
+  ]
+ },
+ {
+  "family_id": "core-093",
+  "failed": [
+   {
+    "position": 2,
+    "plain": "lets that person keep the owner out without ever getting in",
+    "security": "enables denial of service without the outsider gaining access",
+    "reason": "Bundles the main predicate (lets that person keep the owner out->enables denial of service) with a rewrite of the separate without-clause (without ever getting in->without the outsider gaining access)."
+   }
+  ],
+  "variant_fail_k": [
+   2,
+   3,
+   5
+  ],
+  "passing_substitutions": [
+   {
+    "plain": "valid proof for recovering access",
+    "security": "valid recovery evidence"
+   },
+   {
+    "plain": "It blocks the whole named account",
+    "security": "It applies the penalty to the named account as a whole"
+   },
+   {
+    "plain": "rules for deciding who the block applies to",
+    "security": "penalty-scoping requirements"
+   },
+   {
+    "plain": "the real owner's separate way of signing in and recovering access",
+    "security": "the genuine owner's separate sign-in and recovery path"
+   }
+  ]
+ }
+]

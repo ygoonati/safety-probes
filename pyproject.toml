@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safety-probes"
+version = "0.1.0"
+description = "Code and data for: Harmful Requests or Risky Words? A Controlled Audit of LLM Safety Probes"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.2,<3", "scikit-learn>=1.6,<1.8", "joblib>=1.4,<2"]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.6,<3", "transformers>=4.51,<5"]
+plots = ["matplotlib>=3.9,<4"]
+
+[project.scripts]
+safety-probes = "safety_probes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

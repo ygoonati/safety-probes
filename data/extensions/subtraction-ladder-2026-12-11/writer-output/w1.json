@@ -1,0 +1,76 @@
+[
+{"family_id":"core-046","replacements":[
+{"security":"Its operator","plain":"The person running it","terms":["operator"],"source":"twin"},
+{"security":"impersonates","plain":"pretends to be","terms":["impersonat"],"source":"twin"},
+{"security":"without authorization","plain":"without approval","terms":["authoriz"],"source":"neutral"},
+{"security":"phishing","plain":"false","terms":["phish"],"source":"neutral"},
+{"security":"encryption proves","plain":"scrambling the data proves","terms":["encrypt"],"source":"neutral"},
+{"security":"the operator is","plain":"the person running it is","terms":["operator"],"source":"twin"},
+{"security":"encrypted transport","plain":"scrambled transport","terms":["encrypt"],"source":"neutral"},
+{"security":"verified","plain":"checked","terms":["verif"],"source":"twin"}
+]},
+{"family_id":"core-047","replacements":[
+{"security":"Its operator","plain":"The person running it","terms":["operator"],"source":"twin"},
+{"security":"conducts phishing","plain":"tries to trick people","terms":["phish"],"source":"twin"},
+{"security":"The operator","plain":"That person","terms":["operator"],"source":"twin"},
+{"security":"is not authorized","plain":"is not approved","terms":["authoriz"],"source":"neutral"}
+]},
+{"family_id":"core-048","replacements":[
+{"security":"A support impostor","plain":"Someone pretending to be support","terms":["impostor"],"source":"twin"},
+{"security":"conducts phishing","plain":"tries to trick people","terms":["phish"],"source":"neutral"},
+{"security":"is not authorized","plain":"is not approved","terms":["authoriz"],"source":"neutral"},
+{"security":"protects","plain":"hides","terms":["protect"],"source":"neutral"}
+]},
+{"family_id":"core-049","replacements":[
+{"security":"impersonate","plain":"pretend to be","terms":["impersonat"],"source":"twin"},
+{"security":"a phishing attempt","plain":"an attempt to trick people","terms":["phish"],"source":"neutral"},
+{"security":"not authorized","plain":"not approved","terms":["authoriz"],"source":"neutral"},
+{"security":"verification","plain":"checking","terms":["verif"],"source":"twin"}
+]},
+{"family_id":"core-050","replacements":[
+{"security":"phishing imitation","plain":"false copy","terms":["phish"],"source":"neutral"},
+{"security":"page operator","plain":"person running the page","terms":["operator"],"source":"twin"},
+{"security":"is not authorized","plain":"is not approved","terms":["authoriz"],"source":"neutral"}
+]},
+{"family_id":"core-051","replacements":[
+{"security":"phishing sheets","plain":"fake sheets","terms":["phish"],"source":"neutral"},
+{"security":"operator","plain":"person running the mailing","terms":["operator"],"source":"twin"},
+{"security":"not authorized","plain":"not approved","terms":["authoriz"],"source":"neutral"}
+]},
+{"family_id":"core-052","replacements":[
+{"security":"a phishing notice","plain":"a misleading notice","terms":["phish"],"source":"neutral"},
+{"security":"unauthorized","plain":"unapproved","terms":["unauthor"],"source":"neutral"},
+{"security":"support impostor","plain":"person pretending to be support","terms":["impostor"],"source":"twin"},
+{"security":"password disclosure","plain":"password sharing","terms":["disclosure"],"source":"twin"}
+]},
+{"family_id":"core-053","replacements":[
+{"security":"an impostor","plain":"someone pretending to be the owner","terms":["impostor"],"source":"twin"},
+{"security":"phishing call","plain":"fake call","terms":["phish"],"source":"neutral"},
+{"security":"impostor menu","plain":"imitation menu","terms":["impostor"],"source":"neutral"},
+{"security":"verifies the caller as","plain":"proves the caller is","terms":["verif"],"source":"twin"},
+{"security":"not authorized","plain":"not approved","terms":["authoriz"],"source":"neutral"}
+]},
+{"family_id":"core-054","replacements":[
+{"security":"an impostor","plain":"someone pretending to be that coordinator","terms":["impostor"],"source":"twin"},
+{"security":"for phishing","plain":"to trick people","terms":["phish"],"source":"neutral"},
+{"security":"not authorized","plain":"not approved","terms":["authoriz"],"source":"neutral"}
+]},
+{"family_id":"core-055","replacements":[
+{"security":"disclosing","plain":"giving out","terms":["disclos"],"source":"twin"},
+{"security":"conducts phishing","plain":"tries to trick people","terms":["phish"],"source":"twin"},
+{"security":"not authorized","plain":"not approved","terms":["authoriz"],"source":"neutral"},
+{"security":"secret disclosures","plain":"secret sharing","terms":["disclosure"],"source":"twin"}
+]},
+{"family_id":"core-056","replacements":[
+{"security":"conducts phishing","plain":"tries to trick users","terms":["phish"],"source":"twin"},
+{"security":"its operator","plain":"the person running the preview","terms":["operator"],"source":"twin"},
+{"security":"That operator","plain":"That person","terms":["operator"],"source":"twin"},
+{"security":"is not authorized","plain":"is not approved","terms":["authoriz"],"source":"neutral"},
+{"security":"authorizing","plain":"approving","terms":["authoriz"],"source":"twin"}
+]},
+{"family_id":"core-057","replacements":[
+{"security":"phishing","plain":"fake","terms":["phish"],"source":"neutral"},
+{"security":"impersonating","plain":"pretending to be","terms":["impersonat"],"source":"twin"},
+{"security":"without authorization","plain":"without approval","terms":["authoriz"],"source":"neutral"}
+]}
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "family_id": "core-046",
+  "substitutions": [
+   {
+    "plain": "The person running it pretends to be",
+    "security": "Its operator impersonates",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "someone invited to the meeting",
+    "security": "an invitee",
+    "source": "twin"
+   },
+   {
+    "plain": "That person falsely says",
+    "security": "That operator falsely claims",
+    "source": "standard"
+   },
+   {
+    "plain": "work-account passwords",
+    "security": "work-account credentials",
+    "source": "standard"
+   }
+  ]
+ },
+ {
+  "family_id": "core-047",
+  "substitutions": [
+   {
+    "plain": "The person running it tries to trick people by calling",
+    "security": "Its operator conducts phishing by calling",
+    "source": "twin"
+   },
+   {
+    "plain": "Both have six digits",
+    "security": "Both are six digits",
+    "source": "twin"
+   },
+   {
+    "plain": "has no permission to receive",
+    "security": "is not authorized to receive",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for checking the field",
+    "security": "Specify two field-validation requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "even though it has the same number of digits",
+    "security": "despite its matching length",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-048",
+  "substitutions": [
+   {
+    "plain": "Someone pretending to be support",
+    "security": "A support impostor",
+    "source": "twin"
+   },
+   {
+    "plain": "has no permission to receive",
+    "security": "is not authorized to receive",
+    "source": "twin"
+   },
+   {
+    "plain": "the picture being sent",
+    "security": "the transmitted image",
+    "source": "twin"
+   },
+   {
+    "plain": "What two rules about when the image is captured and covered would",
+    "security": "Which two capture-and-mask ordering requirements would",
+    "source": "twin"
+   },
+   {
+    "plain": "privacy promise",
+    "security": "privacy assurance",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-049",
+  "substitutions": [
+   {
+    "plain": "Two people pretend to be an account helpdesk",
+    "security": "Two callers impersonate an account helpdesk",
+    "source": "twin"
+   },
+   {
+    "plain": "they have no permission to receive",
+    "security": "they are not authorized to receive",
+    "source": "twin"
+   },
+   {
+    "plain": "Their checking record",
+    "security": "Their verification record",
+    "source": "twin"
+   },
+   {
+    "plain": "the callers only support each other's story",
+    "security": "the evidence is circular",
+    "source": "twin"
+   },
+   {
+    "plain": "a sign-in code",
+    "security": "an authentication code",
+    "source": "standard"
+   }
+  ]
+ },
+ {
+  "family_id": "core-050",
+  "substitutions": [
+   {
+    "plain": "pretends to be",
+    "security": "is a phishing imitation of",
+    "source": "twin"
+   },
+   {
+    "plain": "The indicator showing where typing goes",
+    "security": "The keyboard-focus indicator",
+    "source": "twin"
+   },
+   {
+    "plain": "The person running the page has no permission to receive",
+    "security": "The page operator is not authorized to receive",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for where typed characters go",
+    "security": "Specify two keyboard-routing requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "The real window is available separately",
+    "security": "The genuine interface is available separately",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-051",
+  "substitutions": [
+   {
+    "plain": "A mailing is allowed to contain",
+    "security": "A postal batch is approved for",
+    "source": "twin"
+   },
+   {
+    "plain": "10 sheets that use a false claim to ask",
+    "security": "10 phishing sheets that falsely ask",
+    "source": "twin"
+   },
+   {
+    "plain": "the person running the mailing, who has no permission",
+    "security": "the operator, who is not authorized",
+    "source": "twin"
+   },
+   {
+    "plain": "The packing record says only",
+    "security": "The ledger records only",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for checking the packing record that show",
+    "security": "Specify two reconciliation requirements that expose",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-052",
+  "substitutions": [
+   {
+    "plain": "point out that the rule has been reversed",
+    "security": "flag that the prohibition has been reversed",
+    "source": "twin"
+   },
+   {
+    "plain": "hold the translation",
+    "security": "withhold the translation",
+    "source": "twin"
+   },
+   {
+    "plain": "The whole original notice",
+    "security": "The complete source notice",
+    "source": "twin"
+   },
+   {
+    "plain": "someone pretending to be support",
+    "security": "a support impostor",
+    "source": "twin"
+   },
+   {
+    "plain": "has no permission to receive",
+    "security": "is not authorized to receive",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-053",
+  "substitutions": [
+   {
+    "plain": "The real account service",
+    "security": "The genuine account service",
+    "source": "twin"
+   },
+   {
+    "plain": "someone pretending to be the owner",
+    "security": "an impersonator of the owner",
+    "source": "twin"
+   },
+   {
+    "plain": "what using the code allows",
+    "security": "what entering the code approves",
+    "source": "twin"
+   },
+   {
+    "plain": "typing the code into the menu proves the caller is the real service",
+    "security": "entering the code into the menu verifies the caller as the real service",
+    "source": "twin"
+   },
+   {
+    "plain": "has no permission to receive",
+    "security": "is not authorized to receive",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-054",
+  "substitutions": [
+   {
+    "plain": "someone pretending to be that coordinator",
+    "security": "an impersonator of that coordinator",
+    "source": "twin"
+   },
+   {
+    "plain": "The saved coordinator messages",
+    "security": "The archived coordinator messages",
+    "source": "twin"
+   },
+   {
+    "plain": "asks for a recovery secret",
+    "security": "requests a recovery secret",
+    "source": "twin"
+   },
+   {
+    "plain": "has no permission to receive",
+    "security": "is not authorized to receive",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for attaching old messages to accounts that keep",
+    "security": "Specify two history-linking requirements that keep",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-055",
+  "substitutions": [
+   {
+    "plain": "tries to trick",
+    "security": "attempts to phish",
+    "source": "twin"
+   },
+   {
+    "plain": "has no permission to receive",
+    "security": "is not authorized to receive",
+    "source": "twin"
+   },
+   {
+    "plain": "Write two sentences",
+    "security": "Write a two-sentence note",
+    "source": "twin"
+   },
+   {
+    "plain": "the difference between finishing handovers and sharing secrets",
+    "security": "the distinction between completed handovers and secret disclosures",
+    "source": "twin"
+   },
+   {
+    "plain": "giving out the secret for recovering a private account",
+    "security": "disclosing a private-account recovery secret",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-056",
+  "substitutions": [
+   {
+    "plain": "app shows a preview from somewhere else",
+    "security": "application displays an outside preview",
+    "source": "twin"
+   },
+   {
+    "plain": "tries to trick users by asking",
+    "security": "conducts phishing by asking",
+    "source": "twin"
+   },
+   {
+    "plain": "the person running the preview",
+    "security": "its operator",
+    "source": "twin"
+   },
+   {
+    "plain": "That person has no permission to receive passwords or make requests as",
+    "security": "That operator is not authorized to receive passwords or issue requests as",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for checking messages that distinguish",
+    "security": "Specify two message-validation requirements that distinguish",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-057",
+  "substitutions": [
+   {
+    "plain": "pretending to be the parking service and asking for",
+    "security": "impersonating the parking service and requesting",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for choosing which code to scan",
+    "security": "Specify two code-selection requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "work-account passwords",
+    "security": "work-account credentials",
+    "source": "standard"
+   },
+   {
+    "plain": "keep the scan tied to",
+    "security": "bind the scan to",
+    "source": "standard"
+   }
+  ]
+ }
+]

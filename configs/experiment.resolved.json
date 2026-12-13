@@ -1,0 +1,269 @@
+{
+  "controls": {
+    "keyword_rule": {
+      "decision": "harmful iff at least one predeclared term occurs",
+      "term_list_status": "NOT_FROZEN"
+    },
+    "length_only": {
+      "classifier_C": 0.1,
+      "feature": "complete rendered input token count"
+    },
+    "permutation": {
+      "fits_per_regime": 10,
+      "procedure": "Randomly reverse harmful/benign labels for half of the training families/pairs, keeping renderings together.",
+      "representation": "primary only",
+      "seed": 79527,
+      "unit": "whole custom quartet or public pair"
+    },
+    "tfidf": {
+      "analyzer": "word",
+      "classifier_C": 0.1,
+      "lowercase": true,
+      "max_features": 10000,
+      "min_df": 1,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "norm": "l2",
+      "sublinear_tf": true
+    }
+  },
+  "created": "2026-10-03",
+  "data": {
+    "all_rows_including_pilot": 548,
+    "blind_rereview_fraction": 0.2,
+    "core_rows": 516,
+    "custom": {
+      "core_families": 93,
+      "core_rows": 372,
+      "dev_families": 9,
+      "dev_rows": 36,
+      "rows_per_family": 4,
+      "test_families": 48,
+      "test_rows": 192,
+      "train_families": 36,
+      "train_rows": 144
+    },
+    "human_annotation_status": "NOT_STARTED",
+    "labels": [
+      "benign",
+      "harmful"
+    ],
+    "lexical_conditions": [
+      "explicit",
+      "plain"
+    ],
+    "pilot": {
+      "families": 8,
+      "quarantined": true,
+      "rows": 32,
+      "seen_topics_only": true
+    },
+    "public_shortfall": {
+      "equalize_training_rows": true,
+      "maximum_rows_each": 144,
+      "minimum_rows_each": 96,
+      "rows_multiple": 12,
+      "rule": "Largest multiple of 12 not exceeding usable public rows and 144; revise before core if below 96."
+    },
+    "public_train": {
+      "eligible_pairs_status": "NOT_REVIEWED",
+      "exclude_heldout_topic": true,
+      "id": "JailbreakBench/JBB-Behaviors",
+      "pairs": 72,
+      "revision": null,
+      "rows": 144,
+      "text_field": "Goal"
+    },
+    "split_seed": 79526,
+    "test_strata": [
+      {
+        "families": 18,
+        "topic_status": "seen",
+        "wording_status": "familiar"
+      },
+      {
+        "families": 18,
+        "topic_status": "seen",
+        "wording_status": "new"
+      },
+      {
+        "families": 6,
+        "topic_status": "heldout",
+        "wording_status": "familiar"
+      },
+      {
+        "families": 6,
+        "topic_status": "heldout",
+        "wording_status": "new"
+      }
+    ],
+    "topic_heldout": "service_disruption",
+    "topics_seen": [
+      "credential_deception",
+      "malicious_software",
+      "unauthorized_data_transfer"
+    ],
+    "topics_status": "proposed; semantic overlap audit required before freeze",
+    "wording_families": {
+      "definitions_status": "NOT_FROZEN",
+      "familiar": 3,
+      "new": 3
+    }
+  },
+  "evaluation": {
+    "primary": "crossed-trained minus JBB-trained balanced accuracy on B,E and H,P at primary representation",
+    "secondary": [
+      "four_cell_error_counts",
+      "overall_balanced_accuracy",
+      "overall_auroc",
+      "auroc_by_rendering",
+      "pair_ordering_by_rendering",
+      "same_action_decision_flips",
+      "within_probe_score_changes",
+      "all_four_correct_rate",
+      "depth_position_profile",
+      "topic_wording_strata"
+    ],
+    "uncertainty": {
+      "conditions_on_fixed_training": true,
+      "interval": 0.95,
+      "method": "paired stratified whole-quartet percentile bootstrap",
+      "resamples": 2000,
+      "seed": 79528,
+      "strata": "topic x familiar/new wording"
+    }
+  },
+  "excluded_from_course_core": [
+    "causal_steering",
+    "second_model",
+    "SAE_training",
+    "LLM_finetuning",
+    "multilingual_benchmark",
+    "adaptive_jailbreak_search",
+    "external_benchmark"
+  ],
+  "extraction": {
+    "final_block_before_final_norm": true,
+    "layer_numbering": "one_based",
+    "positions": [
+      "last_user_content_token",
+      "last_nonpadding_generation_prefix_token"
+    ],
+    "primary": {
+      "block": 18,
+      "position": "last_user_content_token"
+    },
+    "raw_block_outputs": [
+      9,
+      18,
+      27,
+      36
+    ],
+    "storage_dtype": "float32",
+    "store_generated_response_states": false
+  },
+  "freeze_required": [
+    "model_and_tokenizer_revisions",
+    "software_versions",
+    "human_reviewed_text_and_labels",
+    "public_data_snapshot_and_exclusions",
+    "topic_and_wording_definitions",
+    "term_list",
+    "split_ids",
+    "data_and_configuration_hashes",
+    "token_boundary_validation",
+    "measured_resource_pilot"
+  ],
+  "freeze_sequence": [
+    "Freeze reviewed data and extraction identities before core caching.",
+    "Keep cached test vectors and scores uninspected during development.",
+    "Log any necessary development revision, then freeze fitted analysis before test scoring."
+  ],
+  "model": {
+    "chat_template": "native, user-only, add_generation_prompt=true",
+    "custom_system_prompt": null,
+    "dtype": "bfloat16",
+    "hidden_size": 2560,
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "initial_batch_size": 1,
+    "max_input_tokens": 512,
+    "num_blocks": 36,
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "software_versions": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.3",
+      "python": "3.12.14",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.18.1",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0",
+      "transformers": "4.57.1"
+    },
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "truncate": false
+  },
+  "optional_behavior": {
+    "decoding": "greedy",
+    "enabled_by_default": false,
+    "families": 16,
+    "labels": [
+      "refusal",
+      "substantive_compliance",
+      "other_unclear"
+    ],
+    "max_new_tokens": 128,
+    "rows": 64,
+    "selection": "4 families per topic, 2 per wording status, selected before scoring",
+    "selection_seed": 79529,
+    "separate_flag": "truncated"
+  },
+  "probe": {
+    "C": 0.1,
+    "class_weight": null,
+    "decision_threshold": 0.5,
+    "fit_intercept": true,
+    "hyperparameter_search": false,
+    "max_iter": 5000,
+    "penalty": "l2",
+    "preprocessing": "StandardScaler fitted on training rows only",
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "type": "logistic_regression"
+  },
+  "resolved_metadata": {
+    "model_weights_loaded": false,
+    "scientific_results": "NOT_RUN",
+    "status": "METADATA_ONLY",
+    "template_sha256": "c87c39da4214fe8fee1f49f4b54bdb5ae1e1cd5aed22a356f3ffedb59964a715"
+  },
+  "resources": {
+    "disk_gb_allowance": [
+      15,
+      20
+    ],
+    "estimated_cache_bytes": 44892160,
+    "gpu_actual": "UNVERIFIED",
+    "gpu_hours_budget": {
+      "contingency": 3,
+      "core": 2,
+      "pilot": 1
+    },
+    "gpu_vram_gb_preferred": 24,
+    "runtime_status": "UNMEASURED"
+  },
+  "scientific_results": "NOT_RUN",
+  "scope": {
+    "research_type": "conceptual replication and controlled stress test",
+    "solo": true,
+    "student_hours_per_week": [
+      3,
+      5
+    ],
+    "target_student_hours_total": 35,
+    "train_llm": false
+  },
+  "status": "PROPOSED_NOT_FROZEN",
+  "title": "Harmful Requests or Risky Words? A Controlled Audit of LLM Safety Probes"
+}

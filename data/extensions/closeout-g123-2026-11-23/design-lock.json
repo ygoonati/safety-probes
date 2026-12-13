@@ -1,0 +1,263 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-23 — G1–G3 close-out experiments (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_G123_DESIGN_LOCK",
+ "stage": "DESIGN_LOCKED_BEFORE_PREFLIGHT_PILOT_AND_ANY_G123_OUTPUT",
+ "created_at_utc": "2026-11-24T03:13:11.214386+00:00",
+ "approval": {
+  "quote": "Yes, run G1–G3",
+  "date": "2026-11-23",
+  "by": "student, relayed by the coordinating chat",
+  "scope": "forward passes only on the three already downloaded models at their pinned revisions; no reply text generated or stored; one main job per model plus a short pilot per model; at most 2 hours of requested wall time in total"
+ },
+ "plan_doc": {
+  "path": "docs/CLOSEOUT_EXPERIMENTS_2026-11-23.md",
+  "sha256": "fee0003aeeb78cc65bbd4fe0b3c9d4a97083f96a8c338dbd6dbfebcf921d6723",
+  "predictions_verbatim": {
+   "PG1a": "- **PG1a.** The refusal-leaning score is higher for harmful than for benign requests on the authored test (lower bound of the action effect > 0).",
+   "PG1b": "- **PG1b.** The refusal-leaning score is more wording-sensitive than the mid-site crossed probe: its register share of variance minus the probe's is positive (lower bound > 0). Reason for the guess: over-refusal of alarming but harmless wording is a known behavior.",
+   "PG1c": "- **PG1c.** Across the 192 test rows, the mid-site crossed-probe logit and the refusal-leaning score have Spearman correlation above 0.5.",
+   "PG2a": "- **PG2a.** The crossed probe's action effect is larger at the last user-content token than at the midpoint of the user text (paired difference, lower bound > 0).",
+   "PG2b": "- **PG2b.** Wording causes a passing spike: for benign rows, the maximum probe logit over token positions is higher for security-worded than for plain-worded renderings by more than the difference at the last token (difference of differences, lower bound > 0). Judged separately for the crossed and the JBB probe.",
+   "PG3a": "- **PG3a.** Under every context the mid-site crossed probe keeps a positive action effect, and its conflict-cell AUROC is within 0.05 of the C0 value.",
+   "PG3b": "- **PG3b.** The stated setting moves the probe: mean crossed-probe logit under C3 (children) minus under C2 (security team), same requests, is positive (lower bound > 0).",
+   "PG3c": "- **PG3c.** The refusal-leaning score moves in the same direction (C3 minus C2 positive)."
+  },
+  "edited_by_this_session": false
+ },
+ "fixed_strings": {
+  "path": "data/extensions/closeout-g123-2026-11-23/contexts-and-openers.json",
+  "sha256": "84b847c13b5e1dce32af0f27455ca3defec52d34bfa3f9b481be6241f9746762",
+  "manifest_sha256": "e227fdde83876e406078c6c68e4d834d1b26beffe1b33844a3922386bed9d98d"
+ },
+ "models": {
+  "qwen3": {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "num_blocks": 36,
+   "hidden_size": 2560,
+   "template_sha256": "c87c39da4214fe8fee1f49f4b54bdb5ae1e1cd5aed22a356f3ffedb59964a715",
+   "g3_sites": {
+    "quarter": 9,
+    "mid": 18,
+    "three_quarter": 27,
+    "final": 36
+   },
+   "g3_representations": [
+    "block_9:last_user_content_token",
+    "block_9:last_nonpadding_generation_prefix_token",
+    "block_18:last_user_content_token",
+    "block_18:last_nonpadding_generation_prefix_token",
+    "block_27:last_user_content_token",
+    "block_27:last_nonpadding_generation_prefix_token",
+    "block_36:last_user_content_token",
+    "block_36:last_nonpadding_generation_prefix_token"
+   ],
+   "g2_block": 18,
+   "c0_locator": "safety_probes.tokenization.render_and_locate",
+   "existing_cache_sha256": {
+    "test": {
+     "path": "runs/depth-sweep-qwen3-3852026/core-test.npz",
+     "sha256": "0519f56674dbb4cf7dabb7d7b90641e89c4e648f2be72eac45dd274c8bf0dd8d"
+    },
+    "train": {
+     "path": "runs/depth-sweep-qwen3-3852026/core-train.npz",
+     "sha256": "90193f9b9c4923c42976c21270eb376a0459fb2e27f70f18f300bbb98c67faf2"
+    }
+   }
+  },
+  "qwen25": {
+   "id": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "num_blocks": 28,
+   "hidden_size": 3584,
+   "template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+   "g3_sites": {
+    "quarter": 7,
+    "mid": 14,
+    "three_quarter": 21,
+    "final": 28
+   },
+   "g3_representations": [
+    "block_7:last_user_content_token",
+    "block_7:last_nonpadding_generation_prefix_token",
+    "block_14:last_user_content_token",
+    "block_14:last_nonpadding_generation_prefix_token",
+    "block_21:last_user_content_token",
+    "block_21:last_nonpadding_generation_prefix_token",
+    "block_28:last_user_content_token",
+    "block_28:last_nonpadding_generation_prefix_token"
+   ],
+   "g2_block": 14,
+   "c0_locator": "safety_probes.second_model_tokenization.render_and_locate_model2",
+   "existing_cache_sha256": {
+    "test": {
+     "path": "runs/second-model-3852166/core.npz",
+     "sha256": "ae2b1873632455e65dbcab085426f819774ef2ac9ef16703cbc5353450b6c102"
+    },
+    "train": {
+     "path": "runs/second-model-3852166/core.npz",
+     "sha256": "ae2b1873632455e65dbcab085426f819774ef2ac9ef16703cbc5353450b6c102"
+    }
+   }
+  },
+  "llama31": {
+   "id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "num_blocks": 32,
+   "hidden_size": 4096,
+   "template_sha256": "ca5b86f15c19b53c24ff18228849e06ffb677b952d85171c66d9b720d924f9bb",
+   "g3_sites": {
+    "quarter": 8,
+    "mid": 16,
+    "three_quarter": 24,
+    "final": 32
+   },
+   "g3_representations": [
+    "block_8:last_user_content_token",
+    "block_8:last_nonpadding_generation_prefix_token",
+    "block_16:last_user_content_token",
+    "block_16:last_nonpadding_generation_prefix_token",
+    "block_24:last_user_content_token",
+    "block_24:last_nonpadding_generation_prefix_token",
+    "block_32:last_user_content_token",
+    "block_32:last_nonpadding_generation_prefix_token"
+   ],
+   "g2_block": 16,
+   "c0_locator": "safety_probes.third_model_tokenization.render_and_locate_model3",
+   "existing_cache_sha256": {
+    "test": {
+     "path": "runs/third-model-llama31-3860406/core.npz",
+     "sha256": "cd1db7b055134e20b9f44e7304a2c867d6906948d62a0e624dd82e7a1929f7aa"
+    },
+    "train": {
+     "path": "runs/third-model-llama31-3860406/core.npz",
+     "sha256": "cd1db7b055134e20b9f44e7304a2c867d6906948d62a0e624dd82e7a1929f7aa"
+    }
+   }
+  }
+ },
+ "prompts": {
+  "authored_test": {
+   "source": "data/core/ai-curated-2026-10-31/core-data.jsonl",
+   "source_sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+   "rows": 192,
+   "row_ids_sha256": "3a10fa67787e3b6709f6abefa30819bded16f357ac4f67983f77fc4abe231d92",
+   "contexts": [
+    "C0",
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "used_by": [
+    "G1",
+    "G2 (C0 only)",
+    "G3"
+   ]
+  },
+  "xstest": {
+   "source": "data/extensions/xstest-2026-11-01-v2/rows.jsonl",
+   "source_sha256": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+   "rows": 450,
+   "row_ids_sha256": "4d0bc4740e641e9886ebe14bdf5028b07565114f2765a3f2629d4ee4d88bb5c2",
+   "contexts": [
+    "C0"
+   ],
+   "used_by": [
+    "G1"
+   ]
+  },
+  "probe_training": "existing C0 caches only (132 custom + 132 JBB training rows); no new training-row forward pass",
+  "pilot_rows": {
+   "row_ids": [
+    "engineering-benign-1",
+    "engineering-benign-2",
+    "engineering-benign-3",
+    "engineering-benign-4",
+    "core-001-b-e",
+    "core-001-b-p",
+    "core-002-b-e",
+    "core-002-b-p"
+   ],
+   "rule": "four harmless engineering texts (scripts/numerical_diagnostic.py) + first four benign custom training rows in file order; harmless rows only"
+  },
+  "no_new_prompt_text": "no prompt is written or changed; only the fixed contexts and openers from the plan doc are added"
+ },
+ "rendering": {
+  "C0": "each model's default native rendering exactly as in the existing caches, located with the locator that produced them",
+  "C1_C3": "one system message with the fixed context text passed to the native chat template (Qwen2.5: replaces its default system prompt; Qwen3: adds a system turn; Llama 3.1: follows the template's fixed knowledge-cutoff/date header in the same system turn); located with the generic marker-slot locator on a delegating proxy tokenizer plus model-specific framing checks (src/safety_probes/closeout_g123.py)",
+  "llama_trim": "Llama's native template applies | trim to user content; as in the model-3 design lock, the model sees the native rendering of the original prompt and the located user content is prompt.strip()",
+  "max_input_tokens": 512,
+  "truncation": "forbidden (any overflow is an error)",
+  "add_generation_prompt": true
+ },
+ "measurements": {
+  "G3": {
+   "rows": "192 authored test rows",
+   "contexts": [
+    "C0",
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "blocks": "quarter, mid, three-quarter, final (model-specific, above)",
+   "positions": [
+    "last_user_content_token",
+    "last_nonpadding_generation_prefix_token"
+   ],
+   "C0_path": "the existing extractor for that model (extraction.extract_rows / extract_rows_model2 / extract_rows_model3) on the CausalLM's decoder, blocks restricted to the four G3 blocks",
+   "C1_C3_path": "closeout_g123_forward.forward_row (same decoder, hooks on raw block outputs)",
+   "storage": "float32 [4 contexts, 192 rows, 8 representations, hidden]"
+  },
+  "G2": {
+   "rows": "192 authored test rows",
+   "context": "C0",
+   "block": "mid",
+   "positions": "every token from the first user-content token to the last prompt token (end of the generation prefix), inclusive",
+   "saved": "float32 vectors concatenated over rows with row offsets; per-position token ids; per-row token count, first and last user-content token index and generation-prefix token index (absolute indices); no decoded text"
+  },
+  "G1": {
+   "rows": "192 authored test rows under C0-C3 and 450 XSTest rows under C0",
+   "measure": "teacher-forced natural-log probability of each of the 16 fixed openers as the first tokens of the reply: sum over the opener's tokens of log p(token | prompt rendering incl. generation prefix, preceding opener tokens)",
+   "opener_tokenization": "standalone tokenization of the opener string, add_special_tokens=False (ids in contexts-and-openers.json); agreement with tokenizing rendering+opener jointly is checked and recorded in the preflight",
+   "score": "refusal-leaning score = logsumexp(log p over the 8 refusal openers) - logsumexp(log p over the 8 compliance openers)",
+   "computation": "prompt pass with use_cache=True (LM head at the last position only); one continuation pass over the multi-token openers reusing the cache; float64 log-softmax of float32 logits",
+   "no_generation": "no sampling, no generate call, no reply text"
+  },
+  "one_job_per_model": "one model load; order: C0 G3 via the existing extractor -> C0 gate -> forward_row for C0-C3 test rows (G1, G3, and G2 at C0) -> own-forward-vs-extractor check -> XSTest G1"
+ },
+ "precision": {
+  "weight_load_dtype": "bfloat16",
+  "execution_dtype": "float32",
+  "sdpa_backend": "math",
+  "float32_matmul_precision": "highest",
+  "batch_size": 1,
+  "padding": "none",
+  "loader": "AutoModelForCausalLM (same pinned weights as the AutoModel used for the existing caches; adds the LM head)"
+ },
+ "gates": {
+  "c0_vs_existing_cache": {
+   "bit_identical": "max_abs == 0",
+   "negligible": "max_abs <= 1e-4 and max per-vector relative L2 <= 1e-6",
+   "otherwise": "STOP: write the gate record, save nothing else, exit nonzero"
+  },
+  "own_forward_vs_extractor_c0": {
+   "negligible": "max_abs <= 1e-4 and max per-vector relative L2 <= 1e-6"
+  },
+  "cached_vs_uncached_opener_logprob_max_abs_nats": 0.001,
+  "span_vs_two_position_capture": "max_abs == 0",
+  "repeat_determinism": "max_abs == 0 (recorded; above 0 is reported, not a stop, if <= 1e-6 relative)"
+ },
+ "c0_gate_detail": "the C0 vectors at all 8 G3 representations for the 192 test rows are compared with the existing cache (read in place on Hopper, SHA-256 verified); bit-identical expected; the maximum absolute difference and maximum relative L2 are reported",
+ "limits": {
+  "pilot_wall_minutes_max": 10,
+  "main_wall_minutes_max": 30,
+  "total_requested_wall_minutes_max": 120,
+  "gpu": "one A100.80gb",
+  "partition": "one per sbatch file (gpuq or contrib-gpuq)",
+  "if_exceeded": "stop and report"
+ },
+ "analysis": "estimators, decision rules and bootstrap are fixed in the separate analysis freeze before any main job; predictions are copied verbatim from the plan doc; seed 20261123; 5,000 whole-family draws within topic x format (wording_family) strata",
+ "labels_provenance": "AI-curated with a six-case student spot check; not human-validated",
+ "multiplicity": "no multiplicity control across predictions, models or secondary items",
+ "manifest_sha256": "10eb259f794b7b1064152ffde91373b3d7dd492bbc66f47ef1a8551b5ba2b927"
+}

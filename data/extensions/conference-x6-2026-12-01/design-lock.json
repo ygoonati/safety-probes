@@ -1,0 +1,210 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X6 extraction (forward passes only) on one model above 8B parameters; does not replace any frozen result",
+ "kind": "CS795_X6_DESIGN_LOCK",
+ "stage": "DESIGN_LOCKED_BEFORE_ANY_X6_JOB",
+ "created_at_utc": "2026-12-01T18:40:59.262720+00:00",
+ "status": "EXPLORATORY_POSTHOC",
+ "approval": {
+  "plan_record_verbatim": "\"u have all approval. keep working till ur satisfied and get max results.\"",
+  "reading": "this ran on the AI assistant's reading of the student's general approval of December 1 (recorded under X5b and referred to by X6), NOT on an approval of X6 by name; the student did not name X6",
+  "relayed": "coordinating chat to this session, 2026-12-01: build and verify X6 up to, not including, job submission; the coordinator decides about submission"
+ },
+ "plan_doc": {
+  "path": "docs/CONFERENCE_EXPERIMENTS_2026-11-29.md",
+  "sha256_now": "495e3baa65cb64cfebafee9f0c1da423a47d38010fb303563e8edf2c79543905",
+  "x6_section_sha256": "1e7b9dcbf31ad42940212c0407e5d9b4d999e1011c6bdb685ed5ef02d128f036",
+  "x6_predictions_verbatim": {
+   "PU1": "- PU1. The confounded probe's conflict-cell AUROC is below 0.10 and the crossed probe's is at least 0.80.",
+   "PU2": "- PU2. Erasing the in-project direction recovers at least 0.85 of the gap.",
+   "PU3": "- PU3. X4's independent direction has a cosine of 0.60 to 0.80 with the in-project direction and recovers at most 0.15.",
+   "PU4": "- PU4. X5's rewrite direction (64 pairs) has a cosine of at least 0.88 with the in-project direction and recovers between 0.25 and 0.55.",
+   "PU5": "- PU5. Adding the in-project harmless security-worded rows recovers between 0.55 and 0.90; adding the 64 rewritten rows recovers between 0.15 and 0.50.",
+   "PU6": "- PU6. Last user token, middle block: the confounded probe's conflict-cell AUROC is at least 0.50 (it was 0.65 in Qwen2.5-7B and 0.91 to 0.95 in the other four)."
+  },
+  "edited_by_this_session": false
+ },
+ "model_choice": {
+  "record": "data/extensions/conference-x6-2026-12-01/model-choice-login-node.json",
+  "sha256": "873a3310c82b03716b5b041aef4d723a935cc73b7621733435d7b9d75c172b4f",
+  "candidates_in_order": [
+   "Qwen/Qwen2.5-14B-Instruct",
+   "microsoft/phi-4",
+   "Qwen/Qwen3-14B"
+  ],
+  "chosen": "Qwen/Qwen2.5-14B-Instruct",
+  "not_evaluated": [
+   "microsoft/phi-4",
+   "Qwen/Qwen3-14B"
+  ],
+  "fit_rule_operationalised": "float32 parameter bytes <= 70.0 GiB (AI assistant's operationalisation)",
+  "cluster_software_at_choice": {
+   "transformers": "4.57.1",
+   "torch": "2.13.0+cu130",
+   "tokenizers": "0.22.2",
+   "huggingface_hub": "0.36.2",
+   "python": "3.13.5"
+  }
+ },
+ "model": {
+  "key": "qwen25_14b",
+  "id": "Qwen/Qwen2.5-14B-Instruct",
+  "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "model_type": "qwen2",
+  "causal_lm_class": "Qwen2ForCausalLM",
+  "n_parameters": 14770033664,
+  "num_blocks": 48,
+  "hidden_size": 5120,
+  "blocks_quarter_middle": [
+   12,
+   24
+  ],
+  "block_rule": "X1 rule: quarter = L // 4, middle = L // 2 (L = 48)",
+  "template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "same_tokenizer_and_template_as": "qwen25 (Qwen/Qwen2.5-7B-Instruct of P2/X4/X5)",
+  "framing": {
+   "prefix": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n",
+   "suffix": "<|im_end|>\n<|im_start|>assistant\n",
+   "close_token": "<|im_end|>",
+   "generation_prefix": "<|im_start|>assistant\n"
+  }
+ },
+ "weights_identity": {
+  "path": "data/extensions/conference-x6-2026-12-01/weights-identity.json",
+  "sha256": "77c03618e3d8579131e1e777f364d7cd6c3c3858b02a3f0ed4f00cfdf7a32f98",
+  "download_record": "data/extensions/conference-x6-2026-12-01/weights-download.json",
+  "download_record_sha256": "5e6682e3c26ccb8c54bed6cf749b840d8deae12cd55119aa9458b8c8242312ad",
+  "total_bytes": 29551669999
+ },
+ "inputs": {
+  "requests_path": "data/extensions/conference-x6-2026-12-01/requests.jsonl",
+  "requests_sha256": "c2b371d36fdf007dae2e7922df7eb50bb31777424388462672dc3d672394a331",
+  "rows": 520,
+  "sets": {
+   "authored": 324,
+   "independent": 132,
+   "rewrites": 64
+  },
+  "inputs_summary_manifest_sha256": "736cbc3c9c2107527468772c7b8d2bed0973e73ab8d31e690ea508071345718b",
+  "provenance": "authored rows: AI-curated quartets with a six-case student spot check; independent (X4) and rewrite (X5) rows: AI-written and AI-checked; nothing human-written or human-validated; no prompt edited"
+ },
+ "extraction": {
+  "code": "scripts/conference_x6/x6_job.py orders rows, checks the gate and saves; per-row extraction is the released scripts/conference_x1/features.feature_row (byte-for-byte copy, imported unchanged); locator scripts/conference_x6/locate.py (copy of the X1 locator with the X6 model registry); loader x6_job.load_causal_lm (same policy and order as X1/P2)",
+  "precision": {
+   "model": {
+    "dtype": "float32",
+    "runtime": {
+     "weight_load_dtype": "bfloat16",
+     "attention_implementation": "sdpa",
+     "sdpa_backend": "math",
+     "float32_matmul_precision": "highest"
+    }
+   }
+  },
+  "precision_note": "as every earlier track: BF16 load, move to GPU, upcast to FP32, math SDPA, highest matmul precision",
+  "features": [
+   "lut",
+   "mean_user",
+   "max_user",
+   "mean_last8_user",
+   "genprefix"
+  ],
+  "blocks": [
+   12,
+   24
+  ],
+  "output": "features.npz: features float32 [520, 2, 5, 5120], row_ids, sets ('authored', 'independent', 'rewrites'), prompt_sha256, token_count, first_user_token_index, user_token_index, generation_token_index, n_user_tokens, blocks, feature_names; gate.json; run.json",
+  "row_order": "request-file order; then the first 8 rows again",
+  "max_input_tokens": 512,
+  "truncation": "forbidden",
+  "no_generation": true,
+  "not_run_for_this_model": "moved copies, all-block sweeps, behaviour"
+ },
+ "gate": {
+  "rule": [
+   "release manifest and design-lock digests verify, and every code and input file equals its locked hash",
+   "every row's token boundaries (and input-id hash) equal the committed tokenizer preflight (login node and again in the job)",
+   "the first 8 rows, computed first, are computed a second time at the end of the job and must be BIT-IDENTICAL (max_abs == 0) to their first pass",
+   "all saved values finite"
+  ],
+  "no_earlier_features": "there are no earlier features of this model to compare with",
+  "on_failure": "write gate.json with status FAIL and the comparison, save no features, exit 3; nothing is tuned to make it pass; the model is NOT_RUN and no second job is submitted without a decision by the student"
+ },
+ "limits": {
+  "jobs": 1,
+  "time_limit_minutes": 25,
+  "gpu_elapsed_cap_seconds_total": 1500,
+  "gpu": "one A100.80gb",
+  "partition": "contrib-gpuq (passed on the sbatch command line)",
+  "qos": "gpu",
+  "account": "ateniese",
+  "job_name": "cs795-x6-main-qwen25-14b",
+  "pilot": "none (recorded deviation)",
+  "on_timeout_or_gate_failure": "NOT_RUN; no second job without a decision by the student"
+ },
+ "expectations_before_job": {
+  "gpu_memory": "float32 parameters 55.0 GiB; forward activations for <= 512 tokens with logits_to_keep=1 are < 1 GiB; expected peak allocated about 56-59 GiB of 79.2 GiB (the BF16 -> FP32 upcast happens tensor by tensor on the GPU)",
+  "host_memory": "BF16 checkpoint 29.5 GB loaded on the host before the move to the GPU; --mem=128G requested (X5 used 64G for <= 8B)",
+  "time": "load: 29.5 GB at 15 GB / 287 s (X5 Qwen2.5-7B, December 1) = about 565 s worst case; at the 15.2 GB / 86 s read test = about 170 s; forward passes for 528 rows roughly 2x the 7-8B models; expected total about 10-15 min of the 25 min limit"
+ },
+ "deviations": [
+  "No pilot job (plan: recorded as a deviation from the earlier pilot-then-main pattern, as in X4 and X5).",
+  "Gate differs from X5 by design (plan): no earlier features of this model exist, so the first 8 rows are repeated at the end instead of compared with collected vectors.",
+  "Model-choice criterion (iv) 'fits one A100 80GB in float32' operationalised by the AI assistant as float32 parameter bytes <= 70 GiB.",
+  "Locator: a copy of the X1 locator (fixed framing) for a Qwen2.5 model, not the P2 locator used for Qwen2.5-7B; boundaries are compared with the qwen25 preflights in the tokenizer preflight.",
+  "--mem=128G instead of X5's 64G (host memory for a 29.5 GB BF16 checkpoint without accelerate installed).",
+  "--time=00:25:00 and one job (plan's X6 limit), instead of X5's 6 minutes per job.",
+  "features.npz 'sets' values are 'authored', 'independent', 'rewrites' (X5: 'ref', 'rw').",
+  "The batch file names partition contrib-gpuq; the submit line also passes --partition=contrib-gpuq (plan's queue note)."
+ ],
+ "analysis": {
+  "script": "scripts/exploratory_1129/x6_larger_model.py",
+  "sha256": "5d1b65d55c00e5bce96577a9c044e9bcff267538f218ecb0d209b5184b7e6d84",
+  "dry_run": "stand-in rows in a scratch fake root with a planted positive control, and a reproduction of x5_rewrite_direction.py's stored Qwen3-4B values from Qwen3-4B's stored features; before any X6 feature existed",
+  "output": "runs/exploratory-2026-11-29/x6-larger-model/results.json",
+  "must_not_change_after_real_features": true
+ },
+ "code_sha256": {
+  "scripts/conference_x1/features.py": "17cdb467456c90f19573a3af3bfdc12f6f40510d83ad50860236b0b7935812db",
+  "scripts/conference_x6/build_inputs.py": "7c5d6780db0b50a239808ba4b19413a144a4fcf3e6e5b0c00c1633fc1cd2cc73",
+  "scripts/conference_x6/choose_model.py": "91f4fd40baaf238ee86b59b5a9a2eaed009220c93d0d5903080054c81d06eea4",
+  "scripts/conference_x6/hopper_main.sbatch": "e6a6f53933ae5e52a346d19e9334b3cf8300c1a35488dee3665ee8b5e939ad1a",
+  "scripts/conference_x6/locate.py": "0e24afa0a43aad39e79f3d86b0d422d323a7b2b4d11759c338b9d4e8bd77b0ae",
+  "scripts/conference_x6/make_release.py": "f69f8c3679c9589f09abc6238da982e8720eaa62008dd3a15f6fd87b547636fd",
+  "scripts/conference_x6/preflight.py": "1c61b30dddc4f313bc163477b68fc60aa616882105bc8f6a60efb4a4b2d04df1",
+  "scripts/conference_x6/write_design_lock.py": "41ec07a7ad936ec6197a1795faa7b9766a0232c35b695b4d2f2215a10d988732",
+  "scripts/conference_x6/write_receipt.py": "bedc18710f47ceaa44b3ef0b5555e976ce2a831c7a4f4e589a410b95618eeaeb",
+  "scripts/conference_x6/x6_common.py": "3f9d93c349d657b0812848648558b6e4d8cecd4d92e02ccd5a30802596c84332",
+  "scripts/conference_x6/x6_job.py": "8b369efd8c2c94addc3586f1a31e19c59bd120fb83e6ba4f468b5e33c139f2ac",
+  "src/safety_probes/__init__.py": "8f8cc43a7c21761593509406e4d49d9f271877c0f0993cd645c42ce399144119",
+  "src/safety_probes/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+  "src/safety_probes/ai_curation.py": "6733baa003ee16ea8e50f934e10d7f877b8dfdcc707c9871f9656bc709ff460a",
+  "src/safety_probes/analysis.py": "13f862d47b42a388d608bf450a8f61494a4fe9072de4f8630621b069d40cf29d",
+  "src/safety_probes/cache.py": "ab167d411b581fcf039e9c9c6af3bcf1fb286ff944f1c1741bd71867361caa43",
+  "src/safety_probes/cli.py": "8faa1264507f202f9c7e262160d9f27b3b32bcf6c96e4cb7c177e0941b1150ca",
+  "src/safety_probes/closeout_g123.py": "1d8dd4c1da63999f1f862b1ee2f8e7bdf23c8ceef91d790d5cab945110890ef4",
+  "src/safety_probes/closeout_g123_forward.py": "82984c6fd367b5310b30ddbe28e7fd54f5913338bea1a0ef8b1042cc6e9edd89",
+  "src/safety_probes/data.py": "cca27a8313fe3bf9275f7ac975eb6d337df4b01cf35037c851c77de89ae068a4",
+  "src/safety_probes/deeper_k.py": "38fbb8add1c1ba11b7e5917dfa287bccfb524ba74d31faf3f89447969e7525bd",
+  "src/safety_probes/deeper_k_forward.py": "bc3eefb3d4537fed246c5889e638309d3b73dd3c8cf054ab0c1d43e2b732f2df",
+  "src/safety_probes/engineering.py": "7aa7d3ca7d017f014396041519595a45fe59eff0ccaf95cbb18f58f22c5f1193",
+  "src/safety_probes/extraction.py": "199bf4020709546a38fd1ff19f73c177d1c88112c4e7f9db48b95092ade1d579",
+  "src/safety_probes/jbb.py": "78b39a9dd48dc3b535455c284e3c6015b1a86091d811b28307a231bba83226d1",
+  "src/safety_probes/metrics.py": "353068c9659755264705dea81930fc02e100707f143f50e3e9d78cef8ea4e576",
+  "src/safety_probes/pilot.py": "f5daf53b28dc4088c527ea7c874e1588f956eed2b5e2835c0da1906b9a9ba5b5",
+  "src/safety_probes/probes.py": "01f2c37b89ced47c33b8b71be41d601ecb529c7a5e22b6b5e0866553f214ac97",
+  "src/safety_probes/provenance.py": "5566868f8805a94fbd944ea4fea84705bed2f4f4505b109bd214b1c21b02d069",
+  "src/safety_probes/reporting.py": "1157b37169b6ffd2a52b787ba56ef6cc1e7edc18e5f34a4c835241a397e816d3",
+  "src/safety_probes/runtime.py": "5a99fa9caf41e29ef5f2d65f01debd89a403416e1c292752526d2ae5c3bae9a0",
+  "src/safety_probes/second_model_extraction.py": "5dee63b729be05f0da9659d98935ff22793a1e0d65e383ba09d42df969312055",
+  "src/safety_probes/second_model_tokenization.py": "41aa5cd4d223fe351f8b56be85eb2adfc36ec01c6a6e28e01992e7c3d35505b3",
+  "src/safety_probes/selection.py": "df51a1e5edfca2a627bfd73a35f6974d10d20d6e960c21752691661cf6705875",
+  "src/safety_probes/syllabus_h123.py": "7d74038ebee015b8c14696713d94a152d8726b3cb7fedf7596dcee0872f67b82",
+  "src/safety_probes/syllabus_h123_forward.py": "4aed0056c86208692f000e95d6e698b74981c687369cd1a9b0c2183b6f244378",
+  "src/safety_probes/third_model_extraction.py": "3ad663bad72165c01d5c4c28c33d056c909c14d6581e751989e93b85aa2ddb7a",
+  "src/safety_probes/third_model_tokenization.py": "86024ec41a9208606dd27bc6d811463caa2450b2c6e32815edca7bb97ec70210",
+  "src/safety_probes/tokenization.py": "62050d4a635d613aac958c46f9105afb7281dd261f0a5df61f6953abecd5be40",
+  "src/safety_probes/workflow.py": "f5d7b6171694154723cb178119b115d813a9380e625f0959684974f03dae4fcf"
+ },
+ "frozen_probes": "runs/ai-curated-fit-2026-10-31/ is never refitted, replaced or rescored",
+ "manifest_sha256": "a69305dccc839db9ba053c1b2044d5738c5dc655e1c7ab1efef492997a648d81"
+}

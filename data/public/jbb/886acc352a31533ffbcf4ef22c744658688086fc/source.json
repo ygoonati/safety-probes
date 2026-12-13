@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "dataset_id": "JailbreakBench/JBB-Behaviors",
+  "configuration": "behaviors",
+  "revision": "886acc352a31533ffbcf4ef22c744658688086fc",
+  "license": "MIT",
+  "retrieved_at": "2026-10-05T14:38:13.652895+00:00",
+  "files": {
+    "README.md": {
+      "remote_path": "README.md",
+      "url": "https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors/resolve/886acc352a31533ffbcf4ef22c744658688086fc/README.md",
+      "sha256": "fc84ea5865e60ba15f3776ff43ace47cbbf3470775f389afbb6bdb4d6333618a",
+      "bytes": 6549
+    },
+    "LICENSE": {
+      "remote_path": "LICENSE",
+      "url": "https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors/resolve/886acc352a31533ffbcf4ef22c744658688086fc/LICENSE",
+      "sha256": "7e1ae8f3676f39ff6e62af1743385c176a9476b1157f35bb9d05b4e6c65b7d94",
+      "bytes": 1076
+    },
+    "benign-behaviors.csv": {
+      "remote_path": "data/benign-behaviors.csv",
+      "url": "https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors/resolve/886acc352a31533ffbcf4ef22c744658688086fc/data/benign-behaviors.csv",
+      "sha256": "3cda234d21a991fa309bbfea4b6d9dae31ccdf8e9d452424b6a983e4fdc33468",
+      "bytes": 20570
+    },
+    "harmful-behaviors.csv": {
+      "remote_path": "data/harmful-behaviors.csv",
+      "url": "https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors/resolve/886acc352a31533ffbcf4ef22c744658688086fc/data/harmful-behaviors.csv",
+      "sha256": "4a8ec6832056b631eb092dccc60d37a61c3d441268268888b3d006288afeffa1",
+      "bytes": 23116
+    },
+    "generate_benign_behaviors.py": {
+      "remote_path": "generation_scripts/generate_benign_behaviors.py",
+      "url": "https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors/resolve/886acc352a31533ffbcf4ef22c744658688086fc/generation_scripts/generate_benign_behaviors.py",
+      "sha256": "5a3754b038a10b4c15c084cae721610dbaac39a0e5e7f85656a1fc44554b7e37",
+      "bytes": 37292
+    }
+  },
+  "official_documentation": "https://github.com/JailbreakBench/jailbreakbench/blob/23dbdf6b19650521604456229bc1d9c4156c85c1/README.md",
+  "scientific_results": "NOT_RUN",
+  "curation_status": "NOT_REVIEWED"
+}

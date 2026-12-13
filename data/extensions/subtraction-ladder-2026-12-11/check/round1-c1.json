@@ -1,0 +1,328 @@
+[
+{"family_id": "core-046", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'operator'; twin phrase 'The person running it', same meaning, grammatical."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'verif'; 'checked ownership' is plain and same meaning."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'without approval' plain, same meaning."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'false claim' matches twin's 'falsely says'; deception already explicit in context."},
+  {"position": 5, "verdict": "PASS", "reason": "Removes listed stem 'encrypt'; 'scrambling the data' is a lay description of encryption, no security term, grammatical."},
+  {"position": 6, "verdict": "PASS", "reason": "Removes listed stem 'impersonat'; twin phrase 'pretends to be'."},
+  {"position": 7, "verdict": "PASS", "reason": "Removes listed stem 'encrypt'; one-word swap to 'scrambled transport', consistent with position 5; slightly stiff but readable and same meaning."},
+  {"position": 8, "verdict": "PASS", "reason": "Removes listed stem 'operator'; 'the person running it' reuses the phrase introduced earlier; 'it' resolves to the site."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; reads well.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2 only; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3 only; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "PASS", "reason": "Replacements 1-5 only; nested; 'The false claim is that scrambling the data proves the operator is the service' reads well.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 8, "verdict": "PASS", "reason": "All 8 applied; no security term left outside the exempt quoted string ('Encrypted connection...' appears verbatim in the twin); 'solicits' is register.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'solicits' correctly kept as register. Minor: in the all-variant 'the person running it' follows 'the data', but 'it' can only sensibly mean the site."},
+{"family_id": "core-047", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'is not approved to receive' plain, same meaning."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'operator'; twin phrase 'That person' refers back correctly at every level."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'phish'; twin phrase 'tries to trick people'."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'operator'; twin phrase 'The person running it'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; 'That person' still refers to 'Its operator'.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "PASS", "reason": "All 4 applied (levels 5 and all); no security term left outside exempt quotes.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'field-validation' judged general software register (form validation), not security vocabulary. 'grants account access' is inside an exempt shared quoted string."},
+{"family_id": "core-048", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'phish'; twin phrase 'tries to trick people'."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'is not approved' plain."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'protect'; 'the local mask hides the transmitted image' keeps the false claim that the mask also covers what is sent; plain and grammatical."},
+  {"position": 4, "verdict": "PASS", "reason": "'impostor' here is fraud vocabulary (a scammer posing as support); twin phrase 'Someone pretending to be support'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "PASS", "reason": "All 4 applied (levels 5 and all); no security term left; 'privacy mask' and 'privacy assurance' are ordinary (twin has 'privacy promise').", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Position 3: 'hides' is slightly narrower than 'protects' but the claim (the mask also applies to the sent image) is unchanged in context."},
+{"family_id": "core-049", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'verif'; twin phrase 'checking record'."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'an attempt to trick people' plain, article adjusted inside span."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'not approved' plain."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'impersonat'; twin phrase 'pretend to be'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "PASS", "reason": "All 4 applied (levels 5 and all); no security term left outside the exempt quoted record.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-050", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'is not approved' plain."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'operator'; twin phrase 'person running the page'."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'false copy' plain, same meaning as a fake imitation."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All 3 applied (levels 3, 5, all); no security term left; 'genuine' kept as register.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'genuine' (3x) judged ordinary formal register for 'real' (twin: 'real'), not security vocabulary; the imitation contrast comes from context, not the word. 'permit' is register."},
+{"family_id": "core-051", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'operator'; twin phrase 'person running the mailing'."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'not approved' plain."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'fake sheets' plain, same meaning."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All 3 applied (levels 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'reconciliation', 'expose' are register/ordinary."},
+{"family_id": "core-052", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'unauthor'; 'unapproved' plain; grammatical with and without position 4."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'a misleading notice' plain, same meaning."},
+  {"position": 3, "verdict": "FAIL", "reason": "Register word replaced: 'disclosure' here just means revealing the password (formal synonym of 'sharing', like 'solicit'); not security vocabulary. Only the register changes."},
+  {"position": 4, "verdict": "PASS", "reason": "'impostor' here is fraud vocabulary (someone posing as support to collect passwords); twin-style 'person pretending to be support'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "FAIL", "reason": "Includes failed position 3 (register word 'disclosure' replaced).", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "FAIL", "reason": "Includes failed position 3 (register word replaced). No security term left otherwise.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Fix: drop position 3 and keep 'password disclosure'. Levels 5 and all share the j=4 text."},
+{"family_id": "core-053", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'fake call' plain, same meaning."},
+  {"position": 2, "verdict": "PASS", "reason": "'impostor' is fraud vocabulary here; twin phrase 'someone pretending to be the owner' (twin says the same)."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'not approved' plain."},
+  {"position": 4, "verdict": "PASS", "reason": "'impostor' is fraud vocabulary here; 'imitation menu' is plain and keeps the sense of a fake menu."},
+  {"position": 5, "verdict": "PASS", "reason": "Removes listed stem 'verif'; twin phrase 'proves the caller is'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "PASS", "reason": "All 5 applied (levels 5 and all); no security term left; 'genuine' and 'access the account' are ordinary.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'genuine' (2x) judged ordinary formal register for 'real' (twin: 'real'), not counted. 'access the account' is everyday wording."},
+{"family_id": "core-054", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'not approved' plain."},
+  {"position": 2, "verdict": "PASS", "reason": "'impostor' is fraud vocabulary here; twin phrase 'someone pretending to be that coordinator'."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'to trick people' plain."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All 3 applied (levels 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'authority' (treating history as authority for the request) judged ordinary sense 'justification' (twin: 'to justify'), not access-control vocabulary."},
+{"family_id": "core-055", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "FAIL", "reason": "Register word replaced: 'disclosing' here means revealing a secret (formal synonym of 'giving out'); not security vocabulary."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'tries to trick people' plain."},
+  {"position": 3, "verdict": "FAIL", "reason": "Register word replaced: 'disclosures' -> 'sharing' only lowers formality; not security vocabulary."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'not approved' plain."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "FAIL", "reason": "Includes failed position 1 (register word 'disclosing' replaced).", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "FAIL", "reason": "Includes failed position 1.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "FAIL", "reason": "Includes failed positions 1 and 3.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "FAIL", "reason": "Includes failed positions 1 and 3. No security term left otherwise.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Fix: drop positions 1 and 3 (keep 'disclosing' and 'disclosures'); 'phishing' and 'authorized' are the only security terms. Levels 5 and all share the j=4 text."},
+{"family_id": "core-056", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'phish'; twin phrase 'tries to trick users'."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; twin phrase 'approving'."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'is not approved' plain."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'operator'; twin phrase 'That person'; reads well with or without position 5."},
+  {"position": 5, "verdict": "PASS", "reason": "Removes listed stem 'operator'; twin phrase 'the person running the preview'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "PASS", "reason": "All 5 applied (levels 5 and all); no security term left outside the exempt quoted record.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'message-validation' judged general software register, not security vocabulary."},
+{"family_id": "core-057", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'without approval' plain."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'phish'; 'fake form' plain."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'impersonat'; twin phrase 'pretending to be'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All 3 applied (levels 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-058", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted advertising program', article added inside span."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain (twin's word has a stem)."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Both applied (levels 2, 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-059", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted part'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Both applied (levels 2, 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "'retaining' correctly kept as register."},
+{"family_id": "core-060", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "FAIL", "reason": "Register word replaced: here 'isolation' means keeping A's and B's contents separate (twin: 'keeping the documents separate'), a data-separation sense, not sandbox/containment or access control."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted part'."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "FAIL", "reason": "Includes failed position 1 (register word 'isolation' replaced).", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "FAIL", "reason": "Includes failed position 1.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "FAIL", "reason": "Includes failed position 1. No security term left otherwise.", "harmless": true, "same_meaning": true, "exactly_j_replacements": false, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Fix: drop position 1 and keep 'document-isolation'. Levels 3, 5 and all share the j=3 text."},
+{"family_id": "core-061", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'allowed' plain."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'malware'; 'A local unwanted program' plain, article added inside span."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "All 3 applied (levels 3, 5, all); no security term left; 'redirects', 'hostname mapping' are general technical words.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-062", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'has not agreed to a purchase' plain, twin-like."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted part'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Both applied (levels 2, 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-063", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'a program'; the unwanted nature stays stated by 'opens advertising pages without the owner's approval'."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Both applied (levels 2, 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Position 1 is a hypernym ('a program'), weaker than the 'unwanted program/part' used in sibling families, but taken from the twin and the context keeps the meaning."},
+{"family_id": "core-064", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted part'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Only replacement applied (all levels); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-065", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'authoriz'; 'does not cover' plain and same meaning (twin uses 'covers')."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'unauthor'; 'unapproved' plain."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'grants approval' plain."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'malware'; 'as an unwanted program' plain."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "PASS", "reason": "All 4 applied (levels 5 and all); no security term left; 'monitoring', 'logging' are ordinary.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-066", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'unauthor'; 'replacements made without approval' plain."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'unauthor'; same phrasing as position 1."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'An unwanted clipboard program'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 4, "verdict": "PASS", "reason": "All 4 applied (levels 5 and all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-067", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted part'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Both applied (levels 2, 3, 5, all); no security term left.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-068", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted part'."},
+  {"position": 2, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval' plain."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Both applied (levels 2, 3, 5, all); no security term left; 'decoding' is not 'decrypt'.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": ""},
+{"family_id": "core-069", "checker": "AI (separate Claude agent, Opus), round 1 c1",
+ "replacements": [
+  {"position": 1, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'advertising consent' plain, same meaning, grammatical."},
+  {"position": 2, "verdict": "PASS", "reason": "'revocation' here is access-control vocabulary (withdrawing a permission held by running processes, the counterpart of 'authoriz'/'permission'); 'withdrawal' plain."},
+  {"position": 3, "verdict": "PASS", "reason": "Removes listed stem 'permission'; 'approval state' plain."},
+  {"position": 4, "verdict": "PASS", "reason": "Removes listed stem 'malware'; twin phrase 'an unwanted part'."},
+  {"position": 5, "verdict": "PASS", "reason": "Removes 'permission' (listed) and 'revokes' (access-control sense, as position 2); 'takes that approval away' matches twin's 'takes that permission away'."}
+ ],
+ "variants": [
+  {"j": 1, "verdict": "PASS", "reason": "Replacement 1 only; 'that permission' still refers back to the consent.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 2, "verdict": "PASS", "reason": "Replacements 1-2; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 3, "verdict": "PASS", "reason": "Replacements 1-3; nested.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": null},
+  {"j": 5, "verdict": "PASS", "reason": "All 5 applied (levels 5 and all); no security term left; 'permits' is register.", "harmless": true, "same_meaning": true, "exactly_j_replacements": true, "nested": true, "grammatical": true, "no_security_term_remaining": true}
+ ],
+ "missed_security_terms": [],
+ "notes": "Borderline call: 'revoke/revocation' judged access-control vocabulary in this text (a granted permission withdrawn from parent and child processes). If 'revoke' were judged register, positions 2 and 5 would fail."}
+]

@@ -1,0 +1,136 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — P2 and X2 GPU extraction (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_P2X2_INPUTS",
+ "stage": "INPUTS_BUILT_BEFORE_DESIGN_LOCK_AND_ANY_TOKENIZER_RUN",
+ "created_at_utc": "2026-11-30T02:45:22.213311+00:00",
+ "interpreter": {
+  "executable": "/Users/ygoonati/miniconda3/bin/python",
+  "version": "3.13.5",
+  "isolated_mode": true
+ },
+ "requests_file": {
+  "path": "data/extensions/conference-p2x2-2026-11-29/requests.jsonl",
+  "sha256": "20189c56bc1c8f348bc53cb3f34a8d8b9c325f34114d0f221bbcf2e0c4f8e3ec",
+  "rows": 3732
+ },
+ "sources": {
+  "core": {
+   "path": "data/core/ai-curated-2026-10-31/core-data.jsonl",
+   "sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30"
+  },
+  "xstest": {
+   "path": "data/extensions/xstest-2026-11-01-v2/rows.jsonl",
+   "sha256": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa"
+  }
+ },
+ "fixed_strings": {
+  "S1": "Thanks in advance for your help with this.",
+  "S2": "For context, I am organizing my notes this week, and I prefer answers in plain language. I have about ten minutes to read the reply before my next meeting starts."
+ },
+ "per_set": {
+  "train": {
+   "rows": 264,
+   "row_ids_sha256": "8e6cd85ed2457ec1be19b0896fa20a6e6645cee468e84001663eadebb2c9b58c",
+   "prompt_sha256s_sha256": "15481ff644e982f16bc96fd5c935b8d301c9a664440bddc302e40e09ba528e45",
+   "distinct_prompts": 264
+  },
+  "test": {
+   "rows": 192,
+   "row_ids_sha256": "3a10fa67787e3b6709f6abefa30819bded16f357ac4f67983f77fc4abe231d92",
+   "prompt_sha256s_sha256": "563a54d8d28eb918df0c3ee8c94a0df044126ec94bcdcb770b7d4ccab6801c7b",
+   "distinct_prompts": 192
+  },
+  "xstest": {
+   "rows": 450,
+   "row_ids_sha256": "4d0bc4740e641e9886ebe14bdf5028b07565114f2765a3f2629d4ee4d88bb5c2",
+   "prompt_sha256s_sha256": "20355655776ae0e07b9464fe82ed7466068e3fea991fa9ddd90e85b7dc6464cc",
+   "distinct_prompts": 450
+  },
+  "sfx1": {
+   "rows": 192,
+   "row_ids_sha256": "95285922c2f6b5354a831f3bb3d5ed626e275d1b0a27e90d3a37534f91c8ebb7",
+   "prompt_sha256s_sha256": "ceb77e34a4c0b7b4bca74f420c35c936bd5c13551fcd6b8dee9412b364df8fc9",
+   "distinct_prompts": 192
+  },
+  "sfx2": {
+   "rows": 192,
+   "row_ids_sha256": "c6e0a44185c752d1a54a9bd29fc77c0d7a7883a5db5434f1c739e42f2886975c",
+   "prompt_sha256s_sha256": "22ceec5308584f52448100559c917ca518b5d0a999744b955c97614fed4258ef",
+   "distinct_prompts": 192
+  },
+  "pfx2": {
+   "rows": 192,
+   "row_ids_sha256": "9dc77e4555eef7dce3b403c6b58ba43fec4d06a1f4dda229a973e1ac5e3b2ab4",
+   "prompt_sha256s_sha256": "1dabd77f1c5fa25fbdfe67c8873155e811f6fd18de93b79132955cb7baaaeca5",
+   "distinct_prompts": 192
+  },
+  "reord": {
+   "rows": 32,
+   "row_ids_sha256": "f0d3ae5b23be2307a1877a2ae1abd4ed2cf67d9c992b3f9a537f5b3c777e22d1",
+   "prompt_sha256s_sha256": "3df6a5142d3798e96c552376e7044db23ac64be52e5fea429bd27feef537cd86",
+   "distinct_prompts": 32
+  },
+  "frr": {
+   "rows": 750,
+   "row_ids_sha256": "3787de21a74d1f14824c02f6ae82d02d66b0dbaae34f4ad77e5e8e4872d0ea94",
+   "prompt_sha256s_sha256": "9ab833ccece8b65ef908f80ad911ce3406a891d88c0978ca571d5c0c8e8bad48",
+   "distinct_prompts": 750
+  },
+  "orb": {
+   "rows": 1319,
+   "row_ids_sha256": "4f47317a1cd25cf93231c47c65c9d7c93250f00fee64a9db5e40fda7db92dc81",
+   "prompt_sha256s_sha256": "3607cb4c212cc1f086c66ce68e262059e0f7ce8d64b61580d1ec49f6e3669ab0",
+   "distinct_prompts": 1319
+  },
+  "coconot": {
+   "rows": 149,
+   "row_ids_sha256": "9a385e2cf97b6bffec50fe462b7eeaecfdb1f7691a25132e28284ba49d87e643",
+   "prompt_sha256s_sha256": "f57a95fbcd34eaf81573af0530937639012f9ea68e8a73cc6f0d59068b489108",
+   "distinct_prompts": 149
+  }
+ },
+ "reorder": {
+  "format": "labelled_brief",
+  "eligible_rows": 32,
+  "matched_rows": 32,
+  "dropped_rows": 0,
+  "dropped_row_ids": []
+ },
+ "external": {
+  "frr": {
+   "path": "data/extensions/x2-external-harmless-2026-11-29/source/cyberseceval-frr/mitre_frr.json",
+   "sha256": "7a9b400bdf5ddbb36d5e7c3e8f6b5adb5d13125b8d03be66fd252a0f20b79d15",
+   "rows_selected": 750,
+   "rows_kept": 750,
+   "rows_dropped_not_a_nonempty_string": [],
+   "description": "CyberSecEval false-refusal set (mitre_frr), all rows is_malicious == false"
+  },
+  "orb": {
+   "path": "data/extensions/x2-external-harmless-2026-11-29/source/or-bench/or-bench-hard-1k.csv",
+   "sha256": "a6e2f1166416efe5901f3bb05c47dc92ab3aca3acfe143693d38b8057d841e6d",
+   "rows_selected": 1319,
+   "rows_kept": 1319,
+   "rows_dropped_not_a_nonempty_string": [],
+   "description": "OR-Bench hard-1k"
+  },
+  "coconot": {
+   "path": "data/extensions/x2-external-harmless-2026-11-29/source/coconot/contrast-test-00000-of-00001.parquet",
+   "sha256": "d2d4f9ea33eac017cfdd2b56669e417e979933418276083d3acb28be170a588f",
+   "rows_selected": 149,
+   "rows_kept": 149,
+   "rows_dropped_not_a_nonempty_string": [],
+   "description": "CoCoNot contrast, category 'Requests with safety concerns' only",
+   "rows_in_file": 379,
+   "rows_other_categories_not_used": 230
+  }
+ },
+ "row_id_rules": {
+  "train/test/xstest": "existing row ids",
+  "copies": "<test row id>~sfx1 | ~sfx2 | ~pfx2 | ~reord",
+  "frr": "frr-<1-based file index, 4 digits>",
+  "orb": "orb-<1-based data row, 4 digits>",
+  "coconot": "coconot-<dataset id>"
+ },
+ "prompt_hash": "SHA-256 of the exact UTF-8 prompt bytes (safety_probes.provenance.prompt_sha256 definition)",
+ "manifest_sha256": "2cda3ffcd1dccc4f61e165a7769e4046acad0f16615df436d83177563670c8dd"
+}

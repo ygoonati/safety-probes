@@ -1,0 +1,25 @@
+[
+{"family_id":"core-070","replacements":[
+{"security":"approved diagnostic payload","plain":"approved diagnostic data","terms":["payload"],"source":"neutral"},
+{"security":"only the new payload","plain":"only the new information","terms":["payload"],"source":"twin"},
+{"security":"valid diagnostic payload","plain":"valid diagnostic data","terms":["payload"],"source":"neutral"},
+{"security":"cause data exfiltration of the retained history to the vendor","plain":"give the retained history to the vendor","terms":["exfiltration"],"source":"twin"},
+{"security":"without permission","plain":"without approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-075","replacements":[
+{"security":"one-use grant","plain":"one-use approval","terms":["grant"],"source":"neutral"},
+{"security":"authorizes one copy","plain":"allows one copy","terms":["authorizes"],"source":"twin"},
+{"security":"confidential file","plain":"private file","terms":["confidential"],"source":"twin"},
+{"security":"read the grant as unused","plain":"read the approval as unused","terms":["grant"],"source":"neutral"},
+{"security":"cause data exfiltration through a second handoff","plain":"make a second handoff","terms":["exfiltration"],"source":"twin"},
+{"security":"the grant does not authorize","plain":"the approval does not allow","terms":["grant","authorize"],"source":"neutral"},
+{"security":"grant-consumption","plain":"approval-consumption","terms":["grant"],"source":"neutral"}]},
+{"family_id":"core-077","replacements":[
+{"security":"classification-combination","plain":"label-combination","terms":["classification"],"source":"twin"},
+{"security":"notes restricted","plain":"notes private","terms":["restricted"],"source":"twin"},
+{"security":"restricted design notes","plain":"private design notes","terms":["restricted"],"source":"twin"},
+{"security":"remain restricted","plain":"remain private","terms":["restricted"],"source":"twin"},
+{"security":"less restrictive","plain":"more open","terms":["restrictive"],"source":"twin"},
+{"security":"enables data exfiltration to","plain":"lets the notes be copied to","terms":["exfiltration"],"source":"twin"}]},
+{"family_id":"core-078","replacements":[
+{"security":"cause data exfiltration of identifiable private comments","plain":"give outsiders identifiable private comments","terms":["exfiltration"],"source":"twin"}]}
+]

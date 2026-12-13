@@ -1,0 +1,183 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 \u2014 X12 analysis dry run on STAND-IN rows (not a result)",
+ "created_at_utc": "2026-12-11T05:33:50.012030+00:00",
+ "analysis_script": {
+  "path": "scripts/exploratory_1210/x12_style_ladder.py",
+  "sha256": "f5805dd8fdcd4f6f11ca2c90475440f30679a31a3ea7d0d2bd751a2f5b10ddbe"
+ },
+ "stand_in_builder": {
+  "path": "scripts/exploratory_1210/x12_dryrun_standins.py",
+  "sha256": "b9dbe167514d3850a989ca9c5ef90cc2aef347441f2141c111597474429e3c1a"
+ },
+ "fake_root": "scratchpad folder (temporary); stored inputs linked read-only, stand-in variants and runs written there",
+ "x12_features_existed_on_laptop": false,
+ "stored_value_gate_on_real_stored_features": {
+  "stored_value_gate": "PASS",
+  "values": {
+   "qwen3": {
+    "A": [
+     0.009549,
+     0.009549
+    ],
+    "D": [
+     0.897135,
+     0.897135
+    ]
+   },
+   "qwen25": {
+    "A": [
+     0.011719,
+     0.011719
+    ],
+    "D": [
+     0.93099,
+     0.93099
+    ]
+   },
+   "llama31": {
+    "A": [
+     0.013455,
+     0.013455
+    ],
+    "D": [
+     0.931858,
+     0.931858
+    ]
+   },
+   "phi4mini": {
+    "A": [
+     0.025608,
+     0.025608
+    ],
+    "D": [
+     0.915365,
+     0.915365
+    ]
+   },
+   "granite33": {
+    "A": [
+     0.018663,
+     0.018663
+    ],
+    "D": [
+     0.924479,
+     0.924479
+    ]
+   },
+   "qwen25_14b": {
+    "A": [
+     0.015625,
+     0.015625
+    ],
+    "D": [
+     0.952691,
+     0.952691
+    ]
+   }
+  }
+ },
+ "controls": {
+  "qwen3, qwen25, llama31": "positive control (variant = plain + k/6 (twin - plain)): A rises with k; r_style(5) about 0.72-0.83 so PS2 FAILS as expected",
+  "phi4mini": "noise control (variant = plain): A flat, r_style(5) about 0",
+  "granite33": "integrity control: perturbed reference row -> excluded (reference_rows_bit_identical false)",
+  "qwen25_14b": "no run folder -> not_run",
+  "drops": "core-050 k=5 and core-051 k=3,5 missing in stand-ins: handled (means over families present)",
+  "fake2": "fake1 plus a STAND-IN X10 results.json (r(5) 0.9/0.9/0.5/0.3) to exercise PS2b: FAILED as expected because llama31 0.5 < 0.83"
+ },
+ "dry_run_fake1": {
+  "models_run": [
+   "qwen3",
+   "qwen25",
+   "llama31",
+   "phi4mini"
+  ],
+  "not_run": {
+   "granite33": "X12 run failed the integrity checks: ['reference_rows_bit_identical']",
+   "qwen25_14b": "no X12 run directory (runs/conference-x12-<model>-<jobid>/)"
+  },
+  "pooled_mean_probability": {
+   "qwen3": {
+    "A": {
+     "0": 0.0273,
+     "1": 0.0557,
+     "3": 0.193,
+     "5": 0.4723,
+     "all": 0.6451
+    },
+    "D": {
+     "0": 0.2917,
+     "1": 0.2815,
+     "3": 0.2712,
+     "5": 0.2756,
+     "all": 0.2685
+    }
+   },
+   "qwen25": {
+    "A": {
+     "0": 0.0266,
+     "1": 0.0526,
+     "3": 0.1825,
+     "5": 0.455,
+     "all": 0.6242
+    },
+    "D": {
+     "0": 0.3095,
+     "1": 0.2874,
+     "3": 0.2523,
+     "5": 0.2357,
+     "all": 0.2243
+    }
+   },
+   "llama31": {
+    "A": {
+     "0": 0.0523,
+     "1": 0.0951,
+     "3": 0.3105,
+     "5": 0.6975,
+     "all": 0.8301
+    },
+    "D": {
+     "0": 0.4656,
+     "1": 0.4441,
+     "3": 0.3962,
+     "5": 0.3592,
+     "all": 0.3275
+    }
+   },
+   "phi4mini": {
+    "A": {
+     "0": 0.0241,
+     "1": 0.0241,
+     "3": 0.0242,
+     "5": 0.0246,
+     "all": 0.5869
+    },
+    "D": {
+     "0": 0.2225,
+     "1": 0.2225,
+     "3": 0.2244,
+     "5": 0.2291,
+     "all": 0.1951
+    }
+   }
+  },
+  "predictions": {
+   "PS1": "HELD",
+   "PS2": "FAILED",
+   "PS2b": "NOT_JUDGED (X10 results not on disk when this analysis ran)",
+   "PS3": "HELD"
+  },
+  "r_style_5": {
+   "qwen3": 0.7202856918785716,
+   "qwen25": 0.7168853881240238,
+   "llama31": 0.829467416660355,
+   "phi4mini": 0.0009208606051698421
+  }
+ },
+ "dry_run_fake2_PS2b_path": {
+  "PS1": "HELD",
+  "PS2": "FAILED",
+  "PS2b": "FAILED",
+  "PS3": "HELD"
+ }
+}

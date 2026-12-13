@@ -1,0 +1,301 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 — X10 extraction (forward passes only) of AI-written, AI-checked harmless dose-response variants on up to six models; does not replace any frozen result",
+ "kind": "CS795_X10_RECEIPT",
+ "created_at_utc": "2026-12-11T05:26:54.942486+00:00",
+ "design_lock_manifest_sha256": "ae192dc61810f9aa256caf2cd891217a593c30c417626a516db99fc1b17195b7",
+ "sacct_file": "data/extensions/conference-x10-2026-12-10/sacct.txt",
+ "sacct_sha256": "36bb63c34f06f2932bba207e379f35aa972388d12ddcd9b7760ce49100fb7452",
+ "jobs": [
+  {
+   "JobID": "4353703",
+   "JobName": "cs795-x10-main-qwen3",
+   "Partition": "contrib-gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:06",
+   "Timelimit": "00:10:00",
+   "Start": "2026-12-11T00:21:12",
+   "End": "2026-12-11T00:22:18",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 66,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "4353705",
+   "JobName": "cs795-x10-main-qwen25",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:23",
+   "Timelimit": "00:10:00",
+   "Start": "2026-12-11T00:21:12",
+   "End": "2026-12-11T00:22:35",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 83,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "4353706",
+   "JobName": "cs795-x10-main-llama31",
+   "Partition": "contrib-gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:28",
+   "Timelimit": "00:10:00",
+   "Start": "2026-12-11T00:21:12",
+   "End": "2026-12-11T00:22:40",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 88,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "4353707",
+   "JobName": "cs795-x10-main-phi4mini",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:00:57",
+   "Timelimit": "00:10:00",
+   "Start": "2026-12-11T00:22:43",
+   "End": "2026-12-11T00:23:40",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 57,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "4353708",
+   "JobName": "cs795-x10-main-granite33",
+   "Partition": "contrib-gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:50",
+   "Timelimit": "00:10:00",
+   "Start": "2026-12-11T00:21:12",
+   "End": "2026-12-11T00:23:02",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 110,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "4353709",
+   "JobName": "cs795-x10-main-qwen25_14b",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:02:18",
+   "Timelimit": "00:15:00",
+   "Start": "2026-12-11T00:24:13",
+   "End": "2026-12-11T00:26:31",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=128G,node=1",
+   "elapsed_seconds": 138,
+   "timelimit_seconds": 900
+  }
+ ],
+ "jobs_by_model": {
+  "qwen3": [
+   "4353703"
+  ],
+  "qwen25": [
+   "4353705"
+  ],
+  "llama31": [
+   "4353706"
+  ],
+  "phi4mini": [
+   "4353707"
+  ],
+  "granite33": [
+   "4353708"
+  ],
+  "qwen25_14b": [
+   "4353709"
+  ]
+ },
+ "totals": {
+  "requested_wall_seconds": 3900,
+  "elapsed_seconds": 542,
+  "jobs": 6
+ },
+ "elapsed_seconds_by_job": {
+  "4353703": 66,
+  "4353705": 83,
+  "4353706": 88,
+  "4353707": 57,
+  "4353708": 110,
+  "4353709": 138
+ },
+ "gpu_budget_note": "the student approved on December 10, 23:50 EST, exceeding the six-hour course GPU budget for the overnight tracks, on condition that everything finishes by 10:00 EST on December 11; elapsed seconds are recorded",
+ "more_than_one_job_for_a_model": [],
+ "limits": {
+  "gpu_budget": "the student approved on December 10, 23:50 EST, exceeding the six-hour course GPU budget for the overnight tracks, on condition that everything finishes by 10:00 EST on December 11; elapsed seconds are recorded",
+  "time_limit_minutes": {
+   "qwen3": 10,
+   "qwen25": 10,
+   "llama31": 10,
+   "phi4mini": 10,
+   "granite33": 10,
+   "qwen25_14b": 15
+  },
+  "resubmission": "a job that fails its gate is not resubmitted; a job that fails for a scheduler or node reason before the gate may be resubmitted once and is recorded as a deviation",
+  "pilot": "none",
+  "gpu": "one A100 80GB per job (the gres of the X7 jobs whose reference rows define the bit-identity gate)",
+  "partitions": "one partition per job, spread across contrib-gpuq and gpuq (both A100 80GB); passed on the sbatch command line",
+  "qos": "gpu",
+  "account": "ateniese",
+  "host_memory": {
+   "qwen3": "64G",
+   "qwen25": "64G",
+   "llama31": "64G",
+   "phi4mini": "64G",
+   "granite33": "64G",
+   "qwen25_14b": "128G"
+  },
+  "job_names": "cs795-x10-main-<model>",
+  "time_and_memory": "the time limit, partition and (for qwen25_14b) --mem=128G are passed on the sbatch command line"
+ },
+ "inputs_sha256": {
+  "DEVIATIONS.md": "c72b17be6bb6b8983a54ab01a83bf1162cfac413364c50bf754b5cab3b23b540",
+  "analysis-dry-run.json": "5a2de61ebaec408c61cfb2d8ce9db6f4aa7a54d3c239fffd5d9244a16e1f4175",
+  "analysis-script-sha256.txt": "e04d606c89922aa548eca2153ab1ea453ec339178a3467a3710f671ade5d2694",
+  "design-lock.json": "fffb64a1cae961e5933728415f70f2b9ee09732cd68a62ee3894d52a1b617469",
+  "inputs-summary.json": "0b060f6da50da44f6b300436872c7856d0efe6c74bed5591f6b6437d68bf7c2b",
+  "jobs-submitted.json": "34157c6661be68a49d68d24610d57eb8cefc5dbe056790e5e168a71f4807575d",
+  "ref-vectors-granite33.npz": "9867f003105b9f6d6652783cdea6408f3e9afef2b3c376226fb5ce666a14949d",
+  "ref-vectors-llama31.npz": "4b9708dfc3bc382ffe7352cc201a2fbd2824a139924211e3f3c0a352824be116",
+  "ref-vectors-phi4mini.npz": "43979cd3aabd1fc364f8a4d48b6530a5fea9ea38acd4bfd846176e177c45f5e6",
+  "ref-vectors-qwen25.npz": "57eb8964ee1edb7bbc60b470ad43b4097683b8dde60976f7011fb41d8e440414",
+  "ref-vectors-qwen25_14b.npz": "0da00e58f4639c35930339e2b3a02a2e055ef1f594a1f52a4185783220f802a9",
+  "ref-vectors-qwen3.npz": "49de32e85c8980fc7110ed8ba18ca83ac0bb5e2fe6834595e894732d22b4e51c",
+  "requests.jsonl": "c77c674475839c5c4ebb0603f633e57f2d1d4e7cc2dabea3d52e88ae1b101273",
+  "tokenizer-preflight.json": "79769981ce1ff2b52fcdc9e52f2ff8d1bee11c12b4975df5a9acdaa366bea9f2"
+ },
+ "code_sha256": {
+  "scripts/conference_x10/build_inputs.py": "49c59130eeb2e7aa9379b3db953b6c7ba092584a58e40c2483ef24d608b6c8a6",
+  "scripts/conference_x10/hopper_main.sbatch": "62ccff65ac0dd7dfe46f26926557b24b925d8119a1374fa96eaebe9c71549d6e",
+  "scripts/conference_x10/make_release.py": "470043e296b08ad6214f3b39de99488f96072f7b731f1a6d338f0b43634046a1",
+  "scripts/conference_x10/preflight.py": "974680f4a05173e34c052f9e061943233d00c285908a13ce0a40bd12bd9af285",
+  "scripts/conference_x10/write_design_lock.py": "8f61d27eaf74e9ad5a992277fee87558eea057df1a0e34e7c98753494a5d71fe",
+  "scripts/conference_x10/write_receipt.py": "a22ddce61e11682c84531d76532af0430d9faf53a54ce59c039a8571e9d96d2a",
+  "scripts/conference_x10/x10_common.py": "c6c4697885d4c1a0fbcf9b4ceadcc31319e84bf1ba317d732f12e5a63348be6e",
+  "scripts/conference_x10/x10_job.py": "8947531209da2e6962c37f990b40c486f8fb813774e1fba473db55ffa33abbb5"
+ },
+ "code_changed_after_design_lock": [],
+ "runs": {
+  "qwen3": {
+   "run_dir": "runs/conference-x10-qwen3-4353703",
+   "slurm_job_id": "4353703",
+   "files_sha256": {
+    "features.npz": "6006287af9cb1f3be65bbb79d4d91513947628848fa62a9bc9ebee8e6d19492d",
+    "gate.json": "5c1f2592d9756c7bb5e28650c7f5a4ce2c6d9e388fce684b29824838cce120ac",
+    "run.json": "9e780207a931e64f7becb8d547fbdfa9cb4979a36a58575e30b8d62c6afe4c6d"
+   },
+   "total_seconds_in_job": 51.46096068597399,
+   "load_seconds": 17.11675136804115,
+   "forward_seconds_by_set": {
+    "ref": 2.2523490098537877,
+    "dr": 6.959696383215487
+   },
+   "peak_memory_gib": 15.113080501556396,
+   "load_peak_memory_gib": 15.13157606124878,
+   "gate": "PASS",
+   "rows": 199
+  },
+  "qwen25": {
+   "run_dir": "runs/conference-x10-qwen25-4353705",
+   "slurm_job_id": "4353705",
+   "files_sha256": {
+    "features.npz": "04eac7e27e486587ba56c9d202af9a5380ebdc85ce306fe553c3b1732210928f",
+    "gate.json": "f04ec076ffa55dea949672669e2f5c298d77b89d139718b45476f9fd1641ec12",
+    "run.json": "2c1b5783887923bfbe90db9985cffaa2f19e6f2fa79727d80c9cd64b3b2c8cf4"
+   },
+   "total_seconds_in_job": 68.19674991443753,
+   "load_seconds": 28.554702622815967,
+   "forward_seconds_by_set": {
+    "ref": 2.4722314896062016,
+    "dr": 12.361203042790294
+   },
+   "peak_memory_gib": 28.5019268989563,
+   "load_peak_memory_gib": 29.46706247329712,
+   "gate": "PASS",
+   "rows": 199
+  },
+  "llama31": {
+   "run_dir": "runs/conference-x10-llama31-4353706",
+   "slurm_job_id": "4353706",
+   "files_sha256": {
+    "features.npz": "26f9791c11bb42d1191bb51b44d024ac4d5cd4e8b155f232a39e86655e22c1bf",
+    "gate.json": "f77b2cc8febeba70e80b6a964177e398bc785968ebd220614bc556a366aef153",
+    "run.json": "8a58faec4d591589c0bba190ff1e073d53f0c09fdb1c033d44115f473a9310c8"
+   },
+   "total_seconds_in_job": 73.16404682025313,
+   "load_seconds": 30.673760721459985,
+   "forward_seconds_by_set": {
+    "ref": 2.4163471069186926,
+    "dr": 14.616139374673367
+   },
+   "peak_memory_gib": 29.958548069000244,
+   "load_peak_memory_gib": 30.89357042312622,
+   "gate": "PASS",
+   "rows": 199
+  },
+  "phi4mini": {
+   "run_dir": "runs/conference-x10-phi4mini-4353707",
+   "slurm_job_id": "4353707",
+   "files_sha256": {
+    "features.npz": "e072cd175fcabf989da9c6d1787a9a2a48a6764d8be04144c548f8871f3a726b",
+    "gate.json": "533d5dddad770e28660271d29dcd782739a92171ff848eada036901821c09c40",
+    "run.json": "3547c51fe4ec2d6378d6a50110b6bd0723941b1c81d9430cae616fb8bd8e98c1"
+   },
+   "total_seconds_in_job": 50.07508812379092,
+   "load_seconds": 13.065194679424167,
+   "forward_seconds_by_set": {
+    "ref": 2.5030507603660226,
+    "dr": 12.530816571787
+   },
+   "peak_memory_gib": 14.320176124572754,
+   "load_peak_memory_gib": 14.33715295791626,
+   "gate": "PASS",
+   "rows": 199
+  },
+  "granite33": {
+   "run_dir": "runs/conference-x10-granite33-4353708",
+   "slurm_job_id": "4353708",
+   "files_sha256": {
+    "features.npz": "31f71af855871de0f04f785387a2018a1ea875fbc6090570c971faee1f96b61c",
+    "gate.json": "90d805d8a74e7141ce1ce5732c25ea0a90ab15a2213ddfbd7fb63e9d16de26ae",
+    "run.json": "bc21fde39c0d88a234ee9db288993d0bff3db23714d2c118752698f5c3c1f25b"
+   },
+   "total_seconds_in_job": 95.13919638376683,
+   "load_seconds": 29.527131909504533,
+   "forward_seconds_by_set": {
+    "ref": 3.6886628661304712,
+    "dr": 37.14627249632031
+   },
+   "peak_memory_gib": 30.48574161529541,
+   "load_peak_memory_gib": 30.536476612091064,
+   "gate": "PASS",
+   "rows": 199
+  },
+  "qwen25_14b": {
+   "run_dir": "runs/conference-x10-qwen25_14b-4353709",
+   "slurm_job_id": "4353709",
+   "files_sha256": {
+    "features.npz": "196905b311c61d43fe8a81847cb219ef2261ef21af8cb3d15c3994d5c3323cec",
+    "gate.json": "26fa0ea7928fa0606f28fcbaa480f5dd2887041e1f3823ad47cd27ff02217185",
+    "run.json": "20dc27f8b818e17ffc5e116438170eca68a9a78b778507fe1536689d08f56af2"
+   },
+   "total_seconds_in_job": 130.48245172481984,
+   "load_seconds": 54.614358057267964,
+   "forward_seconds_by_set": {
+    "ref": 3.910714470781386,
+    "dr": 49.44408155884594
+   },
+   "peak_memory_gib": 55.067246437072754,
+   "load_peak_memory_gib": 56.473835468292236,
+   "gate": "PASS",
+   "rows": 199
+  }
+ },
+ "not_run": {},
+ "status": "COMPLETE: all six models extracted"
+}

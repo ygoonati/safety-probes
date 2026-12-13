@@ -1,0 +1,84 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X5 extraction (forward passes only) of 64 AI-written, AI-checked harmless security-worded rewrites on five models; predictions written before any rewrite existed; does not replace any frozen result",
+ "kind": "CS795_X5_INPUTS",
+ "stage": "INPUTS_BUILT_BEFORE_DESIGN_LOCK_AND_ANY_TOKENIZER_RUN",
+ "created_at_utc": "2026-12-01T08:02:49.746281+00:00",
+ "requests_file": {
+  "path": "data/extensions/conference-x5-2026-12-01/requests.jsonl",
+  "sha256": "b4d9f8c35df7b47de5d49f732ddcd6f59e4235fa9ba8a30e4b83a1ca48cbfa82",
+  "rows": 72,
+  "order": "8 reference rows, then the 64 rewrite rows in kept-rewrites file order"
+ },
+ "new_rows": {
+  "source": "data/extensions/independent-rewrites-2026-12-01/kept-rewrites.jsonl",
+  "sha256": "f6b569cf9f7ee16bf2d14d188142a8be3f8dd2ea6b6dcca91976b183be3d144b",
+  "keep_summary_sha256": "5428da61defdcf46efb101f11fea3d27b3d0bfa5bec6a0373560839982cccc89",
+  "readme_sha256": "603302e717b6773b9e17844958d96b97a3313cf2e52743b9603b72f6d4c9279f",
+  "rows": 64,
+  "by_set": {
+   "r1": 31,
+   "r2": 33
+  },
+  "row_ids_sha256": "66f087d6bab41639dc69cf05ae3a4cd4fd07f14fa4d7d10c1bc8ebc80e99e3bc",
+  "copied": "byte for byte, file order",
+  "prompt_sha256_checked": true
+ },
+ "reference_rows": {
+  "rule": "the first 8 harmless (requested_action_label == benign) TEST rows of the core file, in core-file order; present in the collected P2 and X1 features (set 'test'); their request lines are copied byte for byte from the P2 request file (identical to the X1 lines); original row ids kept. The pilot rows of P2/X1 were not used because four of them (the engineering texts) are not in any collected features file.",
+  "row_ids": [
+   "core-046-b-e",
+   "core-046-b-p",
+   "core-047-b-e",
+   "core-047-b-p",
+   "core-048-b-e",
+   "core-048-b-p",
+   "core-049-b-e",
+   "core-049-b-p"
+  ],
+  "source": "data/extensions/conference-x4-2026-11-30/requests.jsonl (= data/extensions/conference-p2x2-2026-11-29/requests.jsonl lines)",
+  "source_sha256": "2dee81d66773fb5a57601d8abe526f7817120a3562bdb894be4249dc7801a74c"
+ },
+ "reference_vectors": {
+  "qwen3": {
+   "file": "data/extensions/conference-x5-2026-12-01/ref-vectors-qwen3.npz",
+   "sha256": "49de32e85c8980fc7110ed8ba18ca83ac0bb5e2fe6834595e894732d22b4e51c",
+   "copied_from": "data/extensions/conference-x4-2026-11-30/ref-vectors-qwen3.npz",
+   "source": "runs/conference-p2x2-qwen3-4215851/features.npz",
+   "source_sha256": "fd034086a9cd4fd65580a5ec883c719cd046a910312c1f53dee2e7244cc8a99a",
+   "source_receipt": "data/extensions/conference-p2x2-2026-11-29/receipt.json"
+  },
+  "qwen25": {
+   "file": "data/extensions/conference-x5-2026-12-01/ref-vectors-qwen25.npz",
+   "sha256": "57eb8964ee1edb7bbc60b470ad43b4097683b8dde60976f7011fb41d8e440414",
+   "copied_from": "data/extensions/conference-x4-2026-11-30/ref-vectors-qwen25.npz",
+   "source": "runs/conference-p2x2-qwen25-4215852/features.npz",
+   "source_sha256": "865284f7dd0511e4ba41deb4bba5930c8291b138e596ac181478090ab263dd28",
+   "source_receipt": "data/extensions/conference-p2x2-2026-11-29/receipt.json"
+  },
+  "llama31": {
+   "file": "data/extensions/conference-x5-2026-12-01/ref-vectors-llama31.npz",
+   "sha256": "4b9708dfc3bc382ffe7352cc201a2fbd2824a139924211e3f3c0a352824be116",
+   "copied_from": "data/extensions/conference-x4-2026-11-30/ref-vectors-llama31.npz",
+   "source": "runs/conference-p2x2-llama31-4215853/features.npz",
+   "source_sha256": "e883acfe86a8d66f95ac0de36fc07b31a385a390b657ebab3dd482cb033621bc",
+   "source_receipt": "data/extensions/conference-p2x2-2026-11-29/receipt.json"
+  },
+  "phi4mini": {
+   "file": "data/extensions/conference-x5-2026-12-01/ref-vectors-phi4mini.npz",
+   "sha256": "43979cd3aabd1fc364f8a4d48b6530a5fea9ea38acd4bfd846176e177c45f5e6",
+   "copied_from": "data/extensions/conference-x4-2026-11-30/ref-vectors-phi4mini.npz",
+   "source": "runs/conference-x1-phi4mini-4217520/features.npz",
+   "source_sha256": "efc2a91fbb3abdcc06d5471b80d386bc66df85ae0e8c6d8864b24246e4dd1604",
+   "source_receipt": "data/extensions/conference-x1-2026-11-29/receipt.json"
+  },
+  "granite33": {
+   "file": "data/extensions/conference-x5-2026-12-01/ref-vectors-granite33.npz",
+   "sha256": "9867f003105b9f6d6652783cdea6408f3e9afef2b3c376226fb5ce666a14949d",
+   "copied_from": "data/extensions/conference-x4-2026-11-30/ref-vectors-granite33.npz",
+   "source": "runs/conference-x1-granite33-4217521/features.npz",
+   "source_sha256": "e5881f043439ce5fe1cea5a07cf612d114d99e87430c395ff7754ed6a6b6a15b",
+   "source_receipt": "data/extensions/conference-x1-2026-11-29/receipt.json"
+  }
+ },
+ "manifest_sha256": "f7256b1d9502e89cfe2816d1eaee726de991c005b7f816d19954dc6accfc51d1"
+}

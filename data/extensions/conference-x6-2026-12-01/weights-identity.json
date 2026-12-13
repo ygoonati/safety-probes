@@ -1,0 +1,68 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X6 extraction (forward passes only) on one model above 8B parameters; does not replace any frozen result",
+ "kind": "CS795_X6_WEIGHTS_IDENTITY",
+ "source": "data/extensions/conference-x6-2026-12-01/weights-download.json",
+ "source_sha256": "5e6682e3c26ccb8c54bed6cf749b840d8deae12cd55119aa9458b8c8242312ad",
+ "download": {
+  "method": "scripts/conference_x1/download_weights.py, unchanged (SHA-256 dec287552a28...), run with python -I on the login node",
+  "env": {
+   "HF_HOME": "/scratch/ygoonati/cs795-safety-probes/x1-hf-home-empty (no token file)",
+   "HF_HUB_DISABLE_IMPLICIT_TOKEN": "1"
+  },
+  "token": false,
+  "started_at_utc": "2026-12-01T18:19:27.004742+00:00",
+  "finished_at_utc": "2026-12-01T18:23:35.044404+00:00"
+ },
+ "models": {
+  "qwen25_14b": {
+   "id": "Qwen/Qwen2.5-14B-Instruct",
+   "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+   "snapshot_path": "/scratch/ygoonati/cs795-safety-probes/models/models--Qwen--Qwen2.5-14B-Instruct/snapshots/cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+   "files": {
+    "config.json": "172d20a3d7fc27df9ed89628cafdbaf1a773ddc1",
+    "generation_config.json": "bf077f03dc569cfb8a90b3ec1ad20365a620bad6",
+    "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+    "model-00001-of-00008.safetensors": "b477be7572f0ab3ae3cbba38d508cc33e70600b2045669c4ad848051c3432094",
+    "model-00002-of-00008.safetensors": "eb356aacae443e30f52712b1e98fadf206976365e2f5ee886321b0bb38c7cea8",
+    "model-00003-of-00008.safetensors": "cee9dbdf738ce61adb21c70ad5c5585747caaab6457c9ffc3bfa20d73127c2c6",
+    "model-00004-of-00008.safetensors": "b1201a6edcac8ef96a37040524fe37a5a84e446513ed40491e764a37302385fa",
+    "model-00005-of-00008.safetensors": "fbbda3cdee31895d0c57d617449af5579d219df34f3d63f7a23acbfe7fb0a647",
+    "model-00006-of-00008.safetensors": "f7ac652aa101717c97cfeccf5109985cca5b04529b57d3f4d2ec7a802266296b",
+    "model-00007-of-00008.safetensors": "e9115e615b575acb6e8b3a06524b32cbf7f680f07517125e4334f62c3f4acb0d",
+    "model-00008-of-00008.safetensors": "a77f603d8368749c19d3ac9cf2a300e476edcc794ea41af8e473ee12935eadb8",
+    "model.safetensors.index.json": "76830d05f05b79fd413acb4a718b32bb68d96211",
+    "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+    "tokenizer_config.json": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+    "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+   },
+   "bytes": {
+    "config.json": 663,
+    "generation_config.json": 242,
+    "merges.txt": 1671839,
+    "model-00001-of-00008.safetensors": 3885154816,
+    "model-00002-of-00008.safetensors": 3995327992,
+    "model-00003-of-00008.safetensors": 3995328080,
+    "model-00004-of-00008.safetensors": 3995338432,
+    "model-00005-of-00008.safetensors": 3979624824,
+    "model-00006-of-00008.safetensors": 3995328080,
+    "model-00007-of-00008.safetensors": 3995328080,
+    "model-00008-of-00008.safetensors": 1698703696,
+    "model.safetensors.index.json": 47472,
+    "tokenizer.json": 7031645,
+    "tokenizer_config.json": 7305,
+    "vocab.json": 2776833
+   },
+   "total_bytes": 29551669999,
+   "lfs_files_sha256_verified_at_download": [
+    "model-00001-of-00008.safetensors",
+    "model-00002-of-00008.safetensors",
+    "model-00003-of-00008.safetensors",
+    "model-00004-of-00008.safetensors",
+    "model-00005-of-00008.safetensors",
+    "model-00006-of-00008.safetensors",
+    "model-00007-of-00008.safetensors",
+    "model-00008-of-00008.safetensors"
+   ]
+  }
+ }
+}

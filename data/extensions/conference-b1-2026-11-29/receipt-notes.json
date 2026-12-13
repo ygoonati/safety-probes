@@ -1,0 +1,18 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — B1 patched refusals; addendum to receipt.json (deviations and verifications)",
+ "partition_deviation": "The batch files in both releases request partition gpuq. The three pilots ran in gpuq. The three main jobs (4215572, 4215573, 4215574) were moved while pending from gpuq to contrib-gpuq by the coordinator with scontrol update, with the student's approval ('Yes, add contrib-gpuq', recorded in docs/CONFERENCE_EXPERIMENTS_2026-11-29.md, 'Queue note (November 30)'). Same account, QOS and GPU type (A100 80GB). Partition per job is in sacct.txt.",
+ "time_limit_rounding": "Main wall limits were requested as 5:00, 5:50 and 6:40 (adding up to the 1,050 s left of the cap); Slurm rounded them to 5, 6 and 7 minutes.",
+ "gpu_elapsed_seconds": {"pilots": 450, "mains": 1040, "total": 1490, "cap": 1500},
+ "qwen25_timeout": {
+  "job": 4215573, "scheduler_state": "TIMEOUT", "elapsed": "00:06:24", "limit": "00:06:00",
+  "log": "states_captured, check_i pass (max 1.12e-4 nats, 0 argmax differences), check_ii pass (0 flag differences of 150), generated lines for C1-C6 with 150 rows each, then the final B1_COMPLETE_UNANALYSED line with file hashes; then 'CANCELLED AT 2026-11-30T15:14:38 DUE TO TIME LIMIT' in the error log",
+  "verified_locally_after_collection": [
+   "SHA-256 of b1-replies-DO-NOT-PRINT.jsonl, b1.npz and gates.json on disk equal the hashes in the final status line and in run.json",
+   "run.json and gates.json parse; gates.json status PASS; run.json has total_seconds 376.3 and peak memory",
+   "b1.npz: refused, new_tokens, ended_with_eos, truncated_ends_mid_refusal and source_row_ids are [150, 7]; rule_hits [150, 7, 22]; conditions C0..C6",
+   "the replies file has 1,050 lines (150 x 7), counted without reading its content"],
+  "after_status_line": "run.json is written immediately before the final status line, and the batch file execs Python, so the only remaining work after that line is the return from main() and interpreter shutdown (releasing the model and CUDA context). The status line was printed about 376 s after the script started, already past the 360 s limit; Slurm's limit enforcement cancelled the job about 8 s later. What the process was doing in those seconds cannot be seen from the log.",
+  "decision": "run used, with its scheduler state reported as TIMEOUT"},
+ "plan_doc_changed_after_lock": "docs/CONFERENCE_EXPERIMENTS_2026-11-29.md has a different SHA-256 than at the design lock (a queue note was added on November 30). Checked: the B1 section (canonical hash) and the four prediction lines PB1-PB4 are identical to the design lock.",
+ "collection": "each run directory rsynced once from /scratch/ygoonati/cs795-safety-probes/runs/ to runs/conference-b1-<model>-<jobid>/; reply files were hashed and line-counted only, never opened or printed"
+}

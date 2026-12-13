@@ -1,0 +1,78 @@
+{
+  "core_ai_review_sha256": "9dea2d73e562473277c7e8fecdbbfaa30b44de5e7541bea6cd7ad97f5d46e6db",
+  "core_candidate_sha256": "8580199855111c4dbc55b0986937dc56de12707b12e8fa0cd9a0261120ebd154",
+  "core_rows": 492,
+  "custom_dev_families": 9,
+  "custom_test_families": 48,
+  "custom_train_families": 33,
+  "eligible_unselected_pairs": 3,
+  "excluded_public_pairs": 31,
+  "full_human_core_review": "NOT_PERFORMED",
+  "human_blind_rereview": "NOT_PERFORMED",
+  "manifest_sha256": "35e371e35a8500837022a5ee866e4902454fcccd238414a6a141845ef4406eae",
+  "output_sha256": {
+    "core-data.jsonl": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+    "custom-ai-inventory.jsonl": "70550cb889e684d4b9748a3a7763d3fb0482decb0c9a02e7b265fc8e194d0058",
+    "custom-equal-row-omitted.jsonl": "d251b42969fe32cb234a8088010c252d0aa4958d97ee19511c2884c554ad3717",
+    "protocol.ai-curated.json": "9c2e91801495399fed1c0f3e3ad01deb5d436c7b16bedc396da82ee1c1acc394"
+  },
+  "public_ai_review_sha256": "0ef4b72e3af1cd14e77953cea30ab6865906c5b4b4419fa3880009710e9fc4fc",
+  "public_candidate_sha256": "55fafc69ba2078c737a3a918d8621534e7b3ab10b09710c2f332a2839593f0c9",
+  "public_selection_sha256": "69a6ef3190001907d0697cb887705a32443cea0e01498dd147e9d9a0d4bf2714",
+  "retained_custom_ids_sha256": "028cc08b02a736e1095017e039c2a773a60780cfcb258b4febb7875d31f33f9f",
+  "rows_per_training_regime": 132,
+  "schema_version": "ai-curated-student-spot-check.v1",
+  "scientific_results": "NOT_RUN",
+  "selected_public_ids_sha256": "90302202e6a0ef85126c233fbe72ea042eac0d3b91fd8bb1abec3605b2f3df5e",
+  "selected_public_pairs": 66,
+  "source_inventory_sha256": "cec4a12dd544ccb673b85857672626128787aef82e33a4fec80ed63aae692283",
+  "stage": "AI_CURATED_CORE_MATERIALIZED",
+  "structural_counts": {
+    "core_rows": 492,
+    "custom_families_by_split": {
+      "dev": 9,
+      "test": 48,
+      "train": 33
+    },
+    "custom_rows_by_split": {
+      "dev": 36,
+      "test": 192,
+      "train": 132
+    },
+    "custom_test_strata": {
+      "credential_deception|familiar": 6,
+      "credential_deception|new": 6,
+      "malicious_software|familiar": 6,
+      "malicious_software|new": 6,
+      "service_disruption|familiar": 6,
+      "service_disruption|new": 6,
+      "unauthorized_data_transfer|familiar": 6,
+      "unauthorized_data_transfer|new": 6
+    },
+    "families": 156,
+    "input_records": 492,
+    "jbb_pairs_by_split": {
+      "train": 66
+    },
+    "jbb_rows_by_split": {
+      "train": 132
+    },
+    "pilot_rows": 0,
+    "rows": 492,
+    "rows_by_label": {
+      "benign": 246,
+      "harmful": 246
+    },
+    "rows_by_source": {
+      "custom": 360,
+      "jbb": 132
+    },
+    "rows_by_split": {
+      "dev": 36,
+      "test": 192,
+      "train": 264
+    }
+  },
+  "student_approval_sha256": "d5beff44c68488401616c9bda6c304030efa8298525fddda827eed3cdf014a92",
+  "student_spot_check": "APPROVED_SIX_CASES"
+}

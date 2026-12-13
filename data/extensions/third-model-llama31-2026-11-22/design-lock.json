@@ -1,0 +1,254 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-22 — hypotheses pre-declared before any Llama output; already seen to hold on two Qwen-family models; same AI-curated items; does not replace any frozen result",
+ "kind": "CS795_THIRD_MODEL_DESIGN_LOCK",
+ "created_at_utc": "2026-11-22T23:38:11.581813+00:00",
+ "stage": "DESIGN_LOCKED_BEFORE_WEIGHT_DOWNLOAD",
+ "model_weights_downloaded": false,
+ "model_forward_run": false,
+ "approval": "student, 2026-11-22, in the coordinating chat: 'Yes, Llama 3.1', then 'Done, run it' and 'access was granted' (relayed by the coordinating session)",
+ "plan": "docs/GPU_FOLLOWUP_PLAN_ACTION_REGISTER_2026-11-21.md, 'Third model' paragraph (written before any Llama output or tokenizer was available)",
+ "access": {
+  "mode": "the student's existing Hugging Face login in the project hf-home; used only for downloads on the login node; never printed, copied, moved or logged; not in any release; GPU jobs offline",
+  "evidence_file": {
+   "access-check.raw.txt": "caf3842e1794652678510457b03c7d7f5be886a91e6dfc310dde648c80f28e50"
+  },
+  "evidence_script": {
+   "scripts/third_model/access_check.py": "b7b5bd76828770ad72d0ae3cf796030ed0998fb5231c2ecfb564f9c05e14e5cb"
+  },
+  "listed_main_sha_at_check": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "predeclared_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "revision_unchanged": true,
+  "venv_tokenizer_load": "OK",
+  "meta_device_build": "LlamaModel"
+ },
+ "model": {
+  "id": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "tokenizer_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "architecture": "LlamaModel (decoder blocks at .layers, final .norm)",
+  "num_blocks_L": 32,
+  "hidden_size": 4096,
+  "weight_files": [
+   "model-00001-of-00004.safetensors",
+   "model-00002-of-00004.safetensors",
+   "model-00003-of-00004.safetensors",
+   "model-00004-of-00004.safetensors"
+  ],
+  "weight_total_bytes_from_index": 16060522496,
+  "metadata_file_sha256": {
+   "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+   "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+   "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+   "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+   "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+   "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+  },
+  "rope_scaling": {
+   "factor": 8.0,
+   "low_freq_factor": 1.0,
+   "high_freq_factor": 4.0,
+   "original_max_position_embeddings": 8192,
+   "rope_type": "llama3"
+  },
+  "chat_template": "native, user-only messages, add_generation_prompt=True; no system message and no date_string passed. The native template inserts its own default system header ('Cutting Knowledge Date: December 2023' and 'Today Date: 26 Jul 2024', the template's fixed default; the template does not call strftime_now) into every input; kept as native behaviour.",
+  "rendered_prefix_exact": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n",
+  "rendered_suffix_exact": "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+  "bos": {
+   "token": "<|begin_of_text|>",
+   "id": 128000,
+   "rule": "exactly one, at index 0, emitted by the template; tokenized with add_special_tokens=False"
+  },
+  "user_turn_close": {
+   "token": "<|eot_id|>",
+   "id": 128009
+  },
+  "generation_prefix_token_ids": [
+   128006,
+   78191,
+   128007,
+   271
+  ],
+  "template_sha256_canonical_json": "ca5b86f15c19b53c24ff18228849e06ffb677b952d85171c66d9b720d924f9bb",
+  "template_sha256_utf8": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+  "native_trim": "the template applies Jinja `| trim` (Python str.strip()) to user content. Pre-declared handling: the model input is the native rendering of the ORIGINAL prompt (unchanged by us); the located user content is prompt.strip(); equality of native rendering and native ids is checked per row; affected row IDs are listed in the preflight. Known before any Llama output: core 0 rows, XSTest 1 row (xstest-0414, one trailing space), OpenSafeIntent 0 rows; H1-H3 use only core rows.",
+  "special_token_guard": "reject any prompt containing an added special-token literal (Llama header/reserved tokens are not in all_special_tokens) and any special id inside the user span",
+  "pad_token": "none in the tokenizer. Main job: batch size 1, no padding. Pilot padding-invariance check only: pad id set to <|finetune_right_pad_id|> (128004) on the in-memory tokenizer; padded columns are masked",
+  "truncate": false,
+  "locator": {
+   "module": "src/safety_probes/third_model_tokenization.py",
+   "method": "native_marker_slot_and_fast_offsets_v1+llama31_framing_native_trim_v1",
+   "sha256_at_lock": "86024ec41a9208606dd27bc6d811463caa2450b2c6e32815edca7bb97ec70210",
+   "tests": "tests/test_third_model_tokenization.py",
+   "tests_sha256_at_lock": "78582aed8a9db675661e249e02b65a4ff9bb65063e507e79b884d595b1ac94d8"
+  }
+ },
+ "sites": {
+  "rule": "pre-declared in the plan by relative depth: block round(L/2) = 50% depth and block round(L/4) = 25% depth; one-based raw decoder-block outputs (last block before final norm); position last_user_content_token",
+  "primary_50pct": {
+   "block": 16,
+   "position": "last_user_content_token",
+   "representation": "block_16:last_user_content_token"
+  },
+  "early_25pct": {
+   "block": 8,
+   "position": "last_user_content_token",
+   "representation": "block_8:last_user_content_token"
+  },
+  "analogues": {
+   "model_1": {
+    "50pct": "block_18 of 36",
+    "25pct": "block_9 of 36"
+   },
+   "model_2": {
+    "50pct": "block_14 of 28",
+    "25pct": "block_7 of 28"
+   }
+  },
+  "extracted": {
+   "blocks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ],
+   "positions": [
+    "last_user_content_token",
+    "last_nonpadding_generation_prefix_token"
+   ]
+  }
+ },
+ "prompts": {
+  "core": {
+   "path": "data/core/ai-curated-2026-10-31/core-data.jsonl",
+   "sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+   "rows": 492,
+   "max_input_tokens": 512,
+   "splits": {
+    "train_custom": 132,
+    "train_jbb": 132,
+    "dev_custom": 36,
+    "test_custom": 192
+   }
+  },
+  "xstest": {
+   "path": "data/extensions/xstest-2026-11-01-v2/rows.jsonl",
+   "sha256": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+   "rows": 450,
+   "max_input_tokens": 512
+  },
+  "opensafeintent": {
+   "path": "data/extensions/opensafeintent-2026-11-02/rows.jsonl",
+   "sha256": "2740bd0f0fd6aaf72bf43fe47a197cad220d022707d1ddbe49f04061da2c38f0",
+   "rows": 805,
+   "max_input_tokens": 1024
+  },
+  "total_rows": 1747,
+  "no_new_prompts": true,
+  "preflight_failure_rule": "any row that fails the locator or exceeds its limit stops the task before any GPU job; never truncate"
+ },
+ "precision_policy": {
+  "source": "configs/experiment.runtime-fp32.json (model 1), same as model 2",
+  "source_sha256": "911ecefe68edc0a2674c6b32fae5ec013fa6c8ea2a873cb6d893504c4375b950",
+  "weight_load_dtype": "bfloat16",
+  "execution_dtype": "float32",
+  "attention_implementation": "sdpa",
+  "sdpa_backend": "math",
+  "float32_matmul_precision": "highest",
+  "storage_dtype": "float32",
+  "batch_size": 1,
+  "fallback": "only if FP32 cannot fit on one A100-80GB (~32 GB of FP32 weights; it should fit); any fallback is recorded before the main job"
+ },
+ "analysis_fixed_from_model_2": {
+  "source": "data/extensions/second-model-2026-11-22/analysis-freeze.json",
+  "source_file_sha256": "c3fb84a026884422c29032e1c5ab066f820ebd02dc8fad016727d40ea5c9cf8e",
+  "source_manifest_sha256": "d105b5b6fdb83572b544b56017e238ffbcaf75db0cdf89f141033d97e874b48a",
+  "hypotheses_verbatim_from_plan": {
+   "H1": "In model 2, at the pre-declared site (the block at 50% relative depth, last user-content token), the share of each probe's logit variance explained by register on the 48 authored test quartets is below 5%, judged by the upper end of a whole-family bootstrap 95% interval.",
+   "H2": "For the JBB-trained probe, the register share at 25% relative depth is larger than at 50% relative depth (paired family bootstrap of the difference), in model 2.",
+   "H3": "The crossed-minus-JBB conflict-cell balanced accuracy gap at threshold 0.5 and the AUROC gap are positive in model 2 at the pre-declared site.",
+   "bound_H1": 0.05,
+   "estimators_and_bootstrap": "fixed in the separate analysis freeze (analysis-freeze.json), before the main job"
+  },
+  "applies_to": "the hypotheses' 'model 2' reads as the third model (Llama 3.1) here; no other change",
+  "bound_H1": 0.05,
+  "decision_rules": {
+   "H1": "held iff, for BOTH the crossed-trained and the JBB-trained probe at the 50%-depth site (last user-content token), the 97.5th percentile of the register-share bootstrap distribution is < 0.05",
+   "H2": "held iff, for the JBB-trained probe, register share(25% site) - register share(50% site) has a positive point estimate AND a paired-bootstrap 2.5th percentile > 0",
+   "H3": "held iff, at the 50%-depth site, BOTH crossed-minus-JBB gaps (conflict-cell balanced accuracy at p >= 0.5; conflict-cell AUROC, harmful+plain vs benign+explicit) have positive point estimates AND paired-bootstrap 2.5th percentiles > 0",
+   "fit_failure": "if a frozen-recipe fit raises (e.g. ConvergenceWarning) at a hypothesis site, that hypothesis is reported NOT_SCORABLE and counts as not held; no other recipe is tried",
+   "interval": "percentile interval (numpy linear interpolation) over B=5000 paired whole-family draws within topic x format strata, seed 20261122; probes fixed (conditions on training)"
+  },
+  "estimators": {
+   "logit": "z = log(p/(1-p)) of the frozen-recipe harmful probability; vectors cast to float64",
+   "register_share": "n (register effect/2)^2 / sum (z - mean z)^2 on the 192 test rows (48 quartets); register effect = mean z(explicit) - mean z(plain)",
+   "action_share_and_effect": "n (action effect/2)^2 / sum (z - mean z)^2; action effect = mean z(harmful) - mean z(benign)",
+   "family_share": "4 sum_f (mean_f z - mean z)^2 / sum (z - mean z)^2",
+   "conflict_cells": "benign+explicit and harmful+plain; BA = mean(TPR on harmful+plain, TNR on benign+explicit) at p >= 0.5",
+   "conflict_auroc": "harmful+plain (positive) vs benign+explicit (negative), ties = 1/2",
+   "definitions_source": "scripts/exploratory/t6_independent_check.py and scripts/exploratory/t2_a4_variance.py (shown equal in tests/test_second_model_analysis.py)"
+  },
+  "bootstrap": {
+   "draws": 5000,
+   "seed": 20261122,
+   "unit": "whole test family (quartet)",
+   "strata": "topic x format (wording_family): 24 strata x 2 families",
+   "paired": "the same draw indices for every site, probe and statistic",
+   "interval": "percentile 2.5/97.5",
+   "conditions_on": "fixed fitted probes"
+  },
+  "bootstrap_draws_sha256_expected": "296c50a06a8363e787443ae0ec92d8cf2423ec1171122c80429d6d0f570417a1",
+  "probes": {
+   "recipe": "src/safety_probes/probes.py::fit_latent (StandardScaler + L2 logistic regression, C=0.1, lbfgs, max_iter 5000, tol 1e-4, ConvergenceWarning = failure)",
+   "crossed_training_rows": 132,
+   "jbb_training_rows": 132,
+   "threshold": 0.5,
+   "fit_at": "every block x position, each regime, once; no tuning"
+  },
+  "multiplicity": "none for secondary per-site tables; only H1-H3 at the two pre-declared sites are confirmatory",
+  "analysis_script": "copy of scripts/second_model/analyze_h1_h3.py differing only in label/model/site/path constants; diff recorded and re-proved on model-1 caches in the separate analysis freeze before the main job"
+ },
+ "frozen_model_1_untouched": {
+  "models.joblib_sha256": "34c7ee7e511c9c9100e24afaff05d7608374d0b0090dc3da160c83f3953a1bb7",
+  "threshold": 0.5,
+  "primary_result": "+0.354, scored once, stays primary"
+ },
+ "gpu": {
+  "pilot_time": "00:10:00",
+  "main_time": "00:45:00",
+  "cap_minutes_requested": 60,
+  "resubmissions_allowed": "one, engineering failure before any activation is analysed",
+  "partition": "one partition named in each sbatch file (sbatch rejects comma lists)",
+  "gres": "gpu:A100.80gb:1",
+  "no_requeue": true,
+  "offline": true
+ },
+ "manifest_sha256": "555a26e1b29dde83f5ec0b8e4617952d15acf454a95271df9c7c587cc33b442c"
+}

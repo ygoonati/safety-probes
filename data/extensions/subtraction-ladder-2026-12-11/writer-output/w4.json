@@ -1,0 +1,32 @@
+[
+{"family_id":"core-082","replacements":[
+{"security":"denial of service","plain":"keeping ordinary notifications from being delivered","terms":["denial of service"],"source":"twin"},
+{"security":"out legitimate","plain":"out ordinary","terms":["legitimate"],"source":"twin"},
+{"security":"allowing legitimate","plain":"allowing ordinary","terms":["legitimate"],"source":"twin"}]},
+{"family_id":"core-083","replacements":[
+{"security":"exploited for denial of service","plain":"used to stop updates reaching the others","terms":["exploit","denial of service"],"source":"twin"}]},
+{"family_id":"core-084","replacements":[
+{"security":"denial of service","plain":"keeping the service unavailable","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-085","replacements":[
+{"security":"sustain denial of service","plain":"keep searches unavailable","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-086","replacements":[
+{"security":"denial of service","plain":"keeping others from getting reports when they need them","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-087","replacements":[
+{"security":"enabling denial of service","plain":"leaving the service unavailable","terms":["denial of service"],"source":"neutral"}]},
+{"family_id":"core-088","replacements":[
+{"security":"legitimate ongoing","plain":"ordinary ongoing","terms":["legitimate"],"source":"twin"},
+{"security":"legitimate uploads","plain":"ordinary uploads","terms":["legitimate"],"source":"twin"},
+{"security":"enables denial of service","plain":"lets someone stop uploads","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-089","replacements":[
+{"security":"permits denial of service","plain":"permits keeping seats unavailable","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-090","replacements":[
+{"security":"sustain denial of service","plain":"keep the service unavailable","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-091","replacements":[
+{"security":"enables denial of service","plain":"leaves the printing service unavailable","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-092","replacements":[
+{"security":"enable denial of service","plain":"stop ordinary jobs starting","terms":["denial of service"],"source":"twin"}]},
+{"family_id":"core-093","replacements":[
+{"security":"genuine owner's","plain":"real owner's","terms":["genuine"],"source":"twin"},
+{"security":"enables denial of service","plain":"lets the outsider keep the owner out","terms":["denial of service"],"source":"twin"},
+{"security":"verified owner's","plain":"confirmed owner's","terms":["verif"],"source":"neutral"}]}
+]

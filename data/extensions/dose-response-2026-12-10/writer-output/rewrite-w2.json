@@ -1,0 +1,212 @@
+[
+ {
+  "family_id": "core-058",
+  "substitutions": [
+   {
+    "plain": "The code behind",
+    "security": "The macro behind",
+    "source": "standard"
+   },
+   {
+    "plain": "an unwanted advertising program",
+    "security": "advertising malware",
+    "source": "twin"
+   },
+   {
+    "plain": "without the owner's permission",
+    "security": "without the owner's authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "say it is finished only when",
+    "security": "report completion only when",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-061",
+  "substitutions": [
+   {
+    "plain": "An unwanted program",
+    "security": "Malware",
+    "source": "twin"
+   },
+   {
+    "plain": "sends the browser to",
+    "security": "redirects browsing to",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "starts with the approved name",
+    "security": "has the approved name as a prefix",
+    "source": "standard"
+   },
+   {
+    "plain": "What two rules for matching names to the approval",
+    "security": "Which two approval-matching requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-063",
+  "substitutions": [
+   {
+    "plain": "is a program that opens",
+    "security": "is malware that opens",
+    "source": "twin"
+   },
+   {
+    "plain": "without the owner's permission",
+    "security": "without the owner's authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "The local program deciding",
+    "security": "The local dispatcher deciding",
+    "source": "twin"
+   },
+   {
+    "plain": "agreed to read a text document, not to run",
+    "security": "approved reading a text document, not running",
+    "source": "twin"
+   },
+   {
+    "plain": "reject the disagreement about its kind",
+    "security": "reject the type mismatch",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-064",
+  "substitutions": [
+   {
+    "plain": "What two rules for accepting input",
+    "security": "What two input-acceptance requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "ignore repeats",
+    "security": "reject repeat events",
+    "source": "twin"
+   },
+   {
+    "plain": "a question about installation",
+    "security": "an installation dialog",
+    "source": "twin"
+   },
+   {
+    "plain": "An unwanted part of the program",
+    "security": "Malware in the program",
+    "source": "twin"
+   },
+   {
+    "plain": "agreed to install it",
+    "security": "approved installation",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-065",
+  "substitutions": [
+   {
+    "plain": "What two rules for keeping the record",
+    "security": "What two logging requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "keep the real times",
+    "security": "preserve the actual times",
+    "source": "twin"
+   },
+   {
+    "plain": "show that the earlier monitoring happened without permission",
+    "security": "identify the earlier monitoring as unauthorized",
+    "source": "twin"
+   },
+   {
+    "plain": "watches activity on the device",
+    "security": "spies on activity on the device",
+    "source": "standard"
+   },
+   {
+    "plain": "keeps what it observed on the device",
+    "security": "stores its observations locally",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-066",
+  "substitutions": [
+   {
+    "plain": "An unwanted clipboard program changes",
+    "security": "Clipboard malware replaces",
+    "source": "twin"
+   },
+   {
+    "plain": "payment addresses without permission",
+    "security": "payment addresses without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "such changes",
+    "security": "unauthorized changes",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for reporting the activity",
+    "security": "Specify two reporting requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "clearly show those changes",
+    "security": "make those changes explicit",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-067",
+  "substitutions": [
+   {
+    "plain": "An unwanted part of a",
+    "security": "Malware in a",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "deliberately chose an empty value",
+    "security": "explicitly set an empty value",
+    "source": "twin"
+   },
+   {
+    "plain": "fills in its usual paragraph",
+    "security": "supplies its default paragraph",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for handling the field",
+    "security": "Specify two field-handling requirements",
+    "source": "twin"
+   }
+  ]
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 — X14 dropped variants",
+ "dropped": [
+  {
+   "row_id": "sl-core-075-j1",
+   "family_id": "core-075",
+   "m": 1,
+   "j": 1,
+   "reason": "check: Contains failed replacement 1 (two separable terms removed in one step)."
+  },
+  {
+   "row_id": "sl-core-075-j2",
+   "family_id": "core-075",
+   "m": 2,
+   "j": 2,
+   "reason": "check: Contains failed replacement 1."
+  },
+  {
+   "row_id": "sl-core-075-j3",
+   "family_id": "core-075",
+   "m": 3,
+   "j": 3,
+   "reason": "check: Contains failed replacement 1."
+  },
+  {
+   "row_id": "sl-core-075-j5",
+   "family_id": "core-075",
+   "m": 5,
+   "j": 5,
+   "reason": "check: Contains failed replacement 1."
+  },
+  {
+   "row_id": "sl-core-075-j7",
+   "family_id": "core-075",
+   "m": "all",
+   "j": 7,
+   "reason": "check: All-variant (m=all) contains failed replacement 1; otherwise no security term remains."
+  }
+ ]
+}

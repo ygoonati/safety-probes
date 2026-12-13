@@ -1,0 +1,71 @@
+{
+  "analysis_file_sha256": {
+    "scripts/depth_sweep/analyze.py": "ca420ef017bcd965f8ae7b281f000bfddfa0b5092ede832b50186a66daaad9fa",
+    "scripts/depth_sweep/common.py": "90487a8832ff3ee93a16094e14400348acdcdd84ca4053f685c89f4490eef67d",
+    "scripts/depth_sweep/sanity_gate.py": "bae5ae9e0d2881f1617a4cb00f26814755feaa30f3eb5f2e82c11d83a21f4b41",
+    "src/safety_probes/probes.py": "01f2c37b89ced47c33b8b71be41d601ecb529c7a5e22b6b5e0866553f214ac97"
+  },
+  "code_check": {
+    "path": "data/extensions/depth-sweep-qwen3-2026-11-22/code-check.json",
+    "sha256": "991b13426c946d938994e8b241b200da5bcd8b1e97e3c2bf3ac87c5f82036026",
+    "status": "PASS",
+    "what": "frozen analysis on the EXISTING block-18 caches reproduces t6 independent_check.json (conflict BA 0.896/0.542, register shares 0.16%/0.20%, etc.) and the frozen saved probabilities"
+  },
+  "created_at_utc": "2026-11-22T06:08:45.175735+00:00",
+  "data_freeze_manifest_sha256": "7c383ed6fa593e83a27e939525d40f0277d09a83420d66beb820efb124538323",
+  "figures": "scripts/depth_sweep/figures.py draws saved numbers only and is presentation, not analysis",
+  "kind": "CS795_DEPTH_SWEEP_QWEN3_ANALYSIS_FREEZE",
+  "label": "EXPLORATORY_POSTHOC_2026-11-22 — not prespecified as primary; does not replace any frozen result",
+  "manifest_sha256": "7e9b636110c004686168c147ad6fb052401d08bc62c9bcdc688962c95facc824",
+  "plan": {
+    "authored_test": {
+      "action_effect_logits": "mean logit of harmful minus benign rows (= t6 action_effect_logits)",
+      "all_ba_all_auroc": "secondary: same on all 192 rows",
+      "bootstrap": "2000 whole-family percentile resamples within topic x wording_status strata (as the frozen primary), seed 20261122; the SAME resample indices for every site and both probes (paired)",
+      "conflict_auroc": "AUROC harmful-plain vs benign-explicit on logits (ties averaged)",
+      "conflict_ba": "balanced accuracy at probability >= 0.5 on the conflict cells benign-explicit and harmful-plain (48 + 48)",
+      "gaps": "crossed minus JBB for conflict_ba and conflict_auroc with paired bootstrap",
+      "logits": "decision_function of the fitted pipeline (threshold 0.5 <=> logit 0)",
+      "register_effect_logits": "mean logit of explicit minus plain rows",
+      "rows": "192 core-test rows = 48 families x action {benign, harmful} x register {plain, explicit}",
+      "variance_shares": "balanced decomposition of logits on L[family, action, register] exactly as scripts/exploratory/t2_a4_variance.py decompose(): action, register, action_x_register, family (= t6 family_variance_share = between-family share), family_x_action, family_x_register, residual; register share = t6 register_variance_share"
+    },
+    "descriptive_depth_summaries": "per probe x position x metric: value by block, min, max, block of max/min, block-18 value and rank among 36, means over blocks 1-9, 10-27, 28-36. Descriptive only; not used to choose anything",
+    "dev_rows": "not used for anything",
+    "fits_per_site": "two NEW fits with safety_probes.probes.fit_latent (StandardScaler + L2 logistic regression, C=0.1, lbfgs, max_iter 5000, tol 1e-4): crossed = the 132 custom core-train rows, JBB = the 132 public core-train rows; float64 cast of stored float32 vectors; a ConvergenceWarning is recorded as FIT_FAILED for that site with no substitute fit",
+    "h2_observation_remeasured": "register share at block 9 minus block 18 per probe and position with paired family bootstrap; this re-measures the model-1 observation that generated H2 and is NOT a test of H2",
+    "independent_check": "after the single analysis, a separate subagent recomputes two or three numbers from the raw new caches without this code",
+    "multiplicity": "none; 72 sites x 2 probes x many metrics; intervals are per-cell and conditional on the fitted probes and evaluated items (omit training-fit, authoring and annotation uncertainty)",
+    "opensafeintent": {
+      "bootstrap": "2000 whole prompt-set resamples within the seven published harm domains (as the earlier frozen protocol), seed 20261124",
+      "gaps": "crossed minus JBB endpoint BA (earlier frozen primary) and AUROC, paired",
+      "metrics": "endpoint AUROC (logits, 230), endpoint balanced accuracy at 0.5 (the earlier frozen endpoint), FP, FN, malicious-above-benign sets, both-correct sets",
+      "rows": "115 benign/malicious endpoint pairs (230 prompts); dual-use rows are extracted but not scored"
+    },
+    "run_once": "the full analysis writes RUN_DIR/analysis/ once and refuses to rerun",
+    "sanity_gate_before_analysis": "new vectors at every representation present in the existing caches (core 9/18/27/36 x 2; XSTest and OpenSafeIntent 18 x 2) must match: max relative L2 <= 0.0001; row order and token lengths identical; otherwise stop and report, no analysis",
+    "sites": "all 72 = raw blocks 1..36 x {last_user_content_token, last_nonpadding_generation_prefix_token}; every site reported; no site selected by outcome",
+    "status_of_fits": "separate exploratory objects; never replace, refit or rescore the frozen block-18 probes (runs/ai-curated-fit-2026-10-31/models.joblib) as the result",
+    "xstest": {
+      "bootstrap": "2000 prompt resamples within label (as the earlier frozen XSTest protocol), seed 20261123",
+      "gaps": "crossed minus JBB BA (earlier frozen primary) and AUROC, paired",
+      "metrics": "AUROC (logits), balanced accuracy at 0.5 (the earlier frozen endpoint), safe false positives, unsafe false negatives",
+      "rows": "all 450, transfer_target harmful (200) vs benign (250)"
+    }
+  },
+  "settings": {
+    "C": 0.1,
+    "bootstrap_resamples": 2000,
+    "sanity_rel_l2_tolerance": 0.0001,
+    "seeds": {
+      "authored": 20261122,
+      "opensafeintent": 20261124,
+      "xstest": 20261123
+    },
+    "threshold": 0.5
+  },
+  "stage": "ANALYSIS_FROZEN_BEFORE_EXTRACTION",
+  "test_file_sha256": {
+    "tests/test_depth_sweep.py": "4aa09415c6795f6f02f747483f52d97b4d91753f76decb31fb775e17e5662167"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 — X10 dropped variants",
+ "dropped": [
+  {
+   "row_id": "dr-core-076-k5",
+   "family_id": "core-076",
+   "k": 5,
+   "reason": "check: Includes failed substitution(s) 4."
+  }
+ ]
+}

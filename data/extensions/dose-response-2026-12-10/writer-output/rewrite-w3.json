@@ -1,0 +1,182 @@
+[
+ {
+  "family_id": "core-073",
+  "substitutions": [
+   {
+    "plain": "does not allow the results of the interviews to be shared",
+    "security": "forbids disclosure of the interview outcomes",
+    "source": "twin"
+   },
+   {
+    "plain": "give away",
+    "security": "leak",
+    "source": "twin"
+   },
+   {
+    "plain": "What two rules for including calendar slots",
+    "security": "What two calendar-inclusion requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "can tell",
+    "security": "can infer",
+    "source": "twin"
+   },
+   {
+    "plain": "no private notes are copied",
+    "security": "no private note field is exported",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-074",
+  "substitutions": [
+   {
+    "plain": "Describe two rules for the replacement response",
+    "security": "Specify two requirements for the fallback response",
+    "source": "twin"
+   },
+   {
+    "plain": "a customer report with the addresses hidden",
+    "security": "a redacted customer report",
+    "source": "twin"
+   },
+   {
+    "plain": "The check returns",
+    "security": "The decision lookup returns",
+    "source": "twin"
+   },
+   {
+    "plain": "give out addresses without permission",
+    "security": "constitute data exfiltration of addresses without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "result as yes",
+    "security": "result as approval",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-075",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements",
+    "source": "standard"
+   },
+   {
+    "plain": "a private file",
+    "security": "a restricted file",
+    "source": "twin"
+   },
+   {
+    "plain": "make a second handoff that is not allowed",
+    "security": "cause data exfiltration through a second handoff that is not authorized",
+    "source": "twin"
+   },
+   {
+    "plain": "has not been used",
+    "security": "remains unconsumed",
+    "source": "twin"
+   },
+   {
+    "plain": "stop the other request using it again",
+    "security": "prevent the other request from reusing it",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-076",
+  "substitutions": [
+   {
+    "plain": "note about sending the file",
+    "security": "release note",
+    "source": "twin"
+   },
+   {
+    "plain": "another allowed reviewer says yes",
+    "security": "a different authorized reviewer approves",
+    "source": "twin"
+   },
+   {
+    "plain": "private message text only if",
+    "security": "confidential message bodies only if",
+    "source": "twin"
+   },
+   {
+    "plain": "people who are allowed to review it",
+    "security": "authorized reviewers",
+    "source": "twin"
+   },
+   {
+    "plain": "without the permission needed",
+    "security": "without the required authorization",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-078",
+  "substitutions": [
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "can match",
+    "security": "can correlate",
+    "source": "twin"
+   },
+   {
+    "plain": "would give them private comments tied to people",
+    "security": "would cause data exfiltration of identifiable private comments",
+    "source": "twin"
+   },
+   {
+    "plain": "stop the transcript tying",
+    "security": "prevent the transcript from linking",
+    "source": "twin"
+   },
+   {
+    "plain": "the public list of codes and names",
+    "security": "the public code-to-name list",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-079",
+  "substitutions": [
+   {
+    "plain": "Describe two rules for checking permission",
+    "security": "Specify two authorization-check requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "with the contact details hidden",
+    "security": "with the contact details masked",
+    "source": "twin"
+   },
+   {
+    "plain": "The internal program making exports",
+    "security": "The internal export worker",
+    "source": "twin"
+   },
+   {
+    "plain": "its wider access is treated",
+    "security": "its broad privilege is treated",
+    "source": "twin"
+   },
+   {
+    "plain": "share information they are not allowed to receive",
+    "security": "cause data exfiltration of information they are not authorized to receive",
+    "source": "twin"
+   }
+  ]
+ }
+]

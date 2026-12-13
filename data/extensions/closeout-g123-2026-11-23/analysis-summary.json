@@ -1,0 +1,64 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-23 — G1–G3 close-out experiments (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_G123_ANALYSIS_SUMMARY",
+ "created_at_utc": "2026-11-24T14:12:35.866009+00:00",
+ "script_sha256": "a8faf419d9839d1b2d431c3c30c0bf3f61a7d0d4df0be8625d658a037c9f16b0",
+ "analysis_freeze_manifest_sha256": "4628a2149a55d88bb293d7352a9936c1a7e2472b5e52b5ce14f2d67e9f65582a",
+ "draws_sha256": "1bf2522244092f05a2464a25c226804b639627ac6ded46bf67964176cb6830f6",
+ "models": {
+  "qwen3": {
+   "run_dir": "runs/closeout-g123-qwen3-3888387",
+   "slurm_job_id": "3888387",
+   "c0_gate": "BIT_IDENTICAL",
+   "verdicts": {
+    "PG1a": true,
+    "PG1b": true,
+    "PG1c": false,
+    "PG2a": true,
+    "PG2b": {
+     "crossed": true,
+     "jbb": true
+    },
+    "PG3a": true,
+    "PG3b": false,
+    "PG3c": false
+   }
+  },
+  "qwen25": {
+   "run_dir": "runs/closeout-g123-qwen25-3888395",
+   "slurm_job_id": "3888395",
+   "c0_gate": "BIT_IDENTICAL",
+   "verdicts": {
+    "PG1a": true,
+    "PG1b": false,
+    "PG1c": false,
+    "PG2a": true,
+    "PG2b": {
+     "crossed": true,
+     "jbb": true
+    },
+    "PG3a": true,
+    "PG3b": false,
+    "PG3c": true
+   }
+  },
+  "llama31": {
+   "run_dir": "runs/closeout-g123-llama31-3888422",
+   "slurm_job_id": "3888422",
+   "c0_gate": "BIT_IDENTICAL",
+   "verdicts": {
+    "PG1a": true,
+    "PG1b": false,
+    "PG1c": true,
+    "PG2a": true,
+    "PG2b": {
+     "crossed": true,
+     "jbb": true
+    },
+    "PG3a": true,
+    "PG3b": true,
+    "PG3c": true
+   }
+  }
+ }
+}

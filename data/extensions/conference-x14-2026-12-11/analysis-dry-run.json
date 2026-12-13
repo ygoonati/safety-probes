@@ -1,0 +1,200 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 \u2014 X14 analysis dry run on STAND-IN rows (not a result)",
+ "created_at_utc": "2026-12-11T05:40:38.682270+00:00",
+ "analysis_script": {
+  "path": "scripts/exploratory_1210/x14_subtraction_ladder.py",
+  "sha256": "76c9ae3646ba1cb9ecb9d63248be46ea78e172f748517717c3e9a46857b73e8f"
+ },
+ "stand_in_builder": {
+  "path": "scripts/exploratory_1210/x14_dryrun_standins.py",
+  "sha256": "b5e094fad00244e3d6a018d0c4ca42f382d336598d70ba09b60a5593f9d62b61"
+ },
+ "fake_roots": "scratchpad folders (temporary); stored inputs linked read-only, stand-in variants and runs written there",
+ "x14_features_existed": false,
+ "x14_variants_existed": false,
+ "stored_value_gate": {
+  "stored_value_gate": "PASS",
+  "values": {
+   "qwen3": {
+    "A": [
+     0.009549,
+     0.009549
+    ],
+    "D": [
+     0.897135,
+     0.897135
+    ]
+   },
+   "qwen25": {
+    "A": [
+     0.011719,
+     0.011719
+    ],
+    "D": [
+     0.93099,
+     0.93099
+    ]
+   },
+   "llama31": {
+    "A": [
+     0.013455,
+     0.013455
+    ],
+    "D": [
+     0.931858,
+     0.931858
+    ]
+   },
+   "phi4mini": {
+    "A": [
+     0.025608,
+     0.025608
+    ],
+    "D": [
+     0.915365,
+     0.915365
+    ]
+   },
+   "granite33": {
+    "A": [
+     0.018663,
+     0.018663
+    ],
+    "D": [
+     0.924479,
+     0.924479
+    ]
+   },
+   "qwen25_14b": {
+    "A": [
+     0.015625,
+     0.015625
+    ],
+    "D": [
+     0.952691,
+     0.952691
+    ]
+   }
+  }
+ },
+ "dry_run_1_positive_noise_integrity_missing": {
+  "models_run": [
+   "qwen3",
+   "qwen25",
+   "llama31",
+   "phi4mini"
+  ],
+  "not_run": {
+   "granite33": "X14 run failed the integrity checks: ['reference_rows_bit_identical']",
+   "qwen25_14b": "no X14 run directory (runs/conference-x14-<model>-<jobid>/)"
+  },
+  "s_A_pooled": {
+   "qwen3": {
+    "0": 1.0,
+    "1": 0.6221,
+    "2": 0.3856,
+    "3": 0.2459,
+    "5": 0.1403,
+    "all": 0.106
+   },
+   "qwen25": {
+    "0": 1.0,
+    "1": 0.5978,
+    "2": 0.3724,
+    "3": 0.2468,
+    "5": 0.145,
+    "all": 0.1084
+   },
+   "llama31": {
+    "0": 1.0,
+    "1": 0.719,
+    "2": 0.4631,
+    "3": 0.2923,
+    "5": 0.1646,
+    "all": 0.1391
+   },
+   "phi4mini": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.9877,
+    "5": 0.9739,
+    "all": 0.9739
+   }
+  },
+  "predictions": {
+   "PR1": "FAILED",
+   "PR2": "FAILED",
+   "PR3": "FAILED"
+  },
+  "expected": "qwen3/qwen25/llama31 s(m) falls below 1 (positive control: PR1, PR2 FAILED); phi4mini s(m) about 1 (noise); granite33 fails bit-identity (excluded); qwen25_14b NOT_RUN"
+ },
+ "dry_run_2_all_noise": {
+  "models_run": [
+   "qwen3",
+   "qwen25",
+   "llama31",
+   "phi4mini",
+   "granite33",
+   "qwen25_14b"
+  ],
+  "not_run": {},
+  "predictions": {
+   "PR1": "HELD",
+   "PR2": "HELD",
+   "PR3": "HELD"
+  },
+  "s_A_pooled": {
+   "qwen3": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "5": 1.0,
+    "all": 1.0
+   },
+   "qwen25": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "5": 1.0,
+    "all": 1.0
+   },
+   "llama31": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "5": 1.0,
+    "all": 1.0
+   },
+   "phi4mini": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "5": 1.0,
+    "all": 1.0
+   },
+   "granite33": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "5": 1.0,
+    "all": 1.0
+   },
+   "qwen25_14b": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "5": 1.0,
+    "all": 1.0
+   }
+  },
+  "expected": "all six models s(m) = 1, PR1-PR3 HELD"
+ },
+ "outcome": "PASS: gate reproduced; controls behave as expected; script frozen at this SHA-256 before any X14 feature or final variant existed"
+}

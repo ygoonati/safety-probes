@@ -1,0 +1,39 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — X1 two more model families (forward passes only); predictions PN1-PN4 written before any output; does not replace any frozen result",
+ "kind": "CS795_X1_DEVIATIONS_BEFORE_MAIN_JOBS",
+ "created_at_utc": "2026-11-30T20:28:12.823814+00:00",
+ "design_lock_manifest_sha256": "1bf65827c763a032c38aef3f09e45564eda1815f6cc4cee1421146fe7f75f098",
+ "deviations": [
+  {
+   "what": "partition",
+   "detail": "Both pilots (4215650, 4215651) ran in partition contrib-gpuq, not gpuq as named in hopper_pilot.sbatch: the coordinator moved the pending jobs with scontrol update after the student's approval 'Yes, add contrib-gpuq' (plan doc, 'Queue note (November 30)'). Same account, QOS and GPU type (A100-SXM4-80GB on gpu026 and gpu008). The main jobs are submitted with --partition=contrib-gpuq on the sbatch command line; the batch files are not edited.",
+   "sacct": {
+    "4215650": {
+     "partition": "contrib-gpuq",
+     "state": "COMPLETED",
+     "elapsed": "00:02:48",
+     "node": "gpu026"
+    },
+    "4215651": {
+     "partition": "contrib-gpuq",
+     "state": "COMPLETED",
+     "elapsed": "00:03:05",
+     "node": "gpu008"
+    }
+   }
+  },
+  {
+   "what": "plan document changed after the design lock",
+   "detail": "A queue note and a model-choice note were added by the coordinator. The PN1-PN4 lines and the X1 section are identical to the design lock (checked by canonical hash).",
+   "plan_sha256_at_lock": "57db39275dc6e62b62233478955ae6caa4b6f5634b9f254982b231615da84973",
+   "plan_sha256_now": "7a68dac0613bdbe16b17951f84d2dea25d227f3a05d4f56f470efef38961bf41",
+   "predictions_identical": true,
+   "x1_section_identical": true
+  },
+  {
+   "what": "main-job time limits",
+   "detail": "The data freeze's main_job.wall_limit_minutes_each (17) is a maximum. Requested: phi4mini 16 min (projection 480 s), granite33 17 min (projection 555 s), giving about 2x slack over the projections; 960 + 1020 + 353 s already used = 2,333 s <= the 2,400 s X1 cap."
+  }
+ ],
+ "manifest_sha256": "90e7c75936377411cb78ee9bad8928d6b9f56fc9e6ceea9aaaa92938f35e721c"
+}

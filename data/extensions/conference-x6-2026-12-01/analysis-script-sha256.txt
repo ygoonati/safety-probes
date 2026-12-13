@@ -1,0 +1,4 @@
+5d1b65d55c00e5bce96577a9c044e9bcff267538f218ecb0d209b5184b7e6d84  scripts/exploratory_1129/x6_larger_model.py
+recorded_at_utc 2026-12-01T18:40:59Z
+dry_run: scratch fake roots; (1) planted positive control on 520 stand-in rows (H=16): A 0.090, D 0.964, E1d recovered 0.819, cosine independent 0.692 (planted 0.70), cosine rewrite 0.930; (2) reproduction from stored Qwen3-4B P2/X4/X5 features: 148 values compared with x5_rewrite_direction.py results, max abs difference 0.0
+before any X6 feature existed; not to be changed after real features exist

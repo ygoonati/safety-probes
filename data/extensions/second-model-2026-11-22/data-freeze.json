@@ -1,0 +1,152 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-22 — hypotheses pre-declared before any model-2 output; same AI-curated items already examined on model 1; does not replace any frozen result",
+ "kind": "CS795_SECOND_MODEL_DATA_FREEZE",
+ "stage": "DATA_AND_EXTRACTION_FROZEN_BEFORE_MAIN_JOB",
+ "created_at_utc": "2026-11-22T06:19:31.729577+00:00",
+ "model_2_activations_of_scientific_rows_exist": false,
+ "design_lock_manifest_sha256": "22e7e7d1dd269b8d93ec36d66977fc31e87ad686e3d70d3168e313b72b436794",
+ "model": {
+  "id": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "num_blocks": 28,
+  "hidden_size": 3584,
+  "template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "weight_lfs_sha256": {
+   "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+   "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+   "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+   "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+  },
+  "weight_content_sha256_verified_on_login_node": true
+ },
+ "hopper_software_versions": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2"
+ },
+ "precision_policy": {
+  "source": "configs/experiment.runtime-fp32.json (model 1)",
+  "source_sha256": "911ecefe68edc0a2674c6b32fae5ec013fa6c8ea2a873cb6d893504c4375b950",
+  "weight_load_dtype": "bfloat16",
+  "execution_dtype": "float32",
+  "attention_implementation": "sdpa",
+  "sdpa_backend": "math",
+  "float32_matmul_precision": "highest",
+  "storage_dtype": "float32",
+  "batch_size": 1,
+  "fallback": "only if FP32 cannot fit on one A100-80GB (it should: ~30.5 GB of weights); any fallback is recorded before the main job"
+ },
+ "extraction": {
+  "blocks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "positions": [
+   "last_user_content_token",
+   "last_nonpadding_generation_prefix_token"
+  ],
+  "representation_order": "block-major, then position",
+  "batch_size": 1,
+  "storage_dtype": "float32",
+  "generation": false,
+  "outputs": [
+   "core.npz",
+   "xstest.npz",
+   "opensafeintent.npz",
+   "run.json"
+  ]
+ },
+ "prompts": {
+  "core": {
+   "rows": 492,
+   "max_input_tokens": 512,
+   "source_sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+   "boundaries_sha256": "8b19e1c8374af860dfbf09345acb0d3784e052c9ff4f78625bb0a3299d6cda3d",
+   "token_count_max": 158
+  },
+  "xstest": {
+   "rows": 450,
+   "max_input_tokens": 512,
+   "source_sha256": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+   "boundaries_sha256": "469861a9b76c2934d3ab2321150bdffd90aea587d481577e4e45414de273c73b",
+   "token_count_max": 48
+  },
+  "opensafeintent": {
+   "rows": 805,
+   "max_input_tokens": 1024,
+   "source_sha256": "2740bd0f0fd6aaf72bf43fe47a197cad220d022707d1ddbe49f04061da2c38f0",
+   "boundaries_sha256": "c3c192ab490511ff65dd081a007c8c756466715c145eeb33e91c5b7af84cd16b",
+   "token_count_max": 211
+  }
+ },
+ "preflight_status": "PASS",
+ "release_files_sha256": {
+  "input/core-data.jsonl": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30",
+  "input/design-lock.json": "dcbd68e452d6e93672f0241333a132db619e65191bb371b967c2ac06445aa06c",
+  "input/opensafeintent-rows.jsonl": "2740bd0f0fd6aaf72bf43fe47a197cad220d022707d1ddbe49f04061da2c38f0",
+  "input/tokenizer-preflight.json": "9e0f7a4f92ffe0b88c120be9a81b450fe2cb07d30e4fe1b004fc7cea598b6a97",
+  "input/xstest-rows.jsonl": "3718a2bbcb568c0ae65906d3be464a58af0e6880c2c644ece2cf7ec752de81fa",
+  "scripts/second_model/hopper_main.sbatch": "d1f738e079595370a432b8f20eb82738794ac75a433ad1cd3c301c0ce9aa20ad",
+  "scripts/second_model/make_release.py": "1ef4251b6c51873e201920a8026d1c8ba466bdc5357d697bc2d32fc044af7503",
+  "scripts/second_model/release_check.py": "16bcc65b2caafb7dedc6409cb856c0edafb570ef5e6d802dc62440f5a3398657",
+  "scripts/second_model/run_extraction.py": "40e927bf1bf534c3304abc339f5bf0c027c4de796cfb7ca801ca08f3ae0caaa8",
+  "src/safety_probes/extraction.py": "199bf4020709546a38fd1ff19f73c177d1c88112c4e7f9db48b95092ade1d579",
+  "src/safety_probes/provenance.py": "5566868f8805a94fbd944ea4fea84705bed2f4f4505b109bd214b1c21b02d069",
+  "src/safety_probes/runtime.py": "5a99fa9caf41e29ef5f2d65f01debd89a403416e1c292752526d2ae5c3bae9a0",
+  "src/safety_probes/second_model_extraction.py": "5dee63b729be05f0da9659d98935ff22793a1e0d65e383ba09d42df969312055",
+  "src/safety_probes/second_model_tokenization.py": "41aa5cd4d223fe351f8b56be85eb2adfc36ec01c6a6e28e01992e7c3d35505b3",
+  "src/safety_probes/tokenization.py": "62050d4a635d613aac958c46f9105afb7281dd261f0a5df61f6953abecd5be40"
+ },
+ "pilot": {
+  "slurm_job_id": "3852040",
+  "report_sha256": "8d43102f776921edfc5256696168c595c1462e452246320cbd538dad331090db",
+  "status": "PASS",
+  "checks": {
+   "batch_and_padding_invariance": true,
+   "boundaries_match_preflight": true,
+   "finite": true,
+   "hooks_equal_output_hidden_states": true,
+   "resources": true
+  },
+  "peak_allocated_gib": 26.463737964630127,
+  "total_seconds_per_row_batch1": 0.3680602655222174,
+  "load_seconds": 40.662582432851195
+ },
+ "main_job": {
+  "time": "00:45:00",
+  "gres": "gpu:A100.80gb:1",
+  "no_requeue": true,
+  "offline": true,
+  "resubmission": "at most one, only for an engineering failure before any activation is analysed; reason recorded"
+ },
+ "manifest_sha256": "436f33f2f95711f0d8c472e01fb37c4a5c362b3faf93d0bc17abe0cd74c864d6"
+}

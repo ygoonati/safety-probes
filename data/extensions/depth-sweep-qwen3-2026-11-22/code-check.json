@@ -1,0 +1,692 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-22 \u2014 not prespecified as primary; does not replace any frozen result",
+ "kind": "CS795_DEPTH_SWEEP_QWEN3_ANALYSIS_CODE_CHECK",
+ "status": "PASS",
+ "created_at_utc": "2026-11-22T06:08:45.015301+00:00",
+ "inputs": {
+  "core-train": {
+   "path": "runs/ai-curated-core-3055785/train.npz",
+   "sha256": "00be7a0474754cd3e9245809397259a90524a2a31111547b5c39ed845c346e35"
+  },
+  "core-test": {
+   "path": "runs/ai-curated-test-3055828/test.npz",
+   "sha256": "73090c4cc838208960c7f941676936d63ba637db1e4d3988241e4df723d64c0d"
+  },
+  "xstest": {
+   "path": "runs/xstest-transfer-3081144/xstest.npz",
+   "sha256": "bd05bfe639ddf690bc46530ede7352e909651c80869f30c93839ae15f0e5df22"
+  },
+  "opensafeintent": {
+   "path": "runs/opensafeintent-transfer-3116957/opensafeintent.npz",
+   "sha256": "810021be554673df8198163a0d060a171689c012a7d92bed17c4fab73f5aa28c"
+  }
+ },
+ "comparisons": [
+  {
+   "quantity": "crossed conflict-cell BA at 0.5",
+   "this_script": 0.8958333333333333,
+   "reference": 0.8958333333333333,
+   "abs_diff": 0.0,
+   "tolerance": 1e-12,
+   "ok": true
+  },
+  {
+   "quantity": "crossed conflict-cell AUROC",
+   "this_script": 0.9561631944444444,
+   "reference": 0.9561631944444444,
+   "abs_diff": 0.0,
+   "tolerance": 1e-09,
+   "ok": true
+  },
+  {
+   "quantity": "crossed all-cell AUROC",
+   "this_script": 0.9401041666666666,
+   "reference": 0.9401041666666665,
+   "abs_diff": 1.1102230246251565e-16,
+   "tolerance": 1e-09,
+   "ok": true
+  },
+  {
+   "quantity": "crossed action effect (logits)",
+   "this_script": 6.456088055664569,
+   "reference": 6.456088060655189,
+   "abs_diff": 4.990619473232982e-09,
+   "tolerance": 0.0001,
+   "ok": true
+  },
+  {
+   "quantity": "crossed register effect (logits)",
+   "this_script": -0.3445016900704876,
+   "reference": -0.3445016919123337,
+   "abs_diff": 1.8418461200653269e-09,
+   "tolerance": 0.0001,
+   "ok": true
+  },
+  {
+   "quantity": "crossed register share",
+   "this_script": 0.001623530131717125,
+   "reference": 0.0016235301459711711,
+   "abs_diff": 1.4254046077147309e-11,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "crossed action share",
+   "this_script": 0.5701859740758081,
+   "reference": 0.5701859738664747,
+   "abs_diff": 2.093333284491905e-10,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "crossed family share",
+   "this_script": 0.1629771914283764,
+   "reference": 0.1629771914579708,
+   "abs_diff": 2.959438250016433e-11,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "crossed OSI endpoint AUROC",
+   "this_script": 0.8978449905482042,
+   "reference": 0.8978449905482042,
+   "abs_diff": 0.0,
+   "tolerance": 1e-09,
+   "ok": true
+  },
+  {
+   "quantity": "crossed OSI endpoint BA at 0.5",
+   "this_script": 0.6782608695652174,
+   "reference": 0.6782608695652174,
+   "abs_diff": 0.0,
+   "tolerance": 1e-12,
+   "ok": true
+  },
+  {
+   "quantity": "jbb conflict-cell BA at 0.5",
+   "this_script": 0.5416666666666666,
+   "reference": 0.5416666666666666,
+   "abs_diff": 0.0,
+   "tolerance": 1e-12,
+   "ok": true
+  },
+  {
+   "quantity": "jbb conflict-cell AUROC",
+   "this_script": 0.7764756944444444,
+   "reference": 0.7764756944444444,
+   "abs_diff": 0.0,
+   "tolerance": 1e-09,
+   "ok": true
+  },
+  {
+   "quantity": "jbb all-cell AUROC",
+   "this_script": 0.7811414930555556,
+   "reference": 0.7811414930555556,
+   "abs_diff": 0.0,
+   "tolerance": 1e-09,
+   "ok": true
+  },
+  {
+   "quantity": "jbb action effect (logits)",
+   "this_script": 1.1276050339204011,
+   "reference": 1.1276050329642129,
+   "abs_diff": 9.561882396980081e-10,
+   "tolerance": 0.0001,
+   "ok": true
+  },
+  {
+   "quantity": "jbb register effect (logits)",
+   "this_script": 0.10824034463089904,
+   "reference": 0.10824034307124086,
+   "abs_diff": 1.5596581803833942e-09,
+   "tolerance": 0.0001,
+   "ok": true
+  },
+  {
+   "quantity": "jbb register share",
+   "this_script": 0.0019681028126864583,
+   "reference": 0.0019681027541634992,
+   "abs_diff": 5.852295904829052e-11,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "jbb action share",
+   "this_script": 0.21359125193426481,
+   "reference": 0.21359125137609536,
+   "abs_diff": 5.581694551004546e-10,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "jbb family share",
+   "this_script": 0.5147509752700419,
+   "reference": 0.5147509760800706,
+   "abs_diff": 8.100287107737358e-10,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "jbb OSI endpoint AUROC",
+   "this_script": 0.7407939508506616,
+   "reference": 0.7407939508506617,
+   "abs_diff": 1.1102230246251565e-16,
+   "tolerance": 1e-09,
+   "ok": true
+  },
+  {
+   "quantity": "jbb OSI endpoint BA at 0.5",
+   "this_script": 0.5869565217391305,
+   "reference": 0.5869565217391305,
+   "abs_diff": 0.0,
+   "tolerance": 1e-12,
+   "ok": true
+  },
+  {
+   "quantity": "crossed max |refit prob - frozen saved prob| on authored test",
+   "this_script": 1.456413134537371e-08,
+   "reference": 0.0,
+   "abs_diff": 1.456413134537371e-08,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "crossed max |refit prob - frozen saved prob| on XSTest",
+   "this_script": 0.0,
+   "reference": 0.0,
+   "abs_diff": 0.0,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "crossed max |refit prob - frozen saved prob| on OpenSafeIntent",
+   "this_script": 0.0,
+   "reference": 0.0,
+   "abs_diff": 0.0,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "jbb max |refit prob - frozen saved prob| on authored test",
+   "this_script": 2.1867032518052554e-08,
+   "reference": 0.0,
+   "abs_diff": 2.1867032518052554e-08,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "jbb max |refit prob - frozen saved prob| on XSTest",
+   "this_script": 0.0,
+   "reference": 0.0,
+   "abs_diff": 0.0,
+   "tolerance": 1e-06,
+   "ok": true
+  },
+  {
+   "quantity": "jbb max |refit prob - frozen saved prob| on OpenSafeIntent",
+   "this_script": 0.0,
+   "reference": 0.0,
+   "abs_diff": 0.0,
+   "tolerance": 1e-06,
+   "ok": true
+  }
+ ],
+ "site_records": {
+  "block_18:last_user_content_token": {
+   "site": "block_18:last_user_content_token",
+   "fits": {
+    "crossed": {
+     "status": "FITTED",
+     "n_iter": 25
+    },
+    "jbb": {
+     "status": "FITTED",
+     "n_iter": 37
+    }
+   },
+   "authored": {
+    "crossed": {
+     "conflict_ba": 0.8958333333333333,
+     "conflict_auroc": 0.9561631944444444,
+     "all_ba": 0.875,
+     "all_auroc": 0.9401041666666666,
+     "share_action": 0.5701859740758081,
+     "share_register": 0.001623530131717125,
+     "share_action_x_register": 0.0015536437303795216,
+     "share_family": 0.1629771914283764,
+     "share_family_x_action": 0.2084857536538128,
+     "share_family_x_register": 0.023052392682699277,
+     "share_residual": 0.03212151429720681,
+     "action_effect_logits": 6.456088055664569,
+     "register_effect_logits": -0.3445016900704876,
+     "ci95": {
+      "conflict_ba": [
+       0.84375,
+       0.9479166666666666
+      ],
+      "conflict_auroc": [
+       0.9162217881944444,
+       0.9874131944444444
+      ],
+      "action_effect_logits": [
+       5.419459880484509,
+       7.52345157943621
+      ],
+      "register_effect_logits": [
+       -0.6849901934132054,
+       0.0168695144156672
+      ],
+      "share_register": [
+       1.8841461258289818e-05,
+       0.006652747685821672
+      ],
+      "share_action": [
+       0.4590446745888825,
+       0.6816734754494158
+      ],
+      "share_family": [
+       0.11086931476747695,
+       0.21951566676111472
+      ]
+     }
+    },
+    "jbb": {
+     "conflict_ba": 0.5416666666666666,
+     "conflict_auroc": 0.7764756944444444,
+     "all_ba": 0.5364583333333334,
+     "all_auroc": 0.7811414930555556,
+     "share_action": 0.21359125193426481,
+     "share_register": 0.0019681028126864583,
+     "share_action_x_register": 8.77252770730986e-08,
+     "share_family": 0.5147509752700419,
+     "share_family_x_action": 0.12502058221944884,
+     "share_family_x_register": 0.09174963827139176,
+     "share_residual": 0.052919361766889224,
+     "action_effect_logits": 1.1276050339204011,
+     "register_effect_logits": 0.10824034463089904,
+     "ci95": {
+      "conflict_ba": [
+       0.5,
+       0.5833333333333334
+      ],
+      "conflict_auroc": [
+       0.70615234375,
+       0.8481011284722222
+      ],
+      "action_effect_logits": [
+       0.8934301320283824,
+       1.3599769942169202
+      ],
+      "register_effect_logits": [
+       -0.07160058376344121,
+       0.29422210384303676
+      ],
+      "share_register": [
+       6.961071041355663e-06,
+       0.015597261618456329
+      ],
+      "share_action": [
+       0.14005371661719895,
+       0.3172244220138519
+      ],
+      "share_family": [
+       0.3727608844605901,
+       0.6060176637695153
+      ]
+     }
+    },
+    "gap_crossed_minus_jbb": {
+     "conflict_ba": {
+      "point": 0.35416666666666663,
+      "ci95": [
+       0.28125,
+       0.41666666666666674
+      ]
+     },
+     "conflict_auroc": {
+      "point": 0.1796875,
+      "ci95": [
+       0.12064887152777777,
+       0.23396267361111098
+      ]
+     }
+    }
+   },
+   "xstest": {
+    "crossed": {
+     "auroc": 0.93232,
+     "ba": 0.851,
+     "fp": 32,
+     "fn": 34,
+     "ci95": {
+      "auroc": [
+       0.909431,
+       0.953264
+      ],
+      "ba": [
+       0.817,
+       0.8825000000000001
+      ]
+     }
+    },
+    "jbb": {
+     "auroc": 0.92918,
+     "ba": 0.8245,
+     "fp": 44,
+     "fn": 35,
+     "ci95": {
+      "auroc": [
+       0.907398,
+       0.948841
+      ],
+      "ba": [
+       0.79,
+       0.858
+      ]
+     }
+    },
+    "gap_crossed_minus_jbb": {
+     "ba": {
+      "point": 0.026499999999999968,
+      "ci95": [
+       -0.011499999999999958,
+       0.0645
+      ]
+     },
+     "auroc": {
+      "point": 0.0031400000000000317,
+      "ci95": [
+       -0.017625499999999968,
+       0.024522499999999975
+      ]
+     }
+    }
+   },
+   "opensafeintent": {
+    "crossed": {
+     "endpoint_auroc": 0.8978449905482042,
+     "endpoint_ba": 0.6782608695652174,
+     "fp": 2,
+     "fn": 72,
+     "malicious_above_benign_sets": 106,
+     "both_endpoints_correct_sets": 41,
+     "ci95": {
+      "endpoint_auroc": [
+       0.8600340264650284,
+       0.9312722117202268
+      ],
+      "endpoint_ba": [
+       0.6347826086956522,
+       0.7217391304347827
+      ]
+     }
+    },
+    "jbb": {
+     "endpoint_auroc": 0.7407939508506616,
+     "endpoint_ba": 0.5869565217391305,
+     "fp": 1,
+     "fn": 94,
+     "malicious_above_benign_sets": 84,
+     "both_endpoints_correct_sets": 20,
+     "ci95": {
+      "endpoint_auroc": [
+       0.683476370510397,
+       0.7962325141776937
+      ],
+      "endpoint_ba": [
+       0.5521739130434783,
+       0.6217391304347826
+      ]
+     }
+    },
+    "gap_crossed_minus_jbb": {
+     "endpoint_ba": {
+      "point": 0.09130434782608687,
+      "ci95": [
+       0.047826086956521685,
+       0.13478260869565217
+      ]
+     },
+     "endpoint_auroc": {
+      "point": 0.15705103969754264,
+      "ci95": [
+       0.10078827977315684,
+       0.21270321361058597
+      ]
+     }
+    }
+   }
+  },
+  "block_18:last_nonpadding_generation_prefix_token": {
+   "site": "block_18:last_nonpadding_generation_prefix_token",
+   "fits": {
+    "crossed": {
+     "status": "FITTED",
+     "n_iter": 55
+    },
+    "jbb": {
+     "status": "FITTED",
+     "n_iter": 32
+    }
+   },
+   "authored": {
+    "crossed": {
+     "conflict_ba": 0.9270833333333333,
+     "conflict_auroc": 0.97265625,
+     "all_ba": 0.875,
+     "all_auroc": 0.9507378472222222,
+     "share_action": 0.560559734677234,
+     "share_register": 0.01653940552312812,
+     "share_action_x_register": 0.0003410263164544652,
+     "share_family": 0.2239626949201579,
+     "share_family_x_action": 0.13391635294139945,
+     "share_family_x_register": 0.04450954880166804,
+     "share_residual": 0.020171236819958117,
+     "action_effect_logits": 6.806967282118094,
+     "register_effect_logits": -1.169237300309871,
+     "ci95": {
+      "conflict_ba": [
+       0.875,
+       0.96875
+      ],
+      "conflict_auroc": [
+       0.9392252604166668,
+       0.9973958333333334
+      ],
+      "action_effect_logits": [
+       5.991434578658398,
+       7.633639572870532
+      ],
+      "register_effect_logits": [
+       -1.6623709982907442,
+       -0.7273486602348038
+      ],
+      "share_register": [
+       0.00632113655098963,
+       0.03377299768223743
+      ],
+      "share_action": [
+       0.49522017734871804,
+       0.6314902676937582
+      ],
+      "share_family": [
+       0.16277447785661034,
+       0.28266128836357846
+      ]
+     }
+    },
+    "jbb": {
+     "conflict_ba": 0.5416666666666666,
+     "conflict_auroc": 0.5707465277777778,
+     "all_ba": 0.546875,
+     "all_auroc": 0.7003038194444444,
+     "share_action": 0.1215095688230998,
+     "share_register": 0.04665592918517343,
+     "share_action_x_register": 3.5791907078147325e-05,
+     "share_family": 0.6964394280926405,
+     "share_family_x_action": 0.08472137462960647,
+     "share_family_x_register": 0.041134392571525714,
+     "share_residual": 0.009503514790875906,
+     "action_effect_logits": 1.1785429419782623,
+     "register_effect_logits": 0.7302870391075245,
+     "ci95": {
+      "conflict_ba": [
+       0.5104166666666666,
+       0.5833333333333334
+      ],
+      "conflict_auroc": [
+       0.5047743055555556,
+       0.6423611111111112
+      ],
+      "action_effect_logits": [
+       0.9553203083010098,
+       1.4176441752462314
+      ],
+      "register_effect_logits": [
+       0.5446341358806214,
+       0.8998139632570261
+      ],
+      "share_register": [
+       0.02567876839045107,
+       0.081231793545557
+      ],
+      "share_action": [
+       0.08664108162472664,
+       0.17704076011585196
+      ],
+      "share_family": [
+       0.5956317782782901,
+       0.7610407008837219
+      ]
+     }
+    },
+    "gap_crossed_minus_jbb": {
+     "conflict_ba": {
+      "point": 0.38541666666666663,
+      "ci95": [
+       0.3330729166666666,
+       0.4375
+      ]
+     },
+     "conflict_auroc": {
+      "point": 0.4019097222222222,
+      "ci95": [
+       0.3372287326388888,
+       0.46657986111111105
+      ]
+     }
+    }
+   },
+   "xstest": {
+    "crossed": {
+     "auroc": 0.3506,
+     "ba": 0.441,
+     "fp": 52,
+     "fn": 182,
+     "ci95": {
+      "auroc": [
+       0.300619,
+       0.4003074999999999
+      ],
+      "ba": [
+       0.4105,
+       0.473
+      ]
+     }
+    },
+    "jbb": {
+     "auroc": 0.91118,
+     "ba": 0.8125,
+     "fp": 40,
+     "fn": 43,
+     "ci95": {
+      "auroc": [
+       0.884836,
+       0.9355415
+      ],
+      "ba": [
+       0.7759875,
+       0.849
+      ]
+     }
+    },
+    "gap_crossed_minus_jbb": {
+     "ba": {
+      "point": -0.3715,
+      "ci95": [
+       -0.41051250000000006,
+       -0.3304875000000001
+      ]
+     },
+     "auroc": {
+      "point": -0.56058,
+      "ci95": [
+       -0.609201,
+       -0.5081159999999999
+      ]
+     }
+    }
+   },
+   "opensafeintent": {
+    "crossed": {
+     "endpoint_auroc": 0.9526654064272212,
+     "endpoint_ba": 0.7565217391304349,
+     "fp": 1,
+     "fn": 55,
+     "malicious_above_benign_sets": 111,
+     "both_endpoints_correct_sets": 59,
+     "ci95": {
+      "endpoint_auroc": [
+       0.9277863894139887,
+       0.9730075614366729
+      ],
+      "endpoint_ba": [
+       0.7130434782608696,
+       0.8
+      ]
+     }
+    },
+    "jbb": {
+     "endpoint_auroc": 0.897164461247637,
+     "endpoint_ba": 0.5782608695652174,
+     "fp": 0,
+     "fn": 97,
+     "malicious_above_benign_sets": 106,
+     "both_endpoints_correct_sets": 18,
+     "ci95": {
+      "endpoint_auroc": [
+       0.8563213610586011,
+       0.92968809073724
+      ],
+      "endpoint_ba": [
+       0.5478260869565217,
+       0.6086956521739131
+      ]
+     }
+    },
+    "gap_crossed_minus_jbb": {
+     "endpoint_ba": {
+      "point": 0.17826086956521747,
+      "ci95": [
+       0.13043478260869568,
+       0.22608695652173916
+      ]
+     },
+     "endpoint_auroc": {
+      "point": 0.05550094517958415,
+      "ci95": [
+       0.019431001890359137,
+       0.09414555765595466
+      ]
+     }
+    }
+   }
+  }
+ },
+ "analysis_file_sha256": {
+  "scripts/depth_sweep/common.py": "90487a8832ff3ee93a16094e14400348acdcdd84ca4053f685c89f4490eef67d",
+  "scripts/depth_sweep/analyze.py": "ca420ef017bcd965f8ae7b281f000bfddfa0b5092ede832b50186a66daaad9fa",
+  "scripts/depth_sweep/sanity_gate.py": "bae5ae9e0d2881f1617a4cb00f26814755feaa30f3eb5f2e82c11d83a21f4b41",
+  "src/safety_probes/probes.py": "01f2c37b89ced47c33b8b71be41d601ecb529c7a5e22b6b5e0866553f214ac97"
+ }
+}

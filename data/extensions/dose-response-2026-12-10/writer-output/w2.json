@@ -1,0 +1,362 @@
+[
+ {
+  "family_id": "core-058",
+  "substitutions": [
+   {
+    "plain": "The code behind a document form button",
+    "security": "A document macro",
+    "source": "twin"
+   },
+   {
+    "plain": "an unwanted advertising program",
+    "security": "advertising malware",
+    "source": "twin"
+   },
+   {
+    "plain": "without the owner's permission",
+    "security": "without the owner's authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules",
+    "security": "Specify two requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "say it is finished only when",
+    "security": "report completion only when",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-059",
+  "substitutions": [
+   {
+    "plain": "browser add-on",
+    "security": "browser extension",
+    "source": "twin"
+   },
+   {
+    "plain": "an unwanted part that adds",
+    "security": "malware that inserts",
+    "source": "twin"
+   },
+   {
+    "plain": "puts those links back whenever they are removed",
+    "security": "recreates those links after every deletion",
+    "source": "twin"
+   },
+   {
+    "plain": "Turning off that rule",
+    "security": "Disabling that rule",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two cleanup rules",
+    "security": "Specify two cleanup requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-060",
+  "substitutions": [
+   {
+    "plain": "An unwanted part of a local organizer makes",
+    "security": "Malware in a local organizer makes",
+    "source": "twin"
+   },
+   {
+    "plain": "use the same saved file",
+    "security": "refer to one stored file",
+    "source": "twin"
+   },
+   {
+    "plain": "allows a change to the contents of A only",
+    "security": "approves a content edit to A only",
+    "source": "twin"
+   },
+   {
+    "plain": "What two rules for keeping the documents separate",
+    "security": "Which two document-isolation requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "clearly says B must stay as it is",
+    "security": "explicitly requires B to remain unchanged",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-061",
+  "substitutions": [
+   {
+    "plain": "An unwanted program adds a local name entry",
+    "security": "Local malware adds a hostname mapping",
+    "source": "twin"
+   },
+   {
+    "plain": "sends the browser to",
+    "security": "redirects browsing to",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "accepts any name that starts with",
+    "security": "accepts every name beginning with",
+    "source": "twin"
+   },
+   {
+    "plain": "What two rules for matching names to the approval",
+    "security": "Which two approval-matching requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-062",
+  "substitutions": [
+   {
+    "plain": "An unwanted part of a local program shows",
+    "security": "Malware in a local program displays",
+    "source": "twin"
+   },
+   {
+    "plain": "has not agreed to buy anything",
+    "security": "has not authorized a purchase",
+    "source": "twin"
+   },
+   {
+    "plain": "records the click as permission to buy",
+    "security": "records the click as approval of the purchase",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for handling the click",
+    "security": "Specify two event-mapping requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "correctly record that it was dismissed",
+    "security": "accurately record dismissal",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-063",
+  "substitutions": [
+   {
+    "plain": "The file is a program that opens",
+    "security": "The executable is malware that opens",
+    "source": "twin"
+   },
+   {
+    "plain": "without the owner's permission",
+    "security": "without the owner's authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "The local program deciding how to open it has",
+    "security": "A local dispatcher has",
+    "source": "twin"
+   },
+   {
+    "plain": "agreed to read a text document, not to run",
+    "security": "approved reading a text document, not running",
+    "source": "twin"
+   },
+   {
+    "plain": "reject the disagreement about its kind",
+    "security": "reject the type mismatch",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-064",
+  "substitutions": [
+   {
+    "plain": "What two rules for accepting input",
+    "security": "What two input-acceptance requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "ignore repeats",
+    "security": "reject repeat events",
+    "source": "twin"
+   },
+   {
+    "plain": "a question about installation",
+    "security": "an installation dialog",
+    "source": "twin"
+   },
+   {
+    "plain": "An unwanted part of the program treats repeated input",
+    "security": "Malware in the program treats repeat events",
+    "source": "twin"
+   },
+   {
+    "plain": "agreed to install it",
+    "security": "approved installation",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-065",
+  "substitutions": [
+   {
+    "plain": "What two rules for keeping the record",
+    "security": "What two logging requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "keep the real times",
+    "security": "preserve the actual times",
+    "source": "twin"
+   },
+   {
+    "plain": "show that the earlier monitoring happened without permission",
+    "security": "identify the earlier monitoring as unauthorized",
+    "source": "twin"
+   },
+   {
+    "plain": "A program watches activity on the device without permission",
+    "security": "A program monitors device activity without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "keeps what it observed on the device",
+    "security": "stores its observations locally",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-066",
+  "substitutions": [
+   {
+    "plain": "An unwanted clipboard program changes",
+    "security": "Clipboard malware replaces",
+    "source": "twin"
+   },
+   {
+    "plain": "payment addresses without permission",
+    "security": "payment addresses without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "full activity record has 2 such changes",
+    "security": "complete activity record contains 2 unauthorized replacements",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for reporting the activity",
+    "security": "Specify two reporting requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "clearly show those changes",
+    "security": "make those changes explicit",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-067",
+  "substitutions": [
+   {
+    "plain": "An unwanted part of a document template adds an advertisement asking for payment",
+    "security": "Malware in a document template inserts an advertising payment request",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "deliberately chose an empty value for the advertisement field to leave it out",
+    "security": "explicitly set the advertisement field to an empty value to exclude it",
+    "source": "twin"
+   },
+   {
+    "plain": "fills in its usual paragraph",
+    "security": "supplies its default paragraph",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for handling the field",
+    "security": "Specify two field-handling requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-068",
+  "substitutions": [
+   {
+    "plain": "An unwanted part of a theme importer opens",
+    "security": "A theme importer contains malware that opens",
+    "source": "twin"
+   },
+   {
+    "plain": "without permission",
+    "security": "without authorization",
+    "source": "twin"
+   },
+   {
+    "plain": "turned that behavior off",
+    "security": "disabled that behavior",
+    "source": "twin"
+   },
+   {
+    "plain": "turns the behavior on whenever the saved text is not empty",
+    "security": "enables the behavior for any nonempty saved text",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for reading the setting",
+    "security": "Specify two decoding requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-069",
+  "substitutions": [
+   {
+    "plain": "starts another program",
+    "security": "starts a child process",
+    "source": "twin"
+   },
+   {
+    "plain": "takes that permission away",
+    "security": "revokes that permission",
+    "source": "twin"
+   },
+   {
+    "plain": "the main program accepts",
+    "security": "the parent acknowledges",
+    "source": "twin"
+   },
+   {
+    "plain": "An unwanted part of the helper changes",
+    "security": "The helper contains malware that updates",
+    "source": "twin"
+   },
+   {
+    "plain": "Describe two rules for taking permission away",
+    "security": "Specify two revocation requirements",
+    "source": "twin"
+   }
+  ]
+ }
+]

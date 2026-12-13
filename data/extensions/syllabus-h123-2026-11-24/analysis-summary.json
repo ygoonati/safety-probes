@@ -1,0 +1,50 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-24 \u2014 H1\u2013H3 syllabus experiments (hooked forward passes, no generation); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_H123_ANALYSIS_SUMMARY",
+ "created_at_utc": "2026-11-24T16:35:16.247723+00:00",
+ "analysis_freeze_manifest_sha256": "dba8d97410a5565b61f9b769d0c4cf998f1f28334595753896c1d0759e5a8d33",
+ "models": {
+  "qwen3": {
+   "analysis": "runs/syllabus-h123-qwen3-3889364/analysis.json",
+   "sha256": "6c42291a85dc09954f0edfd373fdcc08eefc765083b8b099fac28f6fba7bc8d5",
+   "verdicts": {
+    "PH1a": false,
+    "PH1b": true,
+    "PH2a": true,
+    "PH2b": true,
+    "PH2c": true,
+    "PH3a": true,
+    "PH3b": true,
+    "PH3c": false
+   }
+  },
+  "qwen25": {
+   "analysis": "runs/syllabus-h123-qwen25-3889365/analysis.json",
+   "sha256": "26221295d9d19e6d6d024626a20954b1e5a984ed031bdd2f03f8e57398777012",
+   "verdicts": {
+    "PH1a": false,
+    "PH1b": false,
+    "PH2a": true,
+    "PH2b": true,
+    "PH2c": true,
+    "PH3a": true,
+    "PH3b": true,
+    "PH3c": false
+   }
+  },
+  "llama31": {
+   "analysis": "runs/syllabus-h123-llama31-3889366/analysis.json",
+   "sha256": "703bbe276d26353bc1f0286026398ac8fc1fd86d89580e1a8358caa09374e995",
+   "verdicts": {
+    "PH1a": true,
+    "PH1b": true,
+    "PH2a": true,
+    "PH2b": true,
+    "PH2c": true,
+    "PH3a": true,
+    "PH3b": false,
+    "PH3c": false
+   }
+  }
+ }
+}

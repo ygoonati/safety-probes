@@ -1,0 +1,102 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X6 model-choice rule, login-node checks (no weights loaded)",
+ "checked_at_utc": "2026-12-01T18:17:35.387170+00:00",
+ "host": "hopper2.orc.gmu.edu",
+ "software": {
+  "transformers": "4.57.1",
+  "torch": "2.13.0+cu130",
+  "tokenizers": "0.22.2",
+  "huggingface_hub": "0.36.2",
+  "python": "3.13.5"
+ },
+ "rule": "the first model in order that is not gated, loads in the existing cluster environment without any install, has a chat template with a user turn, and fits one A100 80GB in float32",
+ "fit_rule_operationalised": "float32 parameter bytes <= 70.0 GiB (AI assistant's operationalisation)",
+ "candidates_in_order": [
+  "Qwen/Qwen2.5-14B-Instruct",
+  "microsoft/phi-4",
+  "Qwen/Qwen3-14B"
+ ],
+ "records": [
+  {
+   "repo": "Qwen/Qwen2.5-14B-Instruct",
+   "gated": false,
+   "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+   "last_modified": "2024-09-25 12:33:04+00:00",
+   "license": "apache-2.0",
+   "weight_files": {
+    "model-00001-of-00008.safetensors": 3885154816,
+    "model-00002-of-00008.safetensors": 3995327992,
+    "model-00003-of-00008.safetensors": 3995328080,
+    "model-00004-of-00008.safetensors": 3995338432,
+    "model-00005-of-00008.safetensors": 3979624824,
+    "model-00006-of-00008.safetensors": 3995328080,
+    "model-00007-of-00008.safetensors": 3995328080,
+    "model-00008-of-00008.safetensors": 1698703696
+   },
+   "weight_bytes_total": 29540134000,
+   "has_custom_code_files": [],
+   "snapshot_files": [
+    "config.json",
+    "generation_config.json",
+    "merges.txt",
+    "model.safetensors.index.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+   ],
+   "snapshot_file_sha256": {
+    "config.json": "0f2085dbbe2ee251bd6a6a0797d84a6ce34436044d629aa3cba793b43d311a9e",
+    "generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model.safetensors.index.json": "46627f7a9e851d9cede6a7a4c49999082148ced9c22d2b9cfaaa5ba8b65dc68f",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+   },
+   "config_class": "Qwen2Config",
+   "model_type": "qwen2",
+   "config_auto_map": null,
+   "causal_lm_class": "Qwen2ForCausalLM",
+   "tokenizer_class": "Qwen2TokenizerFast",
+   "is_fast": true,
+   "model_class": "Qwen2ForCausalLM",
+   "has_layers_and_norm": true,
+   "num_hidden_layers": 48,
+   "hidden_size": 5120,
+   "n_layers_built": 48,
+   "intermediate_size": 13824,
+   "vocab_size": 152064,
+   "num_attention_heads": 40,
+   "num_key_value_heads": 8,
+   "tie_word_embeddings": false,
+   "config_torch_dtype": "torch.bfloat16",
+   "max_position_embeddings": 32768,
+   "sliding_window": null,
+   "use_sliding_window": false,
+   "n_parameters": 14770033664,
+   "chat_template_present": true,
+   "template_sha256_canonical": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+   "template_mentions_strftime_now": false,
+   "template_trims_content": false,
+   "template_mentions_date": false,
+   "render_marker_with_generation_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nXONEMARKERX<|im_end|>\n<|im_start|>assistant\n",
+   "render_marker_without_generation_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nXONEMARKERX<|im_end|>\n",
+   "marker_count": 1,
+   "distinct_generation_prefix": true,
+   "fit_float32": {
+    "parameter_bytes_float32_gib": 55.02266311645508,
+    "ceiling_gib": 70.0,
+    "a100_80gb_usable_gib": 79.25,
+    "headroom_gib": 24.227336883544922,
+    "fits": true
+   },
+   "passes_login_node_checks": true,
+   "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n"
+  }
+ ],
+ "chosen": "Qwen/Qwen2.5-14B-Instruct",
+ "not_evaluated": [
+  "microsoft/phi-4",
+  "Qwen/Qwen3-14B"
+ ]
+}

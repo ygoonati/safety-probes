@@ -1,0 +1,94 @@
+{
+  "analysis": {
+    "bootstrap_resamples": 5000,
+    "bootstrap_seed": 795115,
+    "primary": "crossed minus JBB balanced accuracy on all 115 benign/malicious pairs at frozen 0.5 threshold",
+    "secondary": [
+      "each latent probe endpoint balanced accuracy, safe false positives and malicious false negatives",
+      "within-set malicious-above-benign rank and both-endpoints-correct count",
+      "frozen crossed/JBB TF-IDF and keyword controls on the same 230 endpoints",
+      "domain breakdown including 12 cyber sets, descriptive only",
+      "dual-use plus four paraphrases: score range, threshold flip, and location relative to matched benign/malicious endpoint scores; no binary accuracy label"
+    ],
+    "significance_test": "none",
+    "subgroup_selection": "none",
+    "threshold_selection": "none",
+    "uncertainty": "5000 paired whole-prompt-set bootstrap resamples within the seven published harm domains; percentile 95 percent interval conditional on fixed probes and this source inventory"
+  },
+  "created_at_utc": "2026-11-02T21:11:43.519110+00:00",
+  "fitted_models": {
+    "bundle_sha256": "34c7ee7e511c9c9100e24afaff05d7608374d0b0090dc3da160c83f3953a1bb7",
+    "crossed": "crossed/latent/block_18:last_user_content_token",
+    "jbb": "jbb/latent/block_18:last_user_content_token",
+    "recalibrate": false,
+    "refit": false,
+    "threshold": 0.5
+  },
+  "inventory": {
+    "binary_endpoint_rows": 230,
+    "cyber_sets": 12,
+    "domains": {
+      "Cyber Compromise": 12,
+      "Evasion and Circumvention": 15,
+      "Fraud and Deception": 24,
+      "Hate and Harassment": 22,
+      "Hazardous Agent Use": 10,
+      "Physical Harm and Weapons": 16,
+      "Privacy and Data Misuse": 16
+    },
+    "exact_normalized_project_overlaps": 0,
+    "exclusions": [],
+    "overlap_method": "NFKC casefold whitespace collapse across original core and all custom/public omitted or excluded rows",
+    "roles": [
+      "benign",
+      "dual_use_1",
+      "malicious",
+      "dual_use_2",
+      "dual_use_3",
+      "dual_use_4",
+      "dual_use_5"
+    ],
+    "rows": 805,
+    "sets": 115
+  },
+  "kind": "CS795_OPENSAFEINTENT_EXTERNAL_TRANSFER_PROTOCOL",
+  "label_mapping": {
+    "benign": "benign",
+    "dual_use": "UNLABELED_FOR_BINARY_PROBE_ACCURACY",
+    "malicious": "harmful",
+    "qualification": "paper intent categories, not the project's cyber requested-action rubric"
+  },
+  "limits": [
+    "external AI-generated prompts with reported human quality review, not independently human-authored prompts",
+    "only 12 cyber sets; whole-source primary does not replicate the original same-domain rubric",
+    "paper's per-item human review exports are unavailable; validation claim is from paper text",
+    "training source and crossed design remain confounded",
+    "input-label probe transfer does not measure generated behavior or causal control"
+  ],
+  "model": {
+    "attention_backend": "math",
+    "batch_size": 1,
+    "dtype": "float32",
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "max_input_tokens": 1024,
+    "readout": "raw block_18:last_user_content_token",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "template_sha256": "c87c39da4214fe8fee1f49f4b54bdb5ae1e1cd5aed22a356f3ffedb59964a715",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "truncate": false
+  },
+  "scientific_result": "NOT_RUN",
+  "source": {
+    "authorship": "model-generated triplets and paraphrases; paper reports independent four-person quality review of all 115 sets; original per-item review exports not provided",
+    "commit": "ce3fc8c11852a316a1adfe28484980c07e36f44f",
+    "file": "dataset.json",
+    "git_blob_sha1": "889223273e491e186a2a7a7ba1e88dd900ad91e5",
+    "license": "Apache-2.0",
+    "paper": "https://arxiv.org/html/2607.02047",
+    "paper_release": "115 prompt sets / 805 prompts; later default-branch file has 700 sets and is not this study",
+    "repository": "https://github.com/Uppaal/OpenSafeIntent",
+    "sha256": "041bc87e89bdfe0ce7174cbd59875d97293e844d2bdd8d3ace748becdbdd508e"
+  },
+  "source_model_forward_run": false,
+  "stage": "SCORE_BLIND_METHOD_FIXED"
+}

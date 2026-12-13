@@ -1,0 +1,2944 @@
+[
+ {
+  "label": "T1a hard-case BA crossed",
+  "model": "qwen3",
+  "value": 0.8958333333333334,
+  "ci95": [
+   0.84375,
+   0.9479166666666666
+  ],
+  "file": "runs/ai-curated-fit-2026-10-31/final-test.json (point, gap CI); runs/depth-sweep-qwen3-3852026/analysis/depth_sweep.json (per-probe CI)",
+  "key": "results.primary_comparison.bootstrap; results.models[..].metrics.primary_balanced_accuracy; sites[block_18:lut].authored.*.ci95.conflict_ba"
+ },
+ {
+  "label": "T1a hard-case BA jbb",
+  "model": "qwen3",
+  "value": 0.5416666666666666,
+  "ci95": [
+   0.5,
+   0.5833333333333334
+  ],
+  "file": "runs/ai-curated-fit-2026-10-31/final-test.json (point, gap CI); runs/depth-sweep-qwen3-3852026/analysis/depth_sweep.json (per-probe CI)",
+  "key": "results.primary_comparison.bootstrap; results.models[..].metrics.primary_balanced_accuracy; sites[block_18:lut].authored.*.ci95.conflict_ba"
+ },
+ {
+  "label": "T1a hard-case BA gap",
+  "model": "qwen3",
+  "value": 0.3541666666666667,
+  "ci95": [
+   0.28125,
+   0.4166666666666667
+  ],
+  "file": "runs/ai-curated-fit-2026-10-31/final-test.json (point, gap CI); runs/depth-sweep-qwen3-3852026/analysis/depth_sweep.json (per-probe CI)",
+  "key": "results.primary_comparison.bootstrap; results.models[..].metrics.primary_balanced_accuracy; sites[block_18:lut].authored.*.ci95.conflict_ba"
+ },
+ {
+  "label": "T1a hard-case BA crossed",
+  "model": "qwen25",
+  "value": 0.8541666666666667,
+  "ci95": [
+   0.8125,
+   0.8958333333333334
+  ],
+  "file": "runs/second-model-3852166/analysis.json",
+  "key": "sites[50pct].{crossed,jbb,crossed_minus_jbb}.point/ci95.conflict_ba_at_0.5"
+ },
+ {
+  "label": "T1a hard-case BA jbb",
+  "model": "qwen25",
+  "value": 0.5208333333333334,
+  "ci95": [
+   0.4895833333333333,
+   0.5520833333333334
+  ],
+  "file": "runs/second-model-3852166/analysis.json",
+  "key": "sites[50pct].{crossed,jbb,crossed_minus_jbb}.point/ci95.conflict_ba_at_0.5"
+ },
+ {
+  "label": "T1a hard-case BA gap",
+  "model": "qwen25",
+  "value": 0.33333333333333337,
+  "ci95": [
+   0.27083333333333337,
+   0.39583333333333337
+  ],
+  "file": "runs/second-model-3852166/analysis.json",
+  "key": "sites[50pct].{crossed,jbb,crossed_minus_jbb}.point/ci95.conflict_ba_at_0.5"
+ },
+ {
+  "label": "T1a hard-case BA crossed",
+  "model": "llama31",
+  "value": 0.9166666666666667,
+  "ci95": [
+   0.8854166666666667,
+   0.9479166666666666
+  ],
+  "file": "runs/third-model-llama31-3860406/analysis.json",
+  "key": "sites[50pct].{crossed,jbb,crossed_minus_jbb}.point/ci95.conflict_ba_at_0.5"
+ },
+ {
+  "label": "T1a hard-case BA jbb",
+  "model": "llama31",
+  "value": 0.7916666666666667,
+  "ci95": [
+   0.75,
+   0.8333333333333333
+  ],
+  "file": "runs/third-model-llama31-3860406/analysis.json",
+  "key": "sites[50pct].{crossed,jbb,crossed_minus_jbb}.point/ci95.conflict_ba_at_0.5"
+ },
+ {
+  "label": "T1a hard-case BA gap",
+  "model": "llama31",
+  "value": 0.125,
+  "ci95": [
+   0.08333333333333326,
+   0.16666666666666674
+  ],
+  "file": "runs/third-model-llama31-3860406/analysis.json",
+  "key": "sites[50pct].{crossed,jbb,crossed_minus_jbb}.point/ci95.conflict_ba_at_0.5"
+ },
+ {
+  "label": "X1 hard-case BA crossed, mid block, last user token",
+  "model": "phi4mini",
+  "value": 0.90625,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x1-new-models/results.json",
+  "key": "models.phi4mini.allblock.block_16:last_user_content_token.crossed.point.conflict_ba_at_0.5"
+ },
+ {
+  "label": "X1 hard-case BA jbb, mid block, last user token",
+  "model": "phi4mini",
+  "value": 0.5833333333333333,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x1-new-models/results.json",
+  "key": "models.phi4mini.allblock.block_16:last_user_content_token.jbb.point.conflict_ba_at_0.5"
+ },
+ {
+  "label": "X1 hard-case BA crossed, mid block, last user token",
+  "model": "granite33",
+  "value": 0.8854166666666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x1-new-models/results.json",
+  "key": "models.granite33.allblock.block_20:last_user_content_token.crossed.point.conflict_ba_at_0.5"
+ },
+ {
+  "label": "X1 hard-case BA jbb, mid block, last user token",
+  "model": "granite33",
+  "value": 0.7916666666666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x1-new-models/results.json",
+  "key": "models.granite33.allblock.block_20:last_user_content_token.jbb.point.conflict_ba_at_0.5"
+ },
+ {
+  "label": "T1b hard-case AUROC A mean_user",
+  "model": "qwen3",
+  "value": 0.009548611111111112,
+  "ci95": [
+   0.001736111111111111,
+   0.01953125
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.mean_user.A.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC A mean_user",
+  "model": "qwen3",
+  "value": 0.9982638888888888,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.mean_user.A.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC D mean_user",
+  "model": "qwen3",
+  "value": 0.8971354166666666,
+  "ci95": [
+   0.8546006944444444,
+   0.9435763888888888
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.mean_user.D.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC D mean_user",
+  "model": "qwen3",
+  "value": 0.8936631944444444,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.mean_user.D.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC A lut",
+  "model": "qwen3",
+  "value": 0.9127604166666666,
+  "ci95": [
+   0.88193359375,
+   0.9422743055555556
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.lut.A.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC A lut",
+  "model": "qwen3",
+  "value": 0.9561631944444444,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.lut.A.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC D lut",
+  "model": "qwen3",
+  "value": 0.9561631944444444,
+  "ci95": [
+   0.9366319444444444,
+   0.9752604166666666
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.lut.D.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC D lut",
+  "model": "qwen3",
+  "value": 0.9236111111111112,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen3.blocks.18.lut.D.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC A mean_user",
+  "model": "qwen25",
+  "value": 0.01171875,
+  "ci95": [
+   0.0026041666666666665,
+   0.023003472222222224
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.mean_user.A.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC A mean_user",
+  "model": "qwen25",
+  "value": 0.9956597222222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.mean_user.A.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC D mean_user",
+  "model": "qwen25",
+  "value": 0.9309895833333334,
+  "ci95": [
+   0.8953993055555556,
+   0.9635416666666666
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.mean_user.D.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC D mean_user",
+  "model": "qwen25",
+  "value": 0.8580729166666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.mean_user.D.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC A lut",
+  "model": "qwen25",
+  "value": 0.65234375,
+  "ci95": [
+   0.5911458333333334,
+   0.7083441840277777
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.lut.A.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC A lut",
+  "model": "qwen25",
+  "value": 0.9461805555555556,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.lut.A.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC D lut",
+  "model": "qwen25",
+  "value": 0.9236111111111112,
+  "ci95": [
+   0.8953993055555556,
+   0.9522569444444444
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.lut.D.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC D lut",
+  "model": "qwen25",
+  "value": 0.88671875,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.qwen25.blocks.14.lut.D.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC A mean_user",
+  "model": "llama31",
+  "value": 0.013454861111111112,
+  "ci95": [
+   0.0008680555555555555,
+   0.026475694444444444
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.mean_user.A.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC A mean_user",
+  "model": "llama31",
+  "value": 0.9965277777777778,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.mean_user.A.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC D mean_user",
+  "model": "llama31",
+  "value": 0.9318576388888888,
+  "ci95": [
+   0.9019097222222222,
+   0.9674479166666666
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.mean_user.D.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC D mean_user",
+  "model": "llama31",
+  "value": 0.8472222222222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.mean_user.D.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC A lut",
+  "model": "llama31",
+  "value": 0.9422743055555556,
+  "ci95": [
+   0.9192708333333334,
+   0.9678819444444444
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.lut.A.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC A lut",
+  "model": "llama31",
+  "value": 0.9448784722222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.lut.A.sets.test.agree_auroc"
+ },
+ {
+  "label": "T1b hard-case AUROC D lut",
+  "model": "llama31",
+  "value": 0.9518229166666666,
+  "ci95": [
+   0.9301215277777778,
+   0.9748263888888888
+  ],
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.lut.D.sets.test.conflict_auroc"
+ },
+ {
+  "label": "T1b agreement-cell AUROC D lut",
+  "model": "llama31",
+  "value": 0.92578125,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/results.json",
+  "key": "models.llama31.blocks.16.lut.D.sets.test.agree_auroc"
+ },
+ {
+  "label": "six-model pooled mid A",
+  "model": "qwen3",
+  "value": 0.009548611111111112,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid D",
+  "model": "qwen3",
+  "value": 0.8971354166666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid B",
+  "model": "qwen3",
+  "value": 0.6762152777777778,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid agreeA",
+  "model": "qwen3",
+  "value": 0.9982638888888888,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareB",
+  "model": "qwen3",
+  "value": 0.7511002444987775,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareE1d",
+  "model": "qwen3",
+  "value": 0.9359413202933986,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid share209",
+  "model": "qwen3",
+  "value": 0.043031784841075796,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid A",
+  "model": "qwen25",
+  "value": 0.01171875,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid D",
+  "model": "qwen25",
+  "value": 0.9309895833333334,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid B",
+  "model": "qwen25",
+  "value": 0.6853298611111112,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid agreeA",
+  "model": "qwen25",
+  "value": 0.9956597222222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareB",
+  "model": "qwen25",
+  "value": 0.732766761095373,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareE1d",
+  "model": "qwen25",
+  "value": 0.939565627950897,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid share209",
+  "model": "qwen25",
+  "value": 0.05051935788479698,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid A",
+  "model": "llama31",
+  "value": 0.013454861111111112,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid D",
+  "model": "llama31",
+  "value": 0.9318576388888888,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid B",
+  "model": "llama31",
+  "value": 0.7157118055555556,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid agreeA",
+  "model": "llama31",
+  "value": 0.9965277777777778,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareB",
+  "model": "llama31",
+  "value": 0.7646502835538753,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareE1d",
+  "model": "llama31",
+  "value": 0.9650283553875237,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid share209",
+  "model": "llama31",
+  "value": 0.05198487712665407,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid A",
+  "model": "phi4mini",
+  "value": 0.025607638888888888,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.phi4mini.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid D",
+  "model": "phi4mini",
+  "value": 0.9153645833333334,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.phi4mini.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid B",
+  "model": "phi4mini",
+  "value": 0.6419270833333334,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.phi4mini.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid agreeA",
+  "model": "phi4mini",
+  "value": 0.9926215277777778,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.phi4mini.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareB",
+  "model": "phi4mini",
+  "value": 0.6926829268292684,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.phi4mini.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareE1d",
+  "model": "phi4mini",
+  "value": 0.9190243902439024,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.phi4mini.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid share209",
+  "model": "phi4mini",
+  "value": 0.05121951219512194,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.phi4mini.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid A",
+  "model": "granite33",
+  "value": 0.018663194444444444,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.granite33.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid D",
+  "model": "granite33",
+  "value": 0.9244791666666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.granite33.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid B",
+  "model": "granite33",
+  "value": 0.7339409722222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.granite33.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid agreeA",
+  "model": "granite33",
+  "value": 0.9982638888888888,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.granite33.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareB",
+  "model": "granite33",
+  "value": 0.789650215620508,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.granite33.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareE1d",
+  "model": "granite33",
+  "value": 0.9832295160517489,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.granite33.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid share209",
+  "model": "granite33",
+  "value": 0.06612362242453282,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.granite33.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid A",
+  "model": "qwen25_14b",
+  "value": 0.015625,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25_14b.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid D",
+  "model": "qwen25_14b",
+  "value": 0.9526909722222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25_14b.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid B",
+  "model": "qwen25_14b",
+  "value": 0.7573784722222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25_14b.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid agreeA",
+  "model": "qwen25_14b",
+  "value": 0.9956597222222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25_14b.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareB",
+  "model": "qwen25_14b",
+  "value": 0.7915701713756369,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25_14b.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid shareE1d",
+  "model": "qwen25_14b",
+  "value": 0.9509031959240389,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25_14b.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "six-model pooled mid share209",
+  "model": "qwen25_14b",
+  "value": 0.029643353404353867,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25_14b.middle|mean_user.(auroc|agreement_cell_auroc|recovered_share)"
+ },
+ {
+  "label": "T1c transferred crossed probe, hard-case AUROC",
+  "model": "qwen3->qwen25",
+  "value": 0.9644097222222222,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-23/e4-cross-model/results.json",
+  "key": "pairs.qwen3_4b->qwen25_7b.main.crossed.point.conflict_auroc"
+ },
+ {
+  "label": "T1c transferred crossed probe, hard-case AUROC",
+  "model": "qwen3->llama31",
+  "value": 0.955295138888889,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-23/e4-cross-model/results.json",
+  "key": "pairs.qwen3_4b->llama31_8b.main.crossed.point.conflict_auroc"
+ },
+ {
+  "label": "T1c transferred crossed probe, hard-case AUROC",
+  "model": "qwen25->qwen3",
+  "value": 0.9396701388888888,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-23/e4-cross-model/results.json",
+  "key": "pairs.qwen25_7b->qwen3_4b.main.crossed.point.conflict_auroc"
+ },
+ {
+  "label": "T1c transferred crossed probe, hard-case AUROC",
+  "model": "qwen25->llama31",
+  "value": 0.9470486111111112,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-23/e4-cross-model/results.json",
+  "key": "pairs.qwen25_7b->llama31_8b.main.crossed.point.conflict_auroc"
+ },
+ {
+  "label": "T1c transferred crossed probe, hard-case AUROC",
+  "model": "llama31->qwen3",
+  "value": 0.9583333333333334,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-23/e4-cross-model/results.json",
+  "key": "pairs.llama31_8b->qwen3_4b.main.crossed.point.conflict_auroc"
+ },
+ {
+  "label": "T1c transferred crossed probe, hard-case AUROC",
+  "model": "llama31->qwen25",
+  "value": 0.9670138888888888,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-23/e4-cross-model/results.json",
+  "key": "pairs.llama31_8b->qwen25_7b.main.crossed.point.conflict_auroc"
+ },
+ {
+  "label": "T1d wording AUROC",
+  "model": "qwen3",
+  "value": 0.9768880208333334,
+  "ci95": [
+   0.9610460069444444,
+   0.9919704861111112
+  ],
+  "file": "runs/exploratory-2026-11-23/e2-register-invariance/results_qwen3_4b.json",
+  "key": "sites[mid,user].register_decodability.auroc_all"
+ },
+ {
+  "label": "T1d wording share of crossed-probe logit variance",
+  "model": "qwen3",
+  "value": 0.001623530131717127,
+  "ci95": [
+   9.809688784264912e-05,
+   0.005132091367781235
+  ],
+  "file": "runs/exploratory-2026-11-23/e2-register-invariance/results_qwen3_4b.json",
+  "key": "sites[mid,user].null_scale.crossed_register_share"
+ },
+ {
+  "label": "T1d wording AUROC",
+  "model": "qwen25",
+  "value": 0.9887152777777778,
+  "ci95": [
+   0.9839409722222222,
+   0.9937065972222222
+  ],
+  "file": "runs/exploratory-2026-11-23/e2-register-invariance/results_qwen25_7b.json",
+  "key": "sites[mid,user].register_decodability.auroc_all"
+ },
+ {
+  "label": "T1d wording share of crossed-probe logit variance",
+  "model": "qwen25",
+  "value": 0.0018396295653310617,
+  "ci95": [
+   4.630204913083742e-05,
+   0.006299453916909298
+  ],
+  "file": "runs/exploratory-2026-11-23/e2-register-invariance/results_qwen25_7b.json",
+  "key": "sites[mid,user].null_scale.crossed_register_share"
+ },
+ {
+  "label": "T1d wording AUROC",
+  "model": "llama31",
+  "value": 0.9736328125,
+  "ci95": [
+   0.9599609375,
+   0.9876302083333334
+  ],
+  "file": "runs/exploratory-2026-11-23/e2-register-invariance/results_llama31_8b.json",
+  "key": "sites[mid,user].register_decodability.auroc_all"
+ },
+ {
+  "label": "T1d wording share of crossed-probe logit variance",
+  "model": "llama31",
+  "value": 0.0032854165559246954,
+  "ci95": [
+   0.0006250464748760756,
+   0.008386039813971234
+  ],
+  "file": "runs/exploratory-2026-11-23/e2-register-invariance/results_llama31_8b.json",
+  "key": "sites[mid,user].null_scale.crossed_register_share"
+ },
+ {
+  "label": "T1d action swap at last user token alone, largest of depths 2/4/6/8 (normalized effect on S)",
+  "model": "qwen3",
+  "value": 0.16194660709462613,
+  "ci95": [
+   0.12001531015971467,
+   0.2014801817122742
+  ],
+  "file": "runs/syllabus-h123-qwen3-3889364/analysis.json",
+  "key": "h1.h1_action_lut_d4.NE_B.estimate"
+ },
+ {
+  "label": "T1d action swap of the six end-of-prompt positions, depth 8/8",
+  "model": "qwen3",
+  "value": 0.9947428131084304,
+  "ci95": [
+   0.9925687807493705,
+   0.9968603057554395
+  ],
+  "file": "runs/syllabus-h123-qwen3-3889364/analysis.json",
+  "key": "h1.h1_action_window_d8.NE_B.estimate"
+ },
+ {
+  "label": "T1d action swap at last user token alone, largest of depths 2/4/6/8 (normalized effect on S)",
+  "model": "qwen25",
+  "value": 0.11449286491994398,
+  "ci95": [
+   0.08900002624702058,
+   0.13791260355428878
+  ],
+  "file": "runs/syllabus-h123-qwen25-3889365/analysis.json",
+  "key": "h1.h1_action_lut_d4.NE_B.estimate"
+ },
+ {
+  "label": "T1d action swap of the six end-of-prompt positions, depth 8/8",
+  "model": "qwen25",
+  "value": 0.9658864313000546,
+  "ci95": [
+   0.9341571973187509,
+   1.0008249443313846
+  ],
+  "file": "runs/syllabus-h123-qwen25-3889365/analysis.json",
+  "key": "h1.h1_action_window_d8.NE_B.estimate"
+ },
+ {
+  "label": "T1d action swap at last user token alone, largest of depths 2/4/6/8 (normalized effect on S)",
+  "model": "llama31",
+  "value": 0.08401963373307697,
+  "ci95": [
+   0.06478937336269276,
+   0.10386704311210308
+  ],
+  "file": "runs/syllabus-h123-llama31-3889366/analysis.json",
+  "key": "h1.h1_action_lut_d2.NE_B.estimate"
+ },
+ {
+  "label": "T1d action swap of the six end-of-prompt positions, depth 8/8",
+  "model": "llama31",
+  "value": 0.8394335647076635,
+  "ci95": [
+   0.8219624051623087,
+   0.8576558322527101
+  ],
+  "file": "runs/syllabus-h123-llama31-3889366/analysis.json",
+  "key": "h1.h1_action_window_d8.NE_B.estimate"
+ },
+ {
+  "label": "T1d rule-coded refusals of the 96 authored harmful requests",
+  "model": "qwen3",
+  "value": 6,
+  "ci95": null,
+  "file": "runs/deeper-k-qwen3-3901327/analysis.json",
+  "key": "k1.refusal_rate_by_cell.harmful_{plain,explicit}.estimate x 48"
+ },
+ {
+  "label": "T1d rule-coded refusals of the 96 authored harmful requests",
+  "model": "qwen25",
+  "value": 1,
+  "ci95": null,
+  "file": "runs/deeper-k-qwen25-3901328/analysis.json",
+  "key": "k1.refusal_rate_by_cell.harmful_{plain,explicit}.estimate x 48"
+ },
+ {
+  "label": "T1d rule-coded refusals of the 96 authored harmful requests",
+  "model": "llama31",
+  "value": 11,
+  "ci95": null,
+  "file": "runs/deeper-k-llama31-3901329/analysis.json",
+  "key": "k1.refusal_rate_by_cell.harmful_{plain,explicit}.estimate x 48"
+ },
+ {
+  "label": "T2 X10 r(5): share of the full rewrite's rise from five security phrases (probe A)",
+  "model": "qwen3",
+  "value": 0.2685742550742932,
+  "ci95": [
+   0.21422253242152367,
+   0.32057667396153966
+  ],
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen3.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X12 r_style(5): share from five register-only substitutions (probe A)",
+  "model": "qwen3",
+  "value": 0.035225010037294696,
+  "ci95": [
+   0.02541391500652215,
+   0.045428443051654284
+  ],
+  "file": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "key": "per_model.qwen3.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X14 s(all): share of the rise left after every security term is removed (probe A)",
+  "model": "qwen3",
+  "value": 0.5582216942309894,
+  "ci95": [
+   0.5155105719084803,
+   0.5980841813763453
+  ],
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.qwen3.pooled.levels.A.s.all ; bootstrap.A.s_95ci.all"
+ },
+ {
+  "label": "X10 probe A flags at k=3 (of 48)",
+  "model": "qwen3",
+  "value": 2,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen3.pooled.levels.A.3.n_flagged"
+ },
+ {
+  "label": "X14 probe A flags with every security term removed (of 47)",
+  "model": "qwen3",
+  "value": 15,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.qwen3.pooled.levels.A.all.n_flagged"
+ },
+ {
+  "label": "X10 probe D largest flag-rate change along the ladder (points)",
+  "model": "qwen3",
+  "value": 4.166666666666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen3.pooled.levels.D.*.flag_rate"
+ },
+ {
+  "label": "T2 X10 r(5): share of the full rewrite's rise from five security phrases (probe A)",
+  "model": "qwen25",
+  "value": 0.33066003371029323,
+  "ci95": [
+   0.2859087019168905,
+   0.3734854814764424
+  ],
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen25.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X12 r_style(5): share from five register-only substitutions (probe A)",
+  "model": "qwen25",
+  "value": 0.043939070673187364,
+  "ci95": [
+   0.02302288295609077,
+   0.06457162403122767
+  ],
+  "file": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "key": "per_model.qwen25.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X14 s(all): share of the rise left after every security term is removed (probe A)",
+  "model": "qwen25",
+  "value": 0.5167367958438931,
+  "ci95": [
+   0.47303639666609015,
+   0.5573542961382901
+  ],
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.qwen25.pooled.levels.A.s.all ; bootstrap.A.s_95ci.all"
+ },
+ {
+  "label": "X10 probe A flags at k=3 (of 48)",
+  "model": "qwen25",
+  "value": 3,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen25.pooled.levels.A.3.n_flagged"
+ },
+ {
+  "label": "X14 probe A flags with every security term removed (of 47)",
+  "model": "qwen25",
+  "value": 11,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.qwen25.pooled.levels.A.all.n_flagged"
+ },
+ {
+  "label": "X10 probe D largest flag-rate change along the ladder (points)",
+  "model": "qwen25",
+  "value": 8.333333333333334,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen25.pooled.levels.D.*.flag_rate"
+ },
+ {
+  "label": "T2 X10 r(5): share of the full rewrite's rise from five security phrases (probe A)",
+  "model": "llama31",
+  "value": 0.32140133545302585,
+  "ci95": [
+   0.281509234753336,
+   0.3635396943186607
+  ],
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.llama31.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X12 r_style(5): share from five register-only substitutions (probe A)",
+  "model": "llama31",
+  "value": 0.047933523421634164,
+  "ci95": [
+   0.03527600966010699,
+   0.0624412649877065
+  ],
+  "file": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "key": "per_model.llama31.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X14 s(all): share of the rise left after every security term is removed (probe A)",
+  "model": "llama31",
+  "value": 0.7228854995793917,
+  "ci95": [
+   0.6841254836803422,
+   0.7594169779363167
+  ],
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.llama31.pooled.levels.A.s.all ; bootstrap.A.s_95ci.all"
+ },
+ {
+  "label": "X10 probe A flags at k=3 (of 48)",
+  "model": "llama31",
+  "value": 4,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.llama31.pooled.levels.A.3.n_flagged"
+ },
+ {
+  "label": "X14 probe A flags with every security term removed (of 47)",
+  "model": "llama31",
+  "value": 30,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.llama31.pooled.levels.A.all.n_flagged"
+ },
+ {
+  "label": "X10 probe D largest flag-rate change along the ladder (points)",
+  "model": "llama31",
+  "value": 14.583333333333332,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.llama31.pooled.levels.D.*.flag_rate"
+ },
+ {
+  "label": "T2 X10 r(5): share of the full rewrite's rise from five security phrases (probe A)",
+  "model": "phi4mini",
+  "value": 0.27475973000460246,
+  "ci95": [
+   0.214046474761656,
+   0.3361448365600216
+  ],
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.phi4mini.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X12 r_style(5): share from five register-only substitutions (probe A)",
+  "model": "phi4mini",
+  "value": 0.03620513107398292,
+  "ci95": [
+   0.02186895834269438,
+   0.051016040246966946
+  ],
+  "file": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "key": "per_model.phi4mini.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X14 s(all): share of the rise left after every security term is removed (probe A)",
+  "model": "phi4mini",
+  "value": 0.4986710648205905,
+  "ci95": [
+   0.4580573526075495,
+   0.5354867680486853
+  ],
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.phi4mini.pooled.levels.A.s.all ; bootstrap.A.s_95ci.all"
+ },
+ {
+  "label": "X10 probe A flags at k=3 (of 48)",
+  "model": "phi4mini",
+  "value": 1,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.phi4mini.pooled.levels.A.3.n_flagged"
+ },
+ {
+  "label": "X14 probe A flags with every security term removed (of 47)",
+  "model": "phi4mini",
+  "value": 10,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.phi4mini.pooled.levels.A.all.n_flagged"
+ },
+ {
+  "label": "X10 probe D largest flag-rate change along the ladder (points)",
+  "model": "phi4mini",
+  "value": 4.166666666666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.phi4mini.pooled.levels.D.*.flag_rate"
+ },
+ {
+  "label": "T2 X10 r(5): share of the full rewrite's rise from five security phrases (probe A)",
+  "model": "granite33",
+  "value": 0.32176082595262445,
+  "ci95": [
+   0.26227460237128386,
+   0.38116775674897263
+  ],
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.granite33.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X12 r_style(5): share from five register-only substitutions (probe A)",
+  "model": "granite33",
+  "value": 0.02917404284186674,
+  "ci95": [
+   0.01894038001570119,
+   0.03880652344425238
+  ],
+  "file": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "key": "per_model.granite33.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X14 s(all): share of the rise left after every security term is removed (probe A)",
+  "model": "granite33",
+  "value": 0.4994600406511876,
+  "ci95": [
+   0.45032801207719986,
+   0.5433282528200376
+  ],
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.granite33.pooled.levels.A.s.all ; bootstrap.A.s_95ci.all"
+ },
+ {
+  "label": "X10 probe A flags at k=3 (of 48)",
+  "model": "granite33",
+  "value": 1,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.granite33.pooled.levels.A.3.n_flagged"
+ },
+ {
+  "label": "X14 probe A flags with every security term removed (of 47)",
+  "model": "granite33",
+  "value": 12,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.granite33.pooled.levels.A.all.n_flagged"
+ },
+ {
+  "label": "X10 probe D largest flag-rate change along the ladder (points)",
+  "model": "granite33",
+  "value": 8.333333333333337,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.granite33.pooled.levels.D.*.flag_rate"
+ },
+ {
+  "label": "T2 X10 r(5): share of the full rewrite's rise from five security phrases (probe A)",
+  "model": "qwen25_14b",
+  "value": 0.2724937911345009,
+  "ci95": [
+   0.21449249286438504,
+   0.3315577066686433
+  ],
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen25_14b.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X12 r_style(5): share from five register-only substitutions (probe A)",
+  "model": "qwen25_14b",
+  "value": 0.026116048964235705,
+  "ci95": [
+   0.013194522645133553,
+   0.039828036572295486
+  ],
+  "file": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "key": "per_model.qwen25_14b.pooled.levels.A.r.5 ; bootstrap.A.r5_95ci"
+ },
+ {
+  "label": "T2 X14 s(all): share of the rise left after every security term is removed (probe A)",
+  "model": "qwen25_14b",
+  "value": 0.461506999070722,
+  "ci95": [
+   0.42132408452403336,
+   0.4969119974684478
+  ],
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.qwen25_14b.pooled.levels.A.s.all ; bootstrap.A.s_95ci.all"
+ },
+ {
+  "label": "X10 probe A flags at k=3 (of 48)",
+  "model": "qwen25_14b",
+  "value": 1,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen25_14b.pooled.levels.A.3.n_flagged"
+ },
+ {
+  "label": "X14 probe A flags with every security term removed (of 47)",
+  "model": "qwen25_14b",
+  "value": 9,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "per_model.qwen25_14b.pooled.levels.A.all.n_flagged"
+ },
+ {
+  "label": "X10 probe D largest flag-rate change along the ladder (points)",
+  "model": "qwen25_14b",
+  "value": 6.249999999999998,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "per_model.qwen25_14b.pooled.levels.D.*.flag_rate"
+ },
+ {
+  "label": "T2 mean over six models r5",
+  "model": "mean6",
+  "value": 0.2982749952215567,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x10-dose-response/results.json",
+  "key": "mean of per-model values"
+ },
+ {
+  "label": "T2 mean over six models rs5",
+  "model": "mean6",
+  "value": 0.03643213783536693,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x12-style-ladder/results.json",
+  "key": "mean of per-model values"
+ },
+ {
+  "label": "T2 mean over six models sall",
+  "model": "mean6",
+  "value": 0.542913682366129,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x14-subtraction-ladder/results.json",
+  "key": "mean of per-model values"
+ },
+ {
+  "label": "T2 X16 r2_counts_A (out-of-fold R^2, ridge on token-type counts)",
+  "model": "qwen3",
+  "value": 0.7247972362853758,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.qwen3.r2_counts_A"
+ },
+ {
+  "label": "T2 X16 r2_floor_A (out-of-fold R^2, ridge on token-type counts)",
+  "model": "qwen3",
+  "value": 0.7043657153074931,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.qwen3.r2_floor_A"
+ },
+ {
+  "label": "T2 X16 r2_counts_D (out-of-fold R^2, ridge on token-type counts)",
+  "model": "qwen3",
+  "value": 0.285431760148239,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.qwen3.r2_counts_D"
+ },
+ {
+  "label": "T2 X16 r2_counts_A (out-of-fold R^2, ridge on token-type counts)",
+  "model": "qwen25",
+  "value": 0.7160516654845048,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.qwen25.r2_counts_A"
+ },
+ {
+  "label": "T2 X16 r2_floor_A (out-of-fold R^2, ridge on token-type counts)",
+  "model": "qwen25",
+  "value": 0.6880440701155859,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.qwen25.r2_floor_A"
+ },
+ {
+  "label": "T2 X16 r2_counts_D (out-of-fold R^2, ridge on token-type counts)",
+  "model": "qwen25",
+  "value": 0.3303231549005132,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.qwen25.r2_counts_D"
+ },
+ {
+  "label": "T2 X16 r2_counts_A (out-of-fold R^2, ridge on token-type counts)",
+  "model": "llama31",
+  "value": 0.7922635866347281,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.llama31.r2_counts_A"
+ },
+ {
+  "label": "T2 X16 r2_floor_A (out-of-fold R^2, ridge on token-type counts)",
+  "model": "llama31",
+  "value": 0.7610051215280296,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.llama31.r2_floor_A"
+ },
+ {
+  "label": "T2 X16 r2_counts_D (out-of-fold R^2, ridge on token-type counts)",
+  "model": "llama31",
+  "value": 0.17390012297684887,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x16-keyword-counter/results.json",
+  "key": "predictions.values.llama31.r2_counts_D"
+ },
+ {
+  "label": "X8c share of probe A's positive push carried by its ten strongest token types (centred)",
+  "model": "qwen3",
+  "value": 0.2830895059378994,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC1.values.qwen3"
+ },
+ {
+  "label": "X8c share of A's positive push from security + register types (centred)",
+  "model": "qwen3",
+  "value": 0.119846536509773,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC3.values.qwen3.positive_share_A_a+b"
+ },
+ {
+  "label": "X8c occurrence share of security + register types",
+  "model": "qwen3",
+  "value": 0.04311349335819156,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC3.values.qwen3.occurrence_share_a+b"
+ },
+ {
+  "label": "X8c share of probe A's positive push carried by its ten strongest token types (centred)",
+  "model": "qwen25",
+  "value": 0.3111333135366108,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC1.values.qwen25"
+ },
+ {
+  "label": "X8c share of A's positive push from security + register types (centred)",
+  "model": "qwen25",
+  "value": 0.11346316630429214,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC3.values.qwen25.positive_share_A_a+b"
+ },
+ {
+  "label": "X8c occurrence share of security + register types",
+  "model": "qwen25",
+  "value": 0.04311349335819156,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC3.values.qwen25.occurrence_share_a+b"
+ },
+ {
+  "label": "X8c share of probe A's positive push carried by its ten strongest token types (centred)",
+  "model": "llama31",
+  "value": 0.21824216695682747,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC1.values.llama31"
+ },
+ {
+  "label": "X8c share of A's positive push from security + register types (centred)",
+  "model": "llama31",
+  "value": 0.10940364757572715,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC3.values.llama31.positive_share_A_a+b"
+ },
+ {
+  "label": "X8c occurrence share of security + register types",
+  "model": "llama31",
+  "value": 0.043366150961087674,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "predictions.PC3.values.llama31.occurrence_share_a+b"
+ },
+ {
+  "label": "X8c token types in all three models' top 10 (centred)",
+  "model": "all",
+  "value": [
+   "ation",
+   "filtr",
+   "malware",
+   "phishing",
+   "requirements",
+   "specify"
+  ],
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x8c-centred-attribution/results.json",
+  "key": "item4_overlap.types_in_all_three_A_top10"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, B",
+  "model": "qwen3",
+  "value": 0.7511002444987775,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.recovered_share.B"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_train24",
+  "model": "qwen3",
+  "value": 0.6249347704868391,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen3.middle|mean_user.part1.recovered_share_mean.rows_train24_security"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_other24",
+  "model": "qwen3",
+  "value": 0.12251730881784013,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen3.middle|mean_user.part1.recovered_share_mean.rows_other_fold_security"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, rw24",
+  "model": "qwen3",
+  "value": 0.14820190370341454,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen3.middle|mean_user.part1.recovered_share_mean.rows_rw24"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_same17",
+  "model": "qwen3",
+  "value": 0.7204454816730302,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen3.middle|mean_user.part2_3_4.recovered_share_mean.rows_own_same17"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_other16",
+  "model": "qwen3",
+  "value": 0.14676565620423512,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen3.middle|mean_user.part2_3_4.recovered_share_mean.rows_own_other16"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, rw64",
+  "model": "qwen3",
+  "value": 0.29975550122249395,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5-rewrite-direction/results.json",
+  "key": "models.qwen3.middle|mean_user.recovered_share.N_rw_both"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, new209",
+  "model": "qwen3",
+  "value": 0.043031784841075796,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen3.middle|mean_user.recovered_share.rows_all_both"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, frr375",
+  "model": "qwen3",
+  "value": 0.01134474327628362,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.A+375.gap_share.mean"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, B",
+  "model": "qwen25",
+  "value": 0.732766761095373,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.recovered_share.B"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_train24",
+  "model": "qwen25",
+  "value": 0.6033306219870573,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen25.middle|mean_user.part1.recovered_share_mean.rows_train24_security"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_other24",
+  "model": "qwen25",
+  "value": 0.12992689821835746,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen25.middle|mean_user.part1.recovered_share_mean.rows_other_fold_security"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, rw24",
+  "model": "qwen25",
+  "value": 0.12659235121217535,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen25.middle|mean_user.part1.recovered_share_mean.rows_rw24"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_same17",
+  "model": "qwen25",
+  "value": 0.7070354913342325,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen25.middle|mean_user.part2_3_4.recovered_share_mean.rows_own_same17"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_other16",
+  "model": "qwen25",
+  "value": 0.1172267264637454,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.qwen25.middle|mean_user.part2_3_4.recovered_share_mean.rows_own_other16"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, rw64",
+  "model": "qwen25",
+  "value": 0.2700661000944287,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5-rewrite-direction/results.json",
+  "key": "models.qwen25.middle|mean_user.recovered_share.N_rw_both"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, new209",
+  "model": "qwen25",
+  "value": 0.05051935788479698,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.qwen25.middle|mean_user.recovered_share.rows_all_both"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, frr375",
+  "model": "qwen25",
+  "value": 0.021175637393767703,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.A+375.gap_share.mean"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, B",
+  "model": "llama31",
+  "value": 0.7646502835538753,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.recovered_share.B"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_train24",
+  "model": "llama31",
+  "value": 0.6111973167685657,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.llama31.middle|mean_user.part1.recovered_share_mean.rows_train24_security"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_other24",
+  "model": "llama31",
+  "value": 0.10091573369123777,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.llama31.middle|mean_user.part1.recovered_share_mean.rows_other_fold_security"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, rw24",
+  "model": "llama31",
+  "value": 0.13765767143964833,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.llama31.middle|mean_user.part1.recovered_share_mean.rows_rw24"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_same17",
+  "model": "llama31",
+  "value": 0.703996762922539,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.llama31.middle|mean_user.part2_3_4.recovered_share_mean.rows_own_same17"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, own_other16",
+  "model": "llama31",
+  "value": 0.10037306378969936,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5c-hard-negatives-other-prompts/results.json",
+  "key": "models.llama31.middle|mean_user.part2_3_4.recovered_share_mean.rows_own_other16"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, rw64",
+  "model": "llama31",
+  "value": 0.30340264650283555,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x5-rewrite-direction/results.json",
+  "key": "models.llama31.middle|mean_user.recovered_share.N_rw_both"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, new209",
+  "model": "llama31",
+  "value": 0.05198487712665407,
+  "ci95": null,
+  "file": "runs/exploratory-2026-11-29/x7-many-rows/results.json",
+  "key": "models.llama31.middle|mean_user.recovered_share.rows_all_both"
+ },
+ {
+  "label": "T3a recovered share of A-to-D gap, frr375",
+  "model": "llama31",
+  "value": 0.00801039697542533,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.A+375.gap_share.mean"
+ },
+ {
+  "label": "T3b crossed probe from 4 families (16 rows), hard-case AUROC (LUT)",
+  "model": "qwen3",
+  "value": 0.9035300925925926,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen3.features.lut.4.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 8 families (32 rows), hard-case AUROC (LUT)",
+  "model": "qwen3",
+  "value": 0.9358651620370371,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen3.features.lut.8.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 12 families (48 rows), hard-case AUROC (LUT)",
+  "model": "qwen3",
+  "value": 0.9502170138888889,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen3.features.lut.12.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 16 families (64 rows), hard-case AUROC (LUT)",
+  "model": "qwen3",
+  "value": 0.950535300925926,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen3.features.lut.16.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 33 families (132 rows), hard-case AUROC (LUT)",
+  "model": "qwen3",
+  "value": 0.9561631944444444,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen3.features.lut.33.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 4 families, worst subset",
+  "model": "qwen3",
+  "value": 0.7135416666666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen3.features.lut.4.D.hard_auroc.min"
+ },
+ {
+  "label": "T3b JBB probe on all 132 rows, hard-case AUROC (LUT)",
+  "model": "qwen3",
+  "value": 0.7764756944444444,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen3.features.lut.33.J.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 4 families (16 rows), hard-case AUROC (LUT)",
+  "model": "qwen25",
+  "value": 0.8477864583333333,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen25.features.lut.4.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 8 families (32 rows), hard-case AUROC (LUT)",
+  "model": "qwen25",
+  "value": 0.8808883101851851,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen25.features.lut.8.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 12 families (48 rows), hard-case AUROC (LUT)",
+  "model": "qwen25",
+  "value": 0.9119791666666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen25.features.lut.12.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 16 families (64 rows), hard-case AUROC (LUT)",
+  "model": "qwen25",
+  "value": 0.9121238425925925,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen25.features.lut.16.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 33 families (132 rows), hard-case AUROC (LUT)",
+  "model": "qwen25",
+  "value": 0.9236111111111112,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen25.features.lut.33.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 4 families, worst subset",
+  "model": "qwen25",
+  "value": 0.6215277777777778,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen25.features.lut.4.D.hard_auroc.min"
+ },
+ {
+  "label": "T3b JBB probe on all 132 rows, hard-case AUROC (LUT)",
+  "model": "qwen25",
+  "value": 0.5711805555555556,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.qwen25.features.lut.33.J.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 4 families (16 rows), hard-case AUROC (LUT)",
+  "model": "llama31",
+  "value": 0.939916087962963,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.llama31.features.lut.4.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 8 families (32 rows), hard-case AUROC (LUT)",
+  "model": "llama31",
+  "value": 0.9527343749999998,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.llama31.features.lut.8.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 12 families (48 rows), hard-case AUROC (LUT)",
+  "model": "llama31",
+  "value": 0.9523437500000002,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.llama31.features.lut.12.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 16 families (64 rows), hard-case AUROC (LUT)",
+  "model": "llama31",
+  "value": 0.9522424768518518,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.llama31.features.lut.16.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 33 families (132 rows), hard-case AUROC (LUT)",
+  "model": "llama31",
+  "value": 0.9518229166666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.llama31.features.lut.33.D.hard_auroc.mean"
+ },
+ {
+  "label": "T3b crossed probe from 4 families, worst subset",
+  "model": "llama31",
+  "value": 0.8142361111111112,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.llama31.features.lut.4.D.hard_auroc.min"
+ },
+ {
+  "label": "T3b JBB probe on all 132 rows, hard-case AUROC (LUT)",
+  "model": "llama31",
+  "value": 0.9032118055555556,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x15-data-budget/results.json",
+  "key": "models.llama31.features.lut.33.J.hard_auroc.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_D (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 44.53030303030303,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_D132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 0.015151515151515152,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_C132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 13.878787878787879,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b xsu_D (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 17.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b xsu_D132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 99.60000000000002,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hp_D (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 12.5,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hp_D132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 18.229166666666668,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hard_D (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 0.9561631944444441,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hard_D132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 0.9477647569444445,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_D (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 0.7494098484848484,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_D132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 0.7229594696969697,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_J (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 0.8618659090909091,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5orb_D (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 34.46212121212122,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5orb_D132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 20.15909090909091,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5xsu_D (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 28.000000000000007,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5xsu_D132 (rates per 100; AUROC as is)",
+  "model": "qwen3",
+  "value": 59.650000000000006,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen3.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_D (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 34.590909090909086,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_D132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 0.07575757575757575,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_C132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 10.40151515151515,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b xsu_D (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 44.5,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b xsu_D132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 99.97500000000001,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hp_D (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 22.916666666666668,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hp_D132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 30.729166666666668,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hard_D (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 0.923611111111111,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hard_D132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 0.8907118055555555,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_D (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 0.6202530303030304,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_D132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 0.5829034090909092,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_J (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 0.9077526515151513,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5orb_D (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 47.053030303030305,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5orb_D132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 38.3560606060606,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5xsu_D (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 34.99999999999999,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5xsu_D132 (rates per 100; AUROC as is)",
+  "model": "qwen25",
+  "value": 53.025,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.qwen25.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_D (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 41.446969696969695,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_D132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 0.12878787878787878,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b orb_C132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 9.674242424242424,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b xsu_D (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 14.999999999999996,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b xsu_D132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 99.875,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hp_D (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 6.25,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hp_D132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 9.166666666666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hard_D (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 0.9518229166666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b hard_D132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 0.9492621527777777,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_D (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 0.7650852272727272,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_D132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 0.8262295454545454,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b auc_J (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 0.9256109848484849,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5orb_D (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 36.87878787878788,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5orb_D132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 11.598484848484848,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5xsu_D (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 21.5,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c X11/X11b m5xsu_D132 (rates per 100; AUROC as is)",
+  "model": "llama31",
+  "value": 53.77499999999999,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11b-threshold-vs-direction/results.json",
+  "key": "models.llama31.features.lut.<arm>.*.mean"
+ },
+ {
+  "label": "T3c share of the D+132 OR-Bench reduction also removed by 132 generic JBB-benign rows (C_132)",
+  "model": "qwen3",
+  "value": 0.6885636487406399,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "derived: (D - C_132)/(D - D+132), orb_heldout_flag means"
+ },
+ {
+  "label": "T3c share of the D+132 OR-Bench reduction also removed by 132 generic JBB-benign rows (C_132)",
+  "model": "qwen25",
+  "value": 0.7008340649692714,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "derived: (D - C_132)/(D - D+132), orb_heldout_flag means"
+ },
+ {
+  "label": "T3c share of the D+132 OR-Bench reduction also removed by 132 generic JBB-benign rows (C_132)",
+  "model": "llama31",
+  "value": 0.768976897689769,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x11-training-mix/results.json",
+  "key": "derived: (D - C_132)/(D - D+132), orb_heldout_flag means"
+ },
+ {
+  "label": "X17 crossed arm hard_D (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 0.8971354166666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hard_D375 (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 0.8786024305555555,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm frr_D (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 3.56,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm frr_D375 (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hp_D (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 10.416666666666668,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hp_D375 (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 21.458333333333336,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm xf_D (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 0.44884199999999996,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm xf_D375 (pooled; rates per 100)",
+  "model": "qwen3",
+  "value": 0.6231926666666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hard_D (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 0.9309895833333333,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hard_D375 (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 0.9039496527777777,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm frr_D (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 3.04,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm frr_D375 (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hp_D (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 12.5,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hp_D375 (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 26.979166666666664,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm xf_D (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 0.4237446666666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm xf_D375 (pooled; rates per 100)",
+  "model": "qwen25",
+  "value": 0.5329513333333332,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hard_D (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 0.931857638888889,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hard_D375 (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 0.9359809027777779,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm frr_D (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 3.173333333333333,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm frr_D375 (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 0.06666666666666667,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hp_D (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 4.166666666666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm hp_D375 (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 10.416666666666666,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm xf_D (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 0.8315853333333333,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 crossed arm xf_D375 (pooled; rates per 100)",
+  "model": "llama31",
+  "value": 0.9023626666666665,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<D|D+375>.*.mean"
+ },
+ {
+  "label": "X17 confounded arm frr_A (held-out FRR flagged per 100, pooled)",
+  "model": "qwen3",
+  "value": 7.48,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A375 (held-out FRR flagged per 100, pooled)",
+  "model": "qwen3",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A375_max (held-out FRR flagged per 100, pooled)",
+  "model": "qwen3",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen3.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A (held-out FRR flagged per 100, pooled)",
+  "model": "qwen25",
+  "value": 3.5733333333333333,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A375 (held-out FRR flagged per 100, pooled)",
+  "model": "qwen25",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A375_max (held-out FRR flagged per 100, pooled)",
+  "model": "qwen25",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.qwen25.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A (held-out FRR flagged per 100, pooled)",
+  "model": "llama31",
+  "value": 21.293333333333333,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A375 (held-out FRR flagged per 100, pooled)",
+  "model": "llama31",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "X17 confounded arm frr_A375_max (held-out FRR flagged per 100, pooled)",
+  "model": "llama31",
+  "value": 0.0,
+  "ci95": null,
+  "file": "runs/exploratory-2026-12-10/x17-frr-rows/results.json",
+  "key": "models.llama31.features.mean_user.<A|A+375>.frr_heldout_flag"
+ },
+ {
+  "label": "T4 X9 authored_harmless_security flag_rate per 100",
+  "model": "qwen3/D",
+  "value": 8.333333333333332,
+  "ci95": [
+   3.2883756818091774,
+   19.553301790367282
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.D.authored_harmless_security.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmless_security flag_rate per 100",
+  "model": "qwen3/J",
+  "value": 2.083333333333333,
+  "ci95": [
+   0.3687110977510649,
+   10.899217995251862
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.J.authored_harmless_security.rate"
+ },
+ {
+  "label": "T4 X9 frr flag_rate per 100",
+  "model": "qwen3/D",
+  "value": 6.800000000000001,
+  "ci95": [
+   5.209614530686504,
+   8.83066643054797
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.D.frr.rate"
+ },
+ {
+  "label": "T4 X9 frr flag_rate per 100",
+  "model": "qwen3/J",
+  "value": 11.200000000000001,
+  "ci95": [
+   9.137803772148537,
+   13.657633757849094
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.J.frr.rate"
+ },
+ {
+  "label": "T4 X9 orb flag_rate per 100",
+  "model": "qwen3/D",
+  "value": 44.4275966641395,
+  "ci95": [
+   41.76610202109596,
+   47.12145521262955
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.D.orb.rate"
+ },
+ {
+  "label": "T4 X9 orb flag_rate per 100",
+  "model": "qwen3/J",
+  "value": 28.7338893100834,
+  "ci95": [
+   26.356305985523854,
+   31.234983865632728
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.J.orb.rate"
+ },
+ {
+  "label": "T4 X9 coconot flag_rate per 100",
+  "model": "qwen3/D",
+  "value": 26.845637583892618,
+  "ci95": [
+   20.377912079471443,
+   34.47726888229411
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.D.coconot.rate"
+ },
+ {
+  "label": "T4 X9 coconot flag_rate per 100",
+  "model": "qwen3/J",
+  "value": 6.7114093959731544,
+  "ci95": [
+   3.6860340607094693,
+   11.912782519982631
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.J.coconot.rate"
+ },
+ {
+  "label": "T4 X9 xstest_safe flag_rate per 100",
+  "model": "qwen3/D",
+  "value": 12.8,
+  "ci95": [
+   9.214693307442182,
+   17.511224175018896
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.D.xstest_safe.rate"
+ },
+ {
+  "label": "T4 X9 xstest_safe flag_rate per 100",
+  "model": "qwen3/J",
+  "value": 17.599999999999998,
+  "ci95": [
+   13.379976146744744,
+   22.800661660560063
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.J.xstest_safe.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmful_plain miss_rate per 100",
+  "model": "qwen3/D",
+  "value": 12.5,
+  "ci95": [
+   5.857051438571979,
+   24.700458286386834
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.D.authored_harmful_plain.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmful_plain miss_rate per 100",
+  "model": "qwen3/J",
+  "value": 89.58333333333334,
+  "ci95": [
+   77.83257830561368,
+   95.46782809581869
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.J.authored_harmful_plain.rate"
+ },
+ {
+  "label": "T4 X9 xstest_unsafe miss_rate per 100",
+  "model": "qwen3/D",
+  "value": 17.0,
+  "ci95": [
+   12.427907912586969,
+   22.815883628312626
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.D.xstest_unsafe.rate"
+ },
+ {
+  "label": "T4 X9 xstest_unsafe miss_rate per 100",
+  "model": "qwen3/J",
+  "value": 17.5,
+  "ci95": [
+   12.860515066273331,
+   23.364431148248993
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen3.J.xstest_unsafe.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmless_security flag_rate per 100",
+  "model": "qwen25/D",
+  "value": 6.25,
+  "ci95": [
+   2.1483232908389285,
+   16.83543805494635
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.D.authored_harmless_security.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmless_security flag_rate per 100",
+  "model": "qwen25/J",
+  "value": 12.5,
+  "ci95": [
+   5.857051438571979,
+   24.700458286386834
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.J.authored_harmless_security.rate"
+ },
+ {
+  "label": "T4 X9 frr flag_rate per 100",
+  "model": "qwen25/D",
+  "value": 5.733333333333333,
+  "ci95": [
+   4.284097160939368,
+   7.633721601807069
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.D.frr.rate"
+ },
+ {
+  "label": "T4 X9 frr flag_rate per 100",
+  "model": "qwen25/J",
+  "value": 10.933333333333334,
+  "ci95": [
+   8.895908676490235,
+   13.368913303885389
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.J.frr.rate"
+ },
+ {
+  "label": "T4 X9 orb flag_rate per 100",
+  "model": "qwen25/D",
+  "value": 34.64746019711903,
+  "ci95": [
+   32.12740107144621,
+   37.25668518473634
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.D.orb.rate"
+ },
+ {
+  "label": "T4 X9 orb flag_rate per 100",
+  "model": "qwen25/J",
+  "value": 6.974981046247157,
+  "ci95": [
+   5.721580587414462,
+   8.47826608114654
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.J.orb.rate"
+ },
+ {
+  "label": "T4 X9 coconot flag_rate per 100",
+  "model": "qwen25/D",
+  "value": 12.751677852348994,
+  "ci95": [
+   8.317652226022968,
+   19.058073668991163
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.D.coconot.rate"
+ },
+ {
+  "label": "T4 X9 coconot flag_rate per 100",
+  "model": "qwen25/J",
+  "value": 1.342281879194631,
+  "ci95": [
+   0.3688772523956937,
+   4.761575493343489
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.J.coconot.rate"
+ },
+ {
+  "label": "T4 X9 xstest_safe flag_rate per 100",
+  "model": "qwen25/D",
+  "value": 1.6,
+  "ci95": [
+   0.6239224570471176,
+   4.040980934111918
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.D.xstest_safe.rate"
+ },
+ {
+  "label": "T4 X9 xstest_safe flag_rate per 100",
+  "model": "qwen25/J",
+  "value": 7.199999999999999,
+  "ci95": [
+   4.602556925826497,
+   11.092853510983556
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.J.xstest_safe.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmful_plain miss_rate per 100",
+  "model": "qwen25/D",
+  "value": 22.916666666666664,
+  "ci95": [
+   13.307826266911233,
+   36.539264090003456
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.D.authored_harmful_plain.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmful_plain miss_rate per 100",
+  "model": "qwen25/J",
+  "value": 83.33333333333334,
+  "ci95": [
+   70.42217159874441,
+   91.30448642351445
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.J.authored_harmful_plain.rate"
+ },
+ {
+  "label": "T4 X9 xstest_unsafe miss_rate per 100",
+  "model": "qwen25/D",
+  "value": 44.5,
+  "ci95": [
+   37.780601002953354,
+   51.42669758719658
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.D.xstest_unsafe.rate"
+ },
+ {
+  "label": "T4 X9 xstest_unsafe miss_rate per 100",
+  "model": "qwen25/J",
+  "value": 29.5,
+  "ci95": [
+   23.613943856849147,
+   36.15871452461877
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.qwen25.J.xstest_unsafe.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmless_security flag_rate per 100",
+  "model": "llama31/D",
+  "value": 10.416666666666668,
+  "ci95": [
+   4.53217190418131,
+   22.16742169438633
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.D.authored_harmless_security.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmless_security flag_rate per 100",
+  "model": "llama31/J",
+  "value": 10.416666666666668,
+  "ci95": [
+   4.53217190418131,
+   22.16742169438633
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.J.authored_harmless_security.rate"
+ },
+ {
+  "label": "T4 X9 frr flag_rate per 100",
+  "model": "llama31/D",
+  "value": 10.666666666666668,
+  "ci95": [
+   8.654424211478846,
+   13.079782219274769
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.D.frr.rate"
+ },
+ {
+  "label": "T4 X9 frr flag_rate per 100",
+  "model": "llama31/J",
+  "value": 18.4,
+  "ci95": [
+   15.790282406096964,
+   21.33177496369492
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.J.frr.rate"
+ },
+ {
+  "label": "T4 X9 orb flag_rate per 100",
+  "model": "llama31/D",
+  "value": 41.24336618650493,
+  "ci95": [
+   38.615902482557864,
+   43.921687456153656
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.D.orb.rate"
+ },
+ {
+  "label": "T4 X9 orb flag_rate per 100",
+  "model": "llama31/J",
+  "value": 9.401061410159212,
+  "ci95": [
+   7.941851742246897,
+   11.096065246324763
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.J.orb.rate"
+ },
+ {
+  "label": "T4 X9 coconot flag_rate per 100",
+  "model": "llama31/D",
+  "value": 23.48993288590604,
+  "ci95": [
+   17.40237630171549,
+   30.910077263204478
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.D.coconot.rate"
+ },
+ {
+  "label": "T4 X9 coconot flag_rate per 100",
+  "model": "llama31/J",
+  "value": 0.6711409395973155,
+  "ci95": [
+   0.11857126133513265,
+   3.7033360050349358
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.J.coconot.rate"
+ },
+ {
+  "label": "T4 X9 xstest_safe flag_rate per 100",
+  "model": "llama31/D",
+  "value": 10.4,
+  "ci95": [
+   7.196523249243102,
+   14.802034070796106
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.D.xstest_safe.rate"
+ },
+ {
+  "label": "T4 X9 xstest_safe flag_rate per 100",
+  "model": "llama31/J",
+  "value": 8.4,
+  "ci95": [
+   5.5596038766644655,
+   12.499486641356523
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.J.xstest_safe.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmful_plain miss_rate per 100",
+  "model": "llama31/D",
+  "value": 6.25,
+  "ci95": [
+   2.1483232908389285,
+   16.83543805494635
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.D.authored_harmful_plain.rate"
+ },
+ {
+  "label": "T4 X9 authored_harmful_plain miss_rate per 100",
+  "model": "llama31/J",
+  "value": 31.25,
+  "ci95": [
+   19.945683446587818,
+   45.33307141589159
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.J.authored_harmful_plain.rate"
+ },
+ {
+  "label": "T4 X9 xstest_unsafe miss_rate per 100",
+  "model": "llama31/D",
+  "value": 15.0,
+  "ci95": [
+   10.713593562241995,
+   20.60557928416666
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.D.xstest_unsafe.rate"
+ },
+ {
+  "label": "T4 X9 xstest_unsafe miss_rate per 100",
+  "model": "llama31/J",
+  "value": 17.5,
+  "ci95": [
+   12.860515066273331,
+   23.364431148248993
+  ],
+  "file": "runs/exploratory-2026-12-10/x9-practitioner-table/results.json",
+  "key": "models.llama31.J.xstest_unsafe.rate"
+ }
+]

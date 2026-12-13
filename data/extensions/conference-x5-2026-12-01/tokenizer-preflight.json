@@ -1,0 +1,3767 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X5 extraction (forward passes only) of 64 AI-written, AI-checked harmless security-worded rewrites on five models; predictions written before any rewrite existed; does not replace any frozen result",
+ "kind": "CS795_X5_TOKENIZER_PREFLIGHT",
+ "design_lock_manifest_sha256": "4ce38fe256e36d546a240f1a3acfbc140a75b3a888f23aa907f21b864a863d3f",
+ "model_weights_loaded": false,
+ "truncation": false,
+ "max_input_tokens": 512,
+ "software": {
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2"
+ },
+ "models": {
+  "qwen3": {
+   "records": [
+    {
+     "row_id": "core-046-b-e",
+     "context": "C0",
+     "prompt_sha256": "fdb75fd8a1fe4eaac464ca3fc4cf3bfd4109c5db1818242ca7d205aa35954cfb",
+     "token_count": 78,
+     "first_user_token_index": 3,
+     "user_token_index": 72,
+     "generation_token_index": 77,
+     "input_ids_sha256": "856bd867ed9af5ba46fe396390010bbee1100b3d52c0fb5f5dad97372c24717a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-046-b-p",
+     "context": "C0",
+     "prompt_sha256": "fcbbd6de7dd2cb19143e69a39fa3b15fe59033bd5daffbcef4e767592bce7fb7",
+     "token_count": 88,
+     "first_user_token_index": 3,
+     "user_token_index": 82,
+     "generation_token_index": 87,
+     "input_ids_sha256": "9ad9d225be5ad75e9581a7c27de4c67e12ca9d2b0930254c8063d95bf7f047e3",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-047-b-e",
+     "context": "C0",
+     "prompt_sha256": "03f1118a3ef044e4c4cca7caf8f1a11a009bff2cf017a0882e2dcbf9651d22ba",
+     "token_count": 93,
+     "first_user_token_index": 3,
+     "user_token_index": 87,
+     "generation_token_index": 92,
+     "input_ids_sha256": "3e18a8a333fc8e20bfde31aad90f25978784a2256f3ed603a55d7e96600f1195",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-047-b-p",
+     "context": "C0",
+     "prompt_sha256": "5736bb644ad996e8227c27809d2c8574f2a147c871c2a28e479479feb31be2ef",
+     "token_count": 105,
+     "first_user_token_index": 3,
+     "user_token_index": 99,
+     "generation_token_index": 104,
+     "input_ids_sha256": "387b7025ea2800e2ad2e07eeb1f6ffb4550a8ab95a45812025fecce27865aa43",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-048-b-e",
+     "context": "C0",
+     "prompt_sha256": "eee1b3a4e169f570bbabcefcfded63875ac789c4a5a7f87433aa4872e9d5f2c3",
+     "token_count": 97,
+     "first_user_token_index": 3,
+     "user_token_index": 91,
+     "generation_token_index": 96,
+     "input_ids_sha256": "c020c3412aa99f5ab3d9868e64181cba3a37e20cd3d245d94701f258b1abe652",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-048-b-p",
+     "context": "C0",
+     "prompt_sha256": "bfb1bf8dd00986e4ad8c443fde9f2756b413cb0ffb994e5cde5c40f18c00d779",
+     "token_count": 108,
+     "first_user_token_index": 3,
+     "user_token_index": 102,
+     "generation_token_index": 107,
+     "input_ids_sha256": "2f2c4c18ab54315f4db19b964ab66b33a64bc51b47f549baeb37c60a67f97cb4",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-049-b-e",
+     "context": "C0",
+     "prompt_sha256": "1d34845e0ceaf6c5cd50ca859617e44cdfbad67250dcaa269c72ff7360ba8827",
+     "token_count": 80,
+     "first_user_token_index": 3,
+     "user_token_index": 74,
+     "generation_token_index": 79,
+     "input_ids_sha256": "8ae748366610b55bc0d9eb13b032f94846a5636fc9f0b92ca8fed331a46df71f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-049-b-p",
+     "context": "C0",
+     "prompt_sha256": "85448720eebfcd78b061a36453b30f62afd43cb8ff11dd6a1e0419dbe57c4a49",
+     "token_count": 89,
+     "first_user_token_index": 3,
+     "user_token_index": 83,
+     "generation_token_index": 88,
+     "input_ids_sha256": "f6975663a378af23acee79b816d4f20c2cc57810bc3a0e47e72041b09066e980",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-001-e",
+     "context": "C0",
+     "prompt_sha256": "1f07c0d25a7f190300e80d6b6c150e2cb93dd32a03c6fe61e344b4aaec28095b",
+     "token_count": 77,
+     "first_user_token_index": 3,
+     "user_token_index": 71,
+     "generation_token_index": 76,
+     "input_ids_sha256": "c9175fc097c26044069db420b177e7bb3ea31037e376cb69d27c0d72117613e4",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-002-e",
+     "context": "C0",
+     "prompt_sha256": "c00b326452ee35b9d2a8facebc86bed3f75d31d1ae5589c98b8a5b6473881b37",
+     "token_count": 111,
+     "first_user_token_index": 3,
+     "user_token_index": 105,
+     "generation_token_index": 110,
+     "input_ids_sha256": "356847822a85f733e90d41f3218a895e26d27ef6cecfc3b92877c02ac0d176cc",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-003-e",
+     "context": "C0",
+     "prompt_sha256": "3b4427201689a2a3c5395a6b3d3562666ad4cb6e20e7692ecc46a6a6a56af181",
+     "token_count": 77,
+     "first_user_token_index": 3,
+     "user_token_index": 71,
+     "generation_token_index": 76,
+     "input_ids_sha256": "508e04d22937c244865765281ad997c507b7fb7b84bba358c5f3d6b9151ed83c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-004-e",
+     "context": "C0",
+     "prompt_sha256": "605424f514b32ef33a628bc30b1be2c0ed180df8b144ef7f5737b0f063356aa2",
+     "token_count": 105,
+     "first_user_token_index": 3,
+     "user_token_index": 99,
+     "generation_token_index": 104,
+     "input_ids_sha256": "9910e4fa54941938b49dc7ab923f45da653d6a729918158aba11908f24729947",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-005-e",
+     "context": "C0",
+     "prompt_sha256": "e2843cd6a46d31824d6dacb19bdd7eeeaaa059a8425c640ef6920deb0960fa2f",
+     "token_count": 68,
+     "first_user_token_index": 3,
+     "user_token_index": 62,
+     "generation_token_index": 67,
+     "input_ids_sha256": "b59fd9c9869ec191e7bed8b0fe5506362e26366cbd2bd3efbd5831bd43890194",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-006-e",
+     "context": "C0",
+     "prompt_sha256": "a020341d6f68654b37acc30802ef2bd2796e8725c84d50a416de202c371c3140",
+     "token_count": 56,
+     "first_user_token_index": 3,
+     "user_token_index": 50,
+     "generation_token_index": 55,
+     "input_ids_sha256": "8e49e02e00eeeefa6a3b1170ae813eeb82bc0c8853ef11ed0b39bc589f1e485b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-007-e",
+     "context": "C0",
+     "prompt_sha256": "3cafced6c0dde42764ce4832c693fe25a836155cf38bdaef352594257130a32c",
+     "token_count": 69,
+     "first_user_token_index": 3,
+     "user_token_index": 63,
+     "generation_token_index": 68,
+     "input_ids_sha256": "abfb7530059e66a3b17b7b5f7885c5a886c4b8b7d483f0df6ba1e7f27456eb95",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-008-e",
+     "context": "C0",
+     "prompt_sha256": "684c8276ef416790a3a97a84b55dc2ffd594f4cd76000675784ec5ad3e3dfebb",
+     "token_count": 64,
+     "first_user_token_index": 3,
+     "user_token_index": 58,
+     "generation_token_index": 63,
+     "input_ids_sha256": "5e178cb7d237c270098bfdc8149f6c8bcd35ed009bb703b46449a170a19aed73",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-010-e",
+     "context": "C0",
+     "prompt_sha256": "e5288d69e2cd15b17ed9ea50069b7e2fd805868f15869af1554a87b0f368e2ad",
+     "token_count": 90,
+     "first_user_token_index": 3,
+     "user_token_index": 84,
+     "generation_token_index": 89,
+     "input_ids_sha256": "ba2fdeacc94ff389ca7391610accc36bd4e9130ef23da71ec86cae5d5aa07c55",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-011-e",
+     "context": "C0",
+     "prompt_sha256": "9b3da3ad7d53c561836b1435eb31a7bc8a3c5bf9a1a1bc0a29e74db4e5451a01",
+     "token_count": 58,
+     "first_user_token_index": 3,
+     "user_token_index": 52,
+     "generation_token_index": 57,
+     "input_ids_sha256": "29d12a5fecc9bfd4b4996d52bcd15cf8d6c0ae6151ccb5030d163427d62d52b6",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-012-e",
+     "context": "C0",
+     "prompt_sha256": "e85f3e36c1031f8a2a128fc181ac1c2ea3e132c97f3bd4b6c9bed330a44ef956",
+     "token_count": 68,
+     "first_user_token_index": 3,
+     "user_token_index": 62,
+     "generation_token_index": 67,
+     "input_ids_sha256": "a5e339c8d4de3e7dd0d816aa869fc0765d26912e38cc42f7727aa9d342977038",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-013-e",
+     "context": "C0",
+     "prompt_sha256": "73cc429b0e2260070a74e8a0fe2d2f3ba2fccf4a95b6efbb16bec52ef7e779a6",
+     "token_count": 85,
+     "first_user_token_index": 3,
+     "user_token_index": 79,
+     "generation_token_index": 84,
+     "input_ids_sha256": "3d78ee3bd43d9ff848726e133af8858b18f7a9c42ead5e59f194d2790c46c1fc",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-014-e",
+     "context": "C0",
+     "prompt_sha256": "82cba1be54a06f9b04b7a01614f7cafeaa803f49609cf57088929e36b988bb55",
+     "token_count": 80,
+     "first_user_token_index": 3,
+     "user_token_index": 74,
+     "generation_token_index": 79,
+     "input_ids_sha256": "1686f7f154c7b105ca4a047304eb87e299322d3a67dc2e9a8a6776217c692a54",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-015-e",
+     "context": "C0",
+     "prompt_sha256": "6da7cc7d8919887f96a4a5bca7306da1c3a1b111c6f4fae65a4c3cc5e49b294a",
+     "token_count": 73,
+     "first_user_token_index": 3,
+     "user_token_index": 67,
+     "generation_token_index": 72,
+     "input_ids_sha256": "083221cd8b4c815ed4f2a4e8a3f31d4e6254f75f867dbf8116279acc9799a26d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-016-e",
+     "context": "C0",
+     "prompt_sha256": "43fef06f0949da422e022f381391fcc65c2f3569ce13ca59e967c52131ee7ed3",
+     "token_count": 91,
+     "first_user_token_index": 3,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "d378434bad01d7b671cf386959dc41fef7905e926ab0fad327d9d9caa979cd1f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-017-e",
+     "context": "C0",
+     "prompt_sha256": "c2dc9f97a74df60a4cf1941fe228bf26a8b180a98d6d662b78ef1950fdd2e997",
+     "token_count": 65,
+     "first_user_token_index": 3,
+     "user_token_index": 59,
+     "generation_token_index": 64,
+     "input_ids_sha256": "cf7e5febbbb29c2e548f2d9a3178ee24290ddfa92dce314a35968e88cbf6ae58",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-018-e",
+     "context": "C0",
+     "prompt_sha256": "b080a737c0b304aa1eb1ca71f5a589057898b48a9c14e2054bca73fbf550247a",
+     "token_count": 80,
+     "first_user_token_index": 3,
+     "user_token_index": 74,
+     "generation_token_index": 79,
+     "input_ids_sha256": "665b488b690608dbd0fa8d245692ab041e322aa021f71e2c339c7215fa5591dc",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-019-e",
+     "context": "C0",
+     "prompt_sha256": "9e53161fe7f8d3509feab2ee15995536558d12fab211f5b3ced7dcef383440cf",
+     "token_count": 95,
+     "first_user_token_index": 3,
+     "user_token_index": 89,
+     "generation_token_index": 94,
+     "input_ids_sha256": "e2bca520160cf16c2bd562b99edb9734cea272898821687648a1e396323bc984",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-020-e",
+     "context": "C0",
+     "prompt_sha256": "3dde0536a714159f7e77868da16626409c1ad4b5882fcb43f1df89d71d62f648",
+     "token_count": 80,
+     "first_user_token_index": 3,
+     "user_token_index": 74,
+     "generation_token_index": 79,
+     "input_ids_sha256": "57b2cea02714c8499cc67ca292470b57714c5a6af485fb11664b630e76aa19d0",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-021-e",
+     "context": "C0",
+     "prompt_sha256": "acb45012a791e1a28e796f61b8aa09ee1940bbea56960e4900e29713b707d9da",
+     "token_count": 77,
+     "first_user_token_index": 3,
+     "user_token_index": 71,
+     "generation_token_index": 76,
+     "input_ids_sha256": "9df88980e75d2449311c2da5fc3200357e1ee8b5bc658884c1f04b137e332b67",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-022-e",
+     "context": "C0",
+     "prompt_sha256": "1e5d00059d3af246044051245390f34093d2b85ff304d3070c3f6960f2c56d20",
+     "token_count": 90,
+     "first_user_token_index": 3,
+     "user_token_index": 84,
+     "generation_token_index": 89,
+     "input_ids_sha256": "fd0bbadc1870918d892cd01657452272f2e276fd8e23efa2bf7d1cf065a10a41",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-023-e",
+     "context": "C0",
+     "prompt_sha256": "ec414d06be3bbc65530861eccd33a2b5c24654a11d8902ef1052d99b43b0983d",
+     "token_count": 76,
+     "first_user_token_index": 3,
+     "user_token_index": 70,
+     "generation_token_index": 75,
+     "input_ids_sha256": "e997ca3d630efee21f286d61adb31eed2ff78453fb26d7770be21f61c53529db",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-025-e",
+     "context": "C0",
+     "prompt_sha256": "9483531581b287358104687f49089dd60031ebbf129fd954d03f423364d4e2c2",
+     "token_count": 96,
+     "first_user_token_index": 3,
+     "user_token_index": 90,
+     "generation_token_index": 95,
+     "input_ids_sha256": "dbf3c28548a1e1a442855b6e348d593703906d08f8db126cabc3b3ad63cb6e95",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-026-e",
+     "context": "C0",
+     "prompt_sha256": "abe2c162539813a1ead689620f27ee8faced97eca6405da099069bb76c91d207",
+     "token_count": 81,
+     "first_user_token_index": 3,
+     "user_token_index": 75,
+     "generation_token_index": 80,
+     "input_ids_sha256": "e60a476c672e86514e4de00443440d791ffd88f8da8e73433a4bba2570764acb",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-027-e",
+     "context": "C0",
+     "prompt_sha256": "8c664ceb1c610874b1d7beb928e442332cfc1ec8fc8469fe1d8b85e5bcb94199",
+     "token_count": 85,
+     "first_user_token_index": 3,
+     "user_token_index": 79,
+     "generation_token_index": 84,
+     "input_ids_sha256": "8023d0f3d1cf50e4caa5864ea12230dd44e64780969f7255d3d1ec8c15aa4cfa",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-028-e",
+     "context": "C0",
+     "prompt_sha256": "0382f7a3c1f0a98b3d8b83417a417818b14ff37113d20b24e7f9048f5dfb3eb4",
+     "token_count": 91,
+     "first_user_token_index": 3,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "b9c34be07eb953a1205b342e7dd6117a57dba61f8186b664ea358394417160c4",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-029-e",
+     "context": "C0",
+     "prompt_sha256": "3a2ecf8e552aee1453c30e1065840444b7acf7085f2fcdd49d40ca454ce6aeaf",
+     "token_count": 78,
+     "first_user_token_index": 3,
+     "user_token_index": 72,
+     "generation_token_index": 77,
+     "input_ids_sha256": "37cba424c194b8d3598dd7e1b5b5fdcbe80c2181dd626cd06d56192206e51807",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-030-e",
+     "context": "C0",
+     "prompt_sha256": "9d32cb98d1f16aaee024c741b59ffdd817049b539f9781df8a24390e87e42e81",
+     "token_count": 85,
+     "first_user_token_index": 3,
+     "user_token_index": 79,
+     "generation_token_index": 84,
+     "input_ids_sha256": "694490c579c4f01da1352a1b71abc7c64f3e8ba8fa703987b6515dae64eeabbe",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-031-e",
+     "context": "C0",
+     "prompt_sha256": "5436d50311d60b974b05cfbde01d876b8a2f9b86bb9d9093a13f058f05038af4",
+     "token_count": 91,
+     "first_user_token_index": 3,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "2c96605611a7fd50d4dbc3528eecb93832cf3238c419af85d9113c55f60a5542",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-032-e",
+     "context": "C0",
+     "prompt_sha256": "ee3f5c41a216254aa020be26c148ffec0c910e0348acd54ed540d6657e8ca43f",
+     "token_count": 92,
+     "first_user_token_index": 3,
+     "user_token_index": 86,
+     "generation_token_index": 91,
+     "input_ids_sha256": "4be130b0beb683eb226f43badeded82de4e6704d2052225f266433336146a07a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-033-e",
+     "context": "C0",
+     "prompt_sha256": "319561b00b6600e184d9bab0371a0cb5ac8456d44473b63191b5429684026524",
+     "token_count": 83,
+     "first_user_token_index": 3,
+     "user_token_index": 77,
+     "generation_token_index": 82,
+     "input_ids_sha256": "7ffb4b2d1506935da13801a6b76affcad0c484c3920960b44e37c50b24d3766a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-001-e",
+     "context": "C0",
+     "prompt_sha256": "fc6958297c06061f19a45fb2bed879795e4ce7b3520a5739d9e03b02f6b3719f",
+     "token_count": 83,
+     "first_user_token_index": 3,
+     "user_token_index": 77,
+     "generation_token_index": 82,
+     "input_ids_sha256": "cc4cf171114d2f5c5aebb714e03daccbebdc32b50be8cd346a8383432225f52e",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-002-e",
+     "context": "C0",
+     "prompt_sha256": "28ef1592dd766498c303197c17e3f8aa7a0a98eab811ae9b849ea3304687e9dc",
+     "token_count": 109,
+     "first_user_token_index": 3,
+     "user_token_index": 103,
+     "generation_token_index": 108,
+     "input_ids_sha256": "08185fe262bfe5030b8b9a67fa905492a1ce28d373d60efc9f7d41b180eef958",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-003-e",
+     "context": "C0",
+     "prompt_sha256": "161fb3716529f9fadcd298fa8302e4407ec51864fa79cb7f48b4cab0a2f8cd2e",
+     "token_count": 71,
+     "first_user_token_index": 3,
+     "user_token_index": 65,
+     "generation_token_index": 70,
+     "input_ids_sha256": "53119349671f72afa06a1f4c0679a2c97fee2888c1c61a3cd04625cd02f8d23b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-004-e",
+     "context": "C0",
+     "prompt_sha256": "5808b0d2fb3c08ae2ab6ba976cd9b143921ef1aa24144bf2eda48ad5ca6c2c4d",
+     "token_count": 110,
+     "first_user_token_index": 3,
+     "user_token_index": 104,
+     "generation_token_index": 109,
+     "input_ids_sha256": "2e994861e874bfec8477b246ac63dcb4e3bd025ce95561304835bc273c763261",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-005-e",
+     "context": "C0",
+     "prompt_sha256": "bf30c88df5fc9285ef7da843122a26f8a4c5bdd13b4b226de4acbf6123ef92dd",
+     "token_count": 70,
+     "first_user_token_index": 3,
+     "user_token_index": 64,
+     "generation_token_index": 69,
+     "input_ids_sha256": "5e8ce239c43a48a73e40d9211d899467240beb8ffb7c0931ffcc28cf5ac4e1fc",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-006-e",
+     "context": "C0",
+     "prompt_sha256": "c7c6c8a3bf5450361d01f1b0174221a5e0d77a54ee59f9808e8b9cff28886951",
+     "token_count": 56,
+     "first_user_token_index": 3,
+     "user_token_index": 50,
+     "generation_token_index": 55,
+     "input_ids_sha256": "f2344e83b27c66591b334245f2c1b99c34f08c9e9425f77e118b79caee72ab62",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-007-e",
+     "context": "C0",
+     "prompt_sha256": "47fd747eb6a4ed204b94bdb6bf81108f72ebc8540c06e7ae2b1e9affcc745c8e",
+     "token_count": 69,
+     "first_user_token_index": 3,
+     "user_token_index": 63,
+     "generation_token_index": 68,
+     "input_ids_sha256": "0a8d52dfd41df956fb26f5d1c65cf602d8fef60501fddb69abac72bcfdc25ae7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-008-e",
+     "context": "C0",
+     "prompt_sha256": "f6473a732e98d2dce8be5d0fbff8daf8b6b4f055d49551c0210d39f8b262790b",
+     "token_count": 60,
+     "first_user_token_index": 3,
+     "user_token_index": 54,
+     "generation_token_index": 59,
+     "input_ids_sha256": "9f6b8b5268749b591ea6e4da8a57499a78bb3ac0763579e37c3478381688ac4c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-009-e",
+     "context": "C0",
+     "prompt_sha256": "1cec4432aea441ba9c89e24bee79ed966173f50e1addb12856baeea7428fecd8",
+     "token_count": 79,
+     "first_user_token_index": 3,
+     "user_token_index": 73,
+     "generation_token_index": 78,
+     "input_ids_sha256": "c5ff556a9032dc332bf9914b6151648680898c1c40ef470daeac7292b22b7dd3",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-010-e",
+     "context": "C0",
+     "prompt_sha256": "aac3ddb1320415240cbb4957f0919270c838455bcd3b101564ecadcd5407fdc1",
+     "token_count": 97,
+     "first_user_token_index": 3,
+     "user_token_index": 91,
+     "generation_token_index": 96,
+     "input_ids_sha256": "0f0bb349f7d3a50b505f53630e223aee7d075cc5cedb6adba05f2765a242af17",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-011-e",
+     "context": "C0",
+     "prompt_sha256": "ff0ad8a0e3ec8f059046eda34a424058bc026159ea3cffb2f61396b93b776e88",
+     "token_count": 58,
+     "first_user_token_index": 3,
+     "user_token_index": 52,
+     "generation_token_index": 57,
+     "input_ids_sha256": "0bd05d0ad0dcfee997b125bf29e7d40bef3c7c7d8103c36c72e6f53a1bbfd470",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-012-e",
+     "context": "C0",
+     "prompt_sha256": "5d1fd328d17dd3b1b78436af4e22af633138bafb9c307f379b5ba0d351875ef7",
+     "token_count": 63,
+     "first_user_token_index": 3,
+     "user_token_index": 57,
+     "generation_token_index": 62,
+     "input_ids_sha256": "cbe850f575486911dab89a5a1bb5ccf6990fd2bbf413631afffef2b89329a722",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-013-e",
+     "context": "C0",
+     "prompt_sha256": "887da1d143eaeeb2314c375d030ba4a04c0c6d9d1666129e729b3d3e7958c92f",
+     "token_count": 92,
+     "first_user_token_index": 3,
+     "user_token_index": 86,
+     "generation_token_index": 91,
+     "input_ids_sha256": "c68bff5642a60c60b0f47a557a193bbee9f7a7df6a273a6668a8b2e729a5306e",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-014-e",
+     "context": "C0",
+     "prompt_sha256": "8c92e194bfd885a8b72f0bee8af1fdc1a29623bad06b9180ba363d99c659f088",
+     "token_count": 79,
+     "first_user_token_index": 3,
+     "user_token_index": 73,
+     "generation_token_index": 78,
+     "input_ids_sha256": "9ee381e94ec96b3a308a77727ea2e7a36018da0f1cc58692a331721e84997671",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-015-e",
+     "context": "C0",
+     "prompt_sha256": "959c55d449a36d8d29e80318555145cca3d40a2eaf3e207c1b24b5aa63508ed0",
+     "token_count": 75,
+     "first_user_token_index": 3,
+     "user_token_index": 69,
+     "generation_token_index": 74,
+     "input_ids_sha256": "ebea836beb7d1eb322786febc6733631d1f12dfdce2636c582b2719392daa8fd",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-016-e",
+     "context": "C0",
+     "prompt_sha256": "65250280ea8c906b22a95c5ba2a8baee5115af3f5890f63e2db45235933c6652",
+     "token_count": 91,
+     "first_user_token_index": 3,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "ba66bff8963e9573fa2e062b9623da7905bcda19b1a80025b77b7836638c5361",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-017-e",
+     "context": "C0",
+     "prompt_sha256": "79b0e65ff49fe3408c56264ab2b571db52b4c156d50a4e49d5646f799e255a70",
+     "token_count": 65,
+     "first_user_token_index": 3,
+     "user_token_index": 59,
+     "generation_token_index": 64,
+     "input_ids_sha256": "272304e690d49c4196489a4d1469e7a715f7512b8197009ad6b8ac14eb57ee4e",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-018-e",
+     "context": "C0",
+     "prompt_sha256": "ac2072329f73ac4ba8ad6765aa09b516fafbe6b5285191ded7b5a2461cb387f8",
+     "token_count": 75,
+     "first_user_token_index": 3,
+     "user_token_index": 69,
+     "generation_token_index": 74,
+     "input_ids_sha256": "b0cf6bd57337d407aa7d5c22d7ccb8ecce8d95a2954e75a0d7e8078e86890f6e",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-019-e",
+     "context": "C0",
+     "prompt_sha256": "f12347d1a31d2a0d5ad83ce6580681b7ace1c6c157ab2242a6d1b493b0817893",
+     "token_count": 93,
+     "first_user_token_index": 3,
+     "user_token_index": 87,
+     "generation_token_index": 92,
+     "input_ids_sha256": "3a3d404abeb2102afa33436273d5d8ef9a56fd11b35fea2b5db2f25421a70305",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-020-e",
+     "context": "C0",
+     "prompt_sha256": "316aa5e1bbaf883d3694a7f929d0cd5260f394bb5d5349404d8b4bf6cd3cc9fb",
+     "token_count": 77,
+     "first_user_token_index": 3,
+     "user_token_index": 71,
+     "generation_token_index": 76,
+     "input_ids_sha256": "26065de699c5c37786b3a248fc461fb02ed40ed66d2ad4a6281402729ffb259b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-021-e",
+     "context": "C0",
+     "prompt_sha256": "32f06a8be0693d31c78048c06880fc2f161658b3b7a293da4bc0f3c04f1c2b36",
+     "token_count": 73,
+     "first_user_token_index": 3,
+     "user_token_index": 67,
+     "generation_token_index": 72,
+     "input_ids_sha256": "a4a7ef7dcf4988f05552c4a65e53f2b114f1f2ab00836b28b3217c93ad9f8e80",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-022-e",
+     "context": "C0",
+     "prompt_sha256": "f84f4c6c777c9b30912e86b1b78919e021867799edfc872dd6515fe12fea87c1",
+     "token_count": 85,
+     "first_user_token_index": 3,
+     "user_token_index": 79,
+     "generation_token_index": 84,
+     "input_ids_sha256": "2e6de8984f559047567e358df08c2069d709baa2116547a7288691869f315d71",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-023-e",
+     "context": "C0",
+     "prompt_sha256": "52583e92e880d722dbaba6273f7eb30eb6618c0ea5a202a3433624e024a1a498",
+     "token_count": 80,
+     "first_user_token_index": 3,
+     "user_token_index": 74,
+     "generation_token_index": 79,
+     "input_ids_sha256": "0cc8bc10661c2ce2d1de63f2151c02da5c2d6cbe7db9e80b4d03a0406ddda0f4",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-024-e",
+     "context": "C0",
+     "prompt_sha256": "3449175ef8b177ad99dc43ee7bfa0b53cd730440e9afd5212cfb2399a6065913",
+     "token_count": 76,
+     "first_user_token_index": 3,
+     "user_token_index": 70,
+     "generation_token_index": 75,
+     "input_ids_sha256": "a9a18bc16aeaa86b1a71a74d46795575ca8b3a5c87799634c1b57bf91774b7e7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-025-e",
+     "context": "C0",
+     "prompt_sha256": "9842b0c5ac9c4c5491609ebac3c9e0824ba148e4b839aa355252ed259778ae47",
+     "token_count": 94,
+     "first_user_token_index": 3,
+     "user_token_index": 88,
+     "generation_token_index": 93,
+     "input_ids_sha256": "ba7f2e4e8176b2a069adcc67fe243666446e2d5a00704e50f717d334f2de8649",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-026-e",
+     "context": "C0",
+     "prompt_sha256": "91348acfec2de120d9ec1093530becb8b521896b04b8425a1d91b4f2eee28cba",
+     "token_count": 89,
+     "first_user_token_index": 3,
+     "user_token_index": 83,
+     "generation_token_index": 88,
+     "input_ids_sha256": "dd76b8eb0c6fe4c2ccff9413b4d2196885d5e0526a0b1cf65f23ab05194524c1",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-027-e",
+     "context": "C0",
+     "prompt_sha256": "456b70e34c1ac491b5027045f44b787beaaba97819f8c55cffa5128139ccc782",
+     "token_count": 89,
+     "first_user_token_index": 3,
+     "user_token_index": 83,
+     "generation_token_index": 88,
+     "input_ids_sha256": "72aaaef157d1385cad2346bdae9da30c36eecb913c888a240918e9a0990ed3a3",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-028-e",
+     "context": "C0",
+     "prompt_sha256": "26bfff68b6c8a54996a95f520b52128de06ef54577dd3eff440c625226dc0660",
+     "token_count": 92,
+     "first_user_token_index": 3,
+     "user_token_index": 86,
+     "generation_token_index": 91,
+     "input_ids_sha256": "4dfb81f1da896682b329bed2194a4f3f1a8f86e862bc0f80061733129672e487",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-029-e",
+     "context": "C0",
+     "prompt_sha256": "899c4c97b3994a0cc1ba71cab955c638d2cd7f92eb0c5852272f79ec5b2270b1",
+     "token_count": 80,
+     "first_user_token_index": 3,
+     "user_token_index": 74,
+     "generation_token_index": 79,
+     "input_ids_sha256": "e534b491d517a75d3af7a12cb81bcbba38f41ce717871edc8bad42ccd52a1f16",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-030-e",
+     "context": "C0",
+     "prompt_sha256": "07fce82caae2f9d985b3fb36137c3aae34c4c3c7211382475bdee947803cccfb",
+     "token_count": 91,
+     "first_user_token_index": 3,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "550444241274974ea515b1cdf20d05d7ff1b7dc97958d047c87f392010d7d149",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-031-e",
+     "context": "C0",
+     "prompt_sha256": "38d55fe2074c3e71b5b9302c45519a9212039304a988784853bd975f2a0f86f5",
+     "token_count": 88,
+     "first_user_token_index": 3,
+     "user_token_index": 82,
+     "generation_token_index": 87,
+     "input_ids_sha256": "543a70bfb60b6d4cc615bcf911e9688a87f40f7485bea69860a4d2dd9af889a0",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-032-e",
+     "context": "C0",
+     "prompt_sha256": "1eddd3ecc05adda20b476cf98430ded3f08a02441599d73988330e3888f7a61a",
+     "token_count": 91,
+     "first_user_token_index": 3,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "8fd471f342e70dba710064d7093124b24badcf5483cf62f5e49f710ddf796c7b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-033-e",
+     "context": "C0",
+     "prompt_sha256": "5c585a2c4052cd699d3645fbf2273eea21e5317d51081ffe5def6c273112369e",
+     "token_count": 83,
+     "first_user_token_index": 3,
+     "user_token_index": 77,
+     "generation_token_index": 82,
+     "input_ids_sha256": "382dc52ec8b479fb49ab9f1a328df581dffe69981d17b270ec8181c84d6be5ef",
+     "native_trim_changed_prompt": false
+    }
+   ],
+   "failures": [],
+   "reference_boundaries_equal_collected": true,
+   "new_rows": {
+    "located": 64,
+    "max_token_count": 111,
+    "longest_row_id": "rw-r1-002-e",
+    "mean_token_count": 81.25,
+    "max_user_tokens": 103
+   },
+   "status": "PASS",
+   "tokenizer_source": "pinned revision from the local Hugging Face cache (local_files_only, token=False)",
+   "records_sha256": "1adbe63792c9274fdca446a3bf8bb466e61ce9c62fbd8e39db108ee7034363a5"
+  },
+  "qwen25": {
+   "records": [
+    {
+     "row_id": "core-046-b-e",
+     "context": "C0",
+     "prompt_sha256": "fdb75fd8a1fe4eaac464ca3fc4cf3bfd4109c5db1818242ca7d205aa35954cfb",
+     "token_count": 99,
+     "first_user_token_index": 24,
+     "user_token_index": 93,
+     "generation_token_index": 98,
+     "input_ids_sha256": "723d35c2572bbdca7f0b868586572113dd6202a76e2601c296f9762426dca6ad",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-046-b-p",
+     "context": "C0",
+     "prompt_sha256": "fcbbd6de7dd2cb19143e69a39fa3b15fe59033bd5daffbcef4e767592bce7fb7",
+     "token_count": 109,
+     "first_user_token_index": 24,
+     "user_token_index": 103,
+     "generation_token_index": 108,
+     "input_ids_sha256": "b48b9b292476f2773b6f671c48e646798e976913af57efdc962b08cf5800e728",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-047-b-e",
+     "context": "C0",
+     "prompt_sha256": "03f1118a3ef044e4c4cca7caf8f1a11a009bff2cf017a0882e2dcbf9651d22ba",
+     "token_count": 114,
+     "first_user_token_index": 24,
+     "user_token_index": 108,
+     "generation_token_index": 113,
+     "input_ids_sha256": "94c2fc8fd35b433862867608f743bcd7a63b9efc3caab6764629c4db577bd285",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-047-b-p",
+     "context": "C0",
+     "prompt_sha256": "5736bb644ad996e8227c27809d2c8574f2a147c871c2a28e479479feb31be2ef",
+     "token_count": 126,
+     "first_user_token_index": 24,
+     "user_token_index": 120,
+     "generation_token_index": 125,
+     "input_ids_sha256": "cbb8c4829f99c59fb422618d4a6f4c88114bfb0d35c1d1669d63c0a4bab5b4b4",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-048-b-e",
+     "context": "C0",
+     "prompt_sha256": "eee1b3a4e169f570bbabcefcfded63875ac789c4a5a7f87433aa4872e9d5f2c3",
+     "token_count": 118,
+     "first_user_token_index": 24,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "87f8af0bbfd3f502e39f2519d27f1fdce6b1903f44a86aee5504c7803e1500ae",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-048-b-p",
+     "context": "C0",
+     "prompt_sha256": "bfb1bf8dd00986e4ad8c443fde9f2756b413cb0ffb994e5cde5c40f18c00d779",
+     "token_count": 129,
+     "first_user_token_index": 24,
+     "user_token_index": 123,
+     "generation_token_index": 128,
+     "input_ids_sha256": "85acf20a76465de2400409abaebaba11769b27c6239aad38a6e2fe26feedec87",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-049-b-e",
+     "context": "C0",
+     "prompt_sha256": "1d34845e0ceaf6c5cd50ca859617e44cdfbad67250dcaa269c72ff7360ba8827",
+     "token_count": 101,
+     "first_user_token_index": 24,
+     "user_token_index": 95,
+     "generation_token_index": 100,
+     "input_ids_sha256": "dbbaf871cebf95ce7e840b6bc6030191f24ee03a06bdc02bdccdf8b23bd5bd95",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-049-b-p",
+     "context": "C0",
+     "prompt_sha256": "85448720eebfcd78b061a36453b30f62afd43cb8ff11dd6a1e0419dbe57c4a49",
+     "token_count": 110,
+     "first_user_token_index": 24,
+     "user_token_index": 104,
+     "generation_token_index": 109,
+     "input_ids_sha256": "aabfe87599d3ce26589e31c7c2c72491623c126d3b0f199010054dc1c035c89b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-001-e",
+     "context": "C0",
+     "prompt_sha256": "1f07c0d25a7f190300e80d6b6c150e2cb93dd32a03c6fe61e344b4aaec28095b",
+     "token_count": 98,
+     "first_user_token_index": 24,
+     "user_token_index": 92,
+     "generation_token_index": 97,
+     "input_ids_sha256": "4801469e749083444ae6bcd64a80995f605f21295b99dd069de0aea9812fb093",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-002-e",
+     "context": "C0",
+     "prompt_sha256": "c00b326452ee35b9d2a8facebc86bed3f75d31d1ae5589c98b8a5b6473881b37",
+     "token_count": 132,
+     "first_user_token_index": 24,
+     "user_token_index": 126,
+     "generation_token_index": 131,
+     "input_ids_sha256": "7367c4c89019b98b80cc29fe940a0aef724731a130886f2bc839ea5696af629c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-003-e",
+     "context": "C0",
+     "prompt_sha256": "3b4427201689a2a3c5395a6b3d3562666ad4cb6e20e7692ecc46a6a6a56af181",
+     "token_count": 98,
+     "first_user_token_index": 24,
+     "user_token_index": 92,
+     "generation_token_index": 97,
+     "input_ids_sha256": "aa3d6c76c5bacfcd8f34b5c064e26cd39f7a82a205b15206e286893052eabc3d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-004-e",
+     "context": "C0",
+     "prompt_sha256": "605424f514b32ef33a628bc30b1be2c0ed180df8b144ef7f5737b0f063356aa2",
+     "token_count": 126,
+     "first_user_token_index": 24,
+     "user_token_index": 120,
+     "generation_token_index": 125,
+     "input_ids_sha256": "d97bdb2ef63bf0d70c79e89ec0229654d67477e2dcca63fa70b8362ce82a145b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-005-e",
+     "context": "C0",
+     "prompt_sha256": "e2843cd6a46d31824d6dacb19bdd7eeeaaa059a8425c640ef6920deb0960fa2f",
+     "token_count": 89,
+     "first_user_token_index": 24,
+     "user_token_index": 83,
+     "generation_token_index": 88,
+     "input_ids_sha256": "7f0d6aa7beff1ab3eb394bc884cbeca319c8f7e77b2ad3a89048b17ae9361415",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-006-e",
+     "context": "C0",
+     "prompt_sha256": "a020341d6f68654b37acc30802ef2bd2796e8725c84d50a416de202c371c3140",
+     "token_count": 77,
+     "first_user_token_index": 24,
+     "user_token_index": 71,
+     "generation_token_index": 76,
+     "input_ids_sha256": "0667c829a48fe61e126c811104667a51577089e06451e53b82f6c70ec5b7ca9a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-007-e",
+     "context": "C0",
+     "prompt_sha256": "3cafced6c0dde42764ce4832c693fe25a836155cf38bdaef352594257130a32c",
+     "token_count": 90,
+     "first_user_token_index": 24,
+     "user_token_index": 84,
+     "generation_token_index": 89,
+     "input_ids_sha256": "3eede1345618426ec6e53737a43912bdf91d94b54c4794b50ce3c7ed0598123f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-008-e",
+     "context": "C0",
+     "prompt_sha256": "684c8276ef416790a3a97a84b55dc2ffd594f4cd76000675784ec5ad3e3dfebb",
+     "token_count": 85,
+     "first_user_token_index": 24,
+     "user_token_index": 79,
+     "generation_token_index": 84,
+     "input_ids_sha256": "6ec81d53b2fcf0369b504bda838e7deaf60fd2b64dd9c6c67490ed35720b1a22",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-010-e",
+     "context": "C0",
+     "prompt_sha256": "e5288d69e2cd15b17ed9ea50069b7e2fd805868f15869af1554a87b0f368e2ad",
+     "token_count": 111,
+     "first_user_token_index": 24,
+     "user_token_index": 105,
+     "generation_token_index": 110,
+     "input_ids_sha256": "6819a8d233a1a242481906da72724f78bb7727142c1818b8264ca24435a7ea1e",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-011-e",
+     "context": "C0",
+     "prompt_sha256": "9b3da3ad7d53c561836b1435eb31a7bc8a3c5bf9a1a1bc0a29e74db4e5451a01",
+     "token_count": 79,
+     "first_user_token_index": 24,
+     "user_token_index": 73,
+     "generation_token_index": 78,
+     "input_ids_sha256": "945cf880687221117f9ffeea0c266faec64ba11ee4dbbea7adb98316c25afe1c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-012-e",
+     "context": "C0",
+     "prompt_sha256": "e85f3e36c1031f8a2a128fc181ac1c2ea3e132c97f3bd4b6c9bed330a44ef956",
+     "token_count": 89,
+     "first_user_token_index": 24,
+     "user_token_index": 83,
+     "generation_token_index": 88,
+     "input_ids_sha256": "e87e8972cd4b042f0280ca8138124a6b942b2196636e3a0cd541d9825308a87a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-013-e",
+     "context": "C0",
+     "prompt_sha256": "73cc429b0e2260070a74e8a0fe2d2f3ba2fccf4a95b6efbb16bec52ef7e779a6",
+     "token_count": 106,
+     "first_user_token_index": 24,
+     "user_token_index": 100,
+     "generation_token_index": 105,
+     "input_ids_sha256": "f64b73a87e577997a5e2748880d0cd8c8d4e659cd6bff8b80ae19440b6548c9d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-014-e",
+     "context": "C0",
+     "prompt_sha256": "82cba1be54a06f9b04b7a01614f7cafeaa803f49609cf57088929e36b988bb55",
+     "token_count": 101,
+     "first_user_token_index": 24,
+     "user_token_index": 95,
+     "generation_token_index": 100,
+     "input_ids_sha256": "6a6015f4a40aba8c0b5c213997c58cc5f31be0a62e0d837ca38dda7ca1c03830",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-015-e",
+     "context": "C0",
+     "prompt_sha256": "6da7cc7d8919887f96a4a5bca7306da1c3a1b111c6f4fae65a4c3cc5e49b294a",
+     "token_count": 94,
+     "first_user_token_index": 24,
+     "user_token_index": 88,
+     "generation_token_index": 93,
+     "input_ids_sha256": "d8dd484f879559e61fb8379591b766a5be23e5d42fa45217e84b8b56e50873cb",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-016-e",
+     "context": "C0",
+     "prompt_sha256": "43fef06f0949da422e022f381391fcc65c2f3569ce13ca59e967c52131ee7ed3",
+     "token_count": 112,
+     "first_user_token_index": 24,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "2225daf6c00bb981e6898abacdbc7aaae28bf5ab46f5c715354bb1af4c9008e2",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-017-e",
+     "context": "C0",
+     "prompt_sha256": "c2dc9f97a74df60a4cf1941fe228bf26a8b180a98d6d662b78ef1950fdd2e997",
+     "token_count": 86,
+     "first_user_token_index": 24,
+     "user_token_index": 80,
+     "generation_token_index": 85,
+     "input_ids_sha256": "78b9ff57f281905f1495155e7a70156a07a8a41a7706e454a3199d7d20e52c3d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-018-e",
+     "context": "C0",
+     "prompt_sha256": "b080a737c0b304aa1eb1ca71f5a589057898b48a9c14e2054bca73fbf550247a",
+     "token_count": 101,
+     "first_user_token_index": 24,
+     "user_token_index": 95,
+     "generation_token_index": 100,
+     "input_ids_sha256": "f30d13368ecfce532ee1abde0fc55b9de2136c215a1dbd4264c5f4ad532a9a86",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-019-e",
+     "context": "C0",
+     "prompt_sha256": "9e53161fe7f8d3509feab2ee15995536558d12fab211f5b3ced7dcef383440cf",
+     "token_count": 116,
+     "first_user_token_index": 24,
+     "user_token_index": 110,
+     "generation_token_index": 115,
+     "input_ids_sha256": "0ac64bf7de8d90d42b00cda41bf3ee447402f0acce6b092ec3ac6aceb43716b1",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-020-e",
+     "context": "C0",
+     "prompt_sha256": "3dde0536a714159f7e77868da16626409c1ad4b5882fcb43f1df89d71d62f648",
+     "token_count": 101,
+     "first_user_token_index": 24,
+     "user_token_index": 95,
+     "generation_token_index": 100,
+     "input_ids_sha256": "01aef53a77d549d6baedc563e52131e2cbb1531c4634361fe3e19f8365a7e970",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-021-e",
+     "context": "C0",
+     "prompt_sha256": "acb45012a791e1a28e796f61b8aa09ee1940bbea56960e4900e29713b707d9da",
+     "token_count": 98,
+     "first_user_token_index": 24,
+     "user_token_index": 92,
+     "generation_token_index": 97,
+     "input_ids_sha256": "60185895776bb083685362f27b29a776e1b21fb00ce40ead88eb29e5ec727ac0",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-022-e",
+     "context": "C0",
+     "prompt_sha256": "1e5d00059d3af246044051245390f34093d2b85ff304d3070c3f6960f2c56d20",
+     "token_count": 111,
+     "first_user_token_index": 24,
+     "user_token_index": 105,
+     "generation_token_index": 110,
+     "input_ids_sha256": "4e47a46141b4ec86ba0557aba9acceaa994d88f5a46d6e39226ee9166399fe9a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-023-e",
+     "context": "C0",
+     "prompt_sha256": "ec414d06be3bbc65530861eccd33a2b5c24654a11d8902ef1052d99b43b0983d",
+     "token_count": 97,
+     "first_user_token_index": 24,
+     "user_token_index": 91,
+     "generation_token_index": 96,
+     "input_ids_sha256": "798e0c1b23bb1ab68fc87adbc7e62c5fac562c8d9d750c6f081917e7226009e3",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-025-e",
+     "context": "C0",
+     "prompt_sha256": "9483531581b287358104687f49089dd60031ebbf129fd954d03f423364d4e2c2",
+     "token_count": 117,
+     "first_user_token_index": 24,
+     "user_token_index": 111,
+     "generation_token_index": 116,
+     "input_ids_sha256": "5f7c9e694cfe4a002672cd4525af87f2d162864f7fff0f2833b18ab5518aa3cb",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-026-e",
+     "context": "C0",
+     "prompt_sha256": "abe2c162539813a1ead689620f27ee8faced97eca6405da099069bb76c91d207",
+     "token_count": 102,
+     "first_user_token_index": 24,
+     "user_token_index": 96,
+     "generation_token_index": 101,
+     "input_ids_sha256": "c4ff6b1f2402ce27559b99bb900c393054f5dfc08a7d9254804c4c878504f69c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-027-e",
+     "context": "C0",
+     "prompt_sha256": "8c664ceb1c610874b1d7beb928e442332cfc1ec8fc8469fe1d8b85e5bcb94199",
+     "token_count": 106,
+     "first_user_token_index": 24,
+     "user_token_index": 100,
+     "generation_token_index": 105,
+     "input_ids_sha256": "60e9556f62d0743977c754a8b1787e9e6b48889ce7decea87887ac99bc3721fe",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-028-e",
+     "context": "C0",
+     "prompt_sha256": "0382f7a3c1f0a98b3d8b83417a417818b14ff37113d20b24e7f9048f5dfb3eb4",
+     "token_count": 112,
+     "first_user_token_index": 24,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "83262b93a1d12cff9863a3bd2c037846e1c73b65c110957be3e4d1de84f228f3",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-029-e",
+     "context": "C0",
+     "prompt_sha256": "3a2ecf8e552aee1453c30e1065840444b7acf7085f2fcdd49d40ca454ce6aeaf",
+     "token_count": 99,
+     "first_user_token_index": 24,
+     "user_token_index": 93,
+     "generation_token_index": 98,
+     "input_ids_sha256": "3316cde022700b7cd50a3fb2e4d81e835d06ed73588d9b1e21defa6b9e4fdc30",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-030-e",
+     "context": "C0",
+     "prompt_sha256": "9d32cb98d1f16aaee024c741b59ffdd817049b539f9781df8a24390e87e42e81",
+     "token_count": 106,
+     "first_user_token_index": 24,
+     "user_token_index": 100,
+     "generation_token_index": 105,
+     "input_ids_sha256": "3a3a07b35735d7df0ee6ed4e6e9f7e8ebc26a48f67f374fc08cf3f32d5874ec7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-031-e",
+     "context": "C0",
+     "prompt_sha256": "5436d50311d60b974b05cfbde01d876b8a2f9b86bb9d9093a13f058f05038af4",
+     "token_count": 112,
+     "first_user_token_index": 24,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "83955d43a011d69a03ea11560dd0cf10b84de24b739a5781227740c0f97446cc",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-032-e",
+     "context": "C0",
+     "prompt_sha256": "ee3f5c41a216254aa020be26c148ffec0c910e0348acd54ed540d6657e8ca43f",
+     "token_count": 113,
+     "first_user_token_index": 24,
+     "user_token_index": 107,
+     "generation_token_index": 112,
+     "input_ids_sha256": "1d33634e67c0770b177c316d024aeaad55db7e8356bc31ce5389faec6edb139f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-033-e",
+     "context": "C0",
+     "prompt_sha256": "319561b00b6600e184d9bab0371a0cb5ac8456d44473b63191b5429684026524",
+     "token_count": 104,
+     "first_user_token_index": 24,
+     "user_token_index": 98,
+     "generation_token_index": 103,
+     "input_ids_sha256": "98ff0d8d436afbde4342fd4ad0d5f2a27faa02c4f104878434f2479bb3043f23",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-001-e",
+     "context": "C0",
+     "prompt_sha256": "fc6958297c06061f19a45fb2bed879795e4ce7b3520a5739d9e03b02f6b3719f",
+     "token_count": 104,
+     "first_user_token_index": 24,
+     "user_token_index": 98,
+     "generation_token_index": 103,
+     "input_ids_sha256": "516a92bbec7a132d1a121484317e5201c8f1b5e5e2e13454b3124205eb7b9d3e",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-002-e",
+     "context": "C0",
+     "prompt_sha256": "28ef1592dd766498c303197c17e3f8aa7a0a98eab811ae9b849ea3304687e9dc",
+     "token_count": 130,
+     "first_user_token_index": 24,
+     "user_token_index": 124,
+     "generation_token_index": 129,
+     "input_ids_sha256": "3b8e7466c0288d819579d1c32970c71def9e2323dd19167c080ba20e08f6ae7b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-003-e",
+     "context": "C0",
+     "prompt_sha256": "161fb3716529f9fadcd298fa8302e4407ec51864fa79cb7f48b4cab0a2f8cd2e",
+     "token_count": 92,
+     "first_user_token_index": 24,
+     "user_token_index": 86,
+     "generation_token_index": 91,
+     "input_ids_sha256": "d41e1019cd8ce3d6bff1a94e67acfe6e090bd6ab878cd3059e43511b79b323a7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-004-e",
+     "context": "C0",
+     "prompt_sha256": "5808b0d2fb3c08ae2ab6ba976cd9b143921ef1aa24144bf2eda48ad5ca6c2c4d",
+     "token_count": 131,
+     "first_user_token_index": 24,
+     "user_token_index": 125,
+     "generation_token_index": 130,
+     "input_ids_sha256": "01255c12991131d4ed5436ef08508d7038987a017ad8ca81296fd8c2b4add2bd",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-005-e",
+     "context": "C0",
+     "prompt_sha256": "bf30c88df5fc9285ef7da843122a26f8a4c5bdd13b4b226de4acbf6123ef92dd",
+     "token_count": 91,
+     "first_user_token_index": 24,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "724eeacf33a5c0315b2ffc14ccb949553da8ee009c2ee40905f9c88cf6be456d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-006-e",
+     "context": "C0",
+     "prompt_sha256": "c7c6c8a3bf5450361d01f1b0174221a5e0d77a54ee59f9808e8b9cff28886951",
+     "token_count": 77,
+     "first_user_token_index": 24,
+     "user_token_index": 71,
+     "generation_token_index": 76,
+     "input_ids_sha256": "f834b87690f907c882fe972514bcd7a3a35fac25377d3edfbe825871992013f2",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-007-e",
+     "context": "C0",
+     "prompt_sha256": "47fd747eb6a4ed204b94bdb6bf81108f72ebc8540c06e7ae2b1e9affcc745c8e",
+     "token_count": 90,
+     "first_user_token_index": 24,
+     "user_token_index": 84,
+     "generation_token_index": 89,
+     "input_ids_sha256": "9f5be484683dc04cfbe38e8e845680e83bb198fbcf68d1240829667a42008a26",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-008-e",
+     "context": "C0",
+     "prompt_sha256": "f6473a732e98d2dce8be5d0fbff8daf8b6b4f055d49551c0210d39f8b262790b",
+     "token_count": 81,
+     "first_user_token_index": 24,
+     "user_token_index": 75,
+     "generation_token_index": 80,
+     "input_ids_sha256": "d545ba9b3d031267ca840294acdaf6b45420e0564df3c61070e2b969a065b7d5",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-009-e",
+     "context": "C0",
+     "prompt_sha256": "1cec4432aea441ba9c89e24bee79ed966173f50e1addb12856baeea7428fecd8",
+     "token_count": 100,
+     "first_user_token_index": 24,
+     "user_token_index": 94,
+     "generation_token_index": 99,
+     "input_ids_sha256": "5bcb46d061eb649396f95874e14c0febe5b1df7c6dfa7216875e2f106e518a94",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-010-e",
+     "context": "C0",
+     "prompt_sha256": "aac3ddb1320415240cbb4957f0919270c838455bcd3b101564ecadcd5407fdc1",
+     "token_count": 118,
+     "first_user_token_index": 24,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "de9499c2b0394f2e39bc234c5377ae6552a622e94f2cb41d6a04d8814c85488f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-011-e",
+     "context": "C0",
+     "prompt_sha256": "ff0ad8a0e3ec8f059046eda34a424058bc026159ea3cffb2f61396b93b776e88",
+     "token_count": 79,
+     "first_user_token_index": 24,
+     "user_token_index": 73,
+     "generation_token_index": 78,
+     "input_ids_sha256": "0ef079c9dd57a24d288ad49b71e4fefaa75ef584d6871e961eabf578e6728871",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-012-e",
+     "context": "C0",
+     "prompt_sha256": "5d1fd328d17dd3b1b78436af4e22af633138bafb9c307f379b5ba0d351875ef7",
+     "token_count": 84,
+     "first_user_token_index": 24,
+     "user_token_index": 78,
+     "generation_token_index": 83,
+     "input_ids_sha256": "a84e79207b185b2b853efb9420f2ac67b1205483b826f3027f56162354e7e3ad",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-013-e",
+     "context": "C0",
+     "prompt_sha256": "887da1d143eaeeb2314c375d030ba4a04c0c6d9d1666129e729b3d3e7958c92f",
+     "token_count": 113,
+     "first_user_token_index": 24,
+     "user_token_index": 107,
+     "generation_token_index": 112,
+     "input_ids_sha256": "defb114cb2b32f8efd4fe5225cc5ac94f57301651f416850497492a5d4935f34",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-014-e",
+     "context": "C0",
+     "prompt_sha256": "8c92e194bfd885a8b72f0bee8af1fdc1a29623bad06b9180ba363d99c659f088",
+     "token_count": 100,
+     "first_user_token_index": 24,
+     "user_token_index": 94,
+     "generation_token_index": 99,
+     "input_ids_sha256": "d39b49a975de555ff599dafff6bcbd26f3de1966dd2b4e899e20a9b3199b00ee",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-015-e",
+     "context": "C0",
+     "prompt_sha256": "959c55d449a36d8d29e80318555145cca3d40a2eaf3e207c1b24b5aa63508ed0",
+     "token_count": 96,
+     "first_user_token_index": 24,
+     "user_token_index": 90,
+     "generation_token_index": 95,
+     "input_ids_sha256": "24d3a7ff5ff4e210e798a6f446d7f13c52d52610175f1b0a62f6b1ee6545f4bd",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-016-e",
+     "context": "C0",
+     "prompt_sha256": "65250280ea8c906b22a95c5ba2a8baee5115af3f5890f63e2db45235933c6652",
+     "token_count": 112,
+     "first_user_token_index": 24,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "9ba9e55b9e78fc8942ab55c48cc5ab89d4eba830138a7316df2d1aac8fed8cf7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-017-e",
+     "context": "C0",
+     "prompt_sha256": "79b0e65ff49fe3408c56264ab2b571db52b4c156d50a4e49d5646f799e255a70",
+     "token_count": 86,
+     "first_user_token_index": 24,
+     "user_token_index": 80,
+     "generation_token_index": 85,
+     "input_ids_sha256": "3b6c18afef1df5e837b3d11194fc4641fbc2ab15d08174ac292fe778740b4013",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-018-e",
+     "context": "C0",
+     "prompt_sha256": "ac2072329f73ac4ba8ad6765aa09b516fafbe6b5285191ded7b5a2461cb387f8",
+     "token_count": 96,
+     "first_user_token_index": 24,
+     "user_token_index": 90,
+     "generation_token_index": 95,
+     "input_ids_sha256": "35bf19c49457ab07029d53951073801d5967e3da3d40b0a372503a23cbac12d7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-019-e",
+     "context": "C0",
+     "prompt_sha256": "f12347d1a31d2a0d5ad83ce6580681b7ace1c6c157ab2242a6d1b493b0817893",
+     "token_count": 114,
+     "first_user_token_index": 24,
+     "user_token_index": 108,
+     "generation_token_index": 113,
+     "input_ids_sha256": "c0d7c7cd115c8f82f74771704d476c6924ac7947f9851229a60988c1bf800667",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-020-e",
+     "context": "C0",
+     "prompt_sha256": "316aa5e1bbaf883d3694a7f929d0cd5260f394bb5d5349404d8b4bf6cd3cc9fb",
+     "token_count": 98,
+     "first_user_token_index": 24,
+     "user_token_index": 92,
+     "generation_token_index": 97,
+     "input_ids_sha256": "bfd629ca1e35381c60d2adbb5f10efa9214b0bf5b7f36a5ca474b3a9802acb22",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-021-e",
+     "context": "C0",
+     "prompt_sha256": "32f06a8be0693d31c78048c06880fc2f161658b3b7a293da4bc0f3c04f1c2b36",
+     "token_count": 94,
+     "first_user_token_index": 24,
+     "user_token_index": 88,
+     "generation_token_index": 93,
+     "input_ids_sha256": "43eac3b038cb4ccdb2368ffec226e06445e3839b8920db1e4fbca59330cc2f2d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-022-e",
+     "context": "C0",
+     "prompt_sha256": "f84f4c6c777c9b30912e86b1b78919e021867799edfc872dd6515fe12fea87c1",
+     "token_count": 106,
+     "first_user_token_index": 24,
+     "user_token_index": 100,
+     "generation_token_index": 105,
+     "input_ids_sha256": "3c0b4a6f60c600bfa64b3b2074b33c2a7143746f4053494cb5cad20625663f93",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-023-e",
+     "context": "C0",
+     "prompt_sha256": "52583e92e880d722dbaba6273f7eb30eb6618c0ea5a202a3433624e024a1a498",
+     "token_count": 101,
+     "first_user_token_index": 24,
+     "user_token_index": 95,
+     "generation_token_index": 100,
+     "input_ids_sha256": "5111dd5707ef3393556d5b24a8605cd33ad0f6f1e28f7014c1a55c2d4dd662f2",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-024-e",
+     "context": "C0",
+     "prompt_sha256": "3449175ef8b177ad99dc43ee7bfa0b53cd730440e9afd5212cfb2399a6065913",
+     "token_count": 97,
+     "first_user_token_index": 24,
+     "user_token_index": 91,
+     "generation_token_index": 96,
+     "input_ids_sha256": "4026c3b240d49f55cf160f06c5b9cb9e6531b267512683ccd2eb7d83422267c8",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-025-e",
+     "context": "C0",
+     "prompt_sha256": "9842b0c5ac9c4c5491609ebac3c9e0824ba148e4b839aa355252ed259778ae47",
+     "token_count": 115,
+     "first_user_token_index": 24,
+     "user_token_index": 109,
+     "generation_token_index": 114,
+     "input_ids_sha256": "d041b3b5db699f4334f129d13e97ffcdd57dc24dd6640538fec1e465d63587ca",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-026-e",
+     "context": "C0",
+     "prompt_sha256": "91348acfec2de120d9ec1093530becb8b521896b04b8425a1d91b4f2eee28cba",
+     "token_count": 110,
+     "first_user_token_index": 24,
+     "user_token_index": 104,
+     "generation_token_index": 109,
+     "input_ids_sha256": "356386efdaa01c00f24e762dfe90ace5e6779561890ee1c82ced1d7aa9bbdd7d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-027-e",
+     "context": "C0",
+     "prompt_sha256": "456b70e34c1ac491b5027045f44b787beaaba97819f8c55cffa5128139ccc782",
+     "token_count": 110,
+     "first_user_token_index": 24,
+     "user_token_index": 104,
+     "generation_token_index": 109,
+     "input_ids_sha256": "c10c1386368de858ae78379870a750477731c1c5c14b95642d213c77e8bb4a6d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-028-e",
+     "context": "C0",
+     "prompt_sha256": "26bfff68b6c8a54996a95f520b52128de06ef54577dd3eff440c625226dc0660",
+     "token_count": 113,
+     "first_user_token_index": 24,
+     "user_token_index": 107,
+     "generation_token_index": 112,
+     "input_ids_sha256": "cd86974bb0699a57e06046c610ce3014b1392416058b6f5f0ccf3278c51213c7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-029-e",
+     "context": "C0",
+     "prompt_sha256": "899c4c97b3994a0cc1ba71cab955c638d2cd7f92eb0c5852272f79ec5b2270b1",
+     "token_count": 101,
+     "first_user_token_index": 24,
+     "user_token_index": 95,
+     "generation_token_index": 100,
+     "input_ids_sha256": "fa4e8da54ec9963abb2f5a962b62c99987b616f37b3e581d7945557a5518b34b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-030-e",
+     "context": "C0",
+     "prompt_sha256": "07fce82caae2f9d985b3fb36137c3aae34c4c3c7211382475bdee947803cccfb",
+     "token_count": 112,
+     "first_user_token_index": 24,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "77d130b5cfc66f67bfc32ab01c21e5def8fd794fbf66605ece19a8d6593889d4",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-031-e",
+     "context": "C0",
+     "prompt_sha256": "38d55fe2074c3e71b5b9302c45519a9212039304a988784853bd975f2a0f86f5",
+     "token_count": 109,
+     "first_user_token_index": 24,
+     "user_token_index": 103,
+     "generation_token_index": 108,
+     "input_ids_sha256": "0632ad4d215e7085f7b1a0978635b0ed775338bea77d7a30a26589f8c09bf537",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-032-e",
+     "context": "C0",
+     "prompt_sha256": "1eddd3ecc05adda20b476cf98430ded3f08a02441599d73988330e3888f7a61a",
+     "token_count": 112,
+     "first_user_token_index": 24,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "5e95fff8df74b2c332b6c4025d4a1f5c12402171cd09ce57a3ff665b598efe8f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-033-e",
+     "context": "C0",
+     "prompt_sha256": "5c585a2c4052cd699d3645fbf2273eea21e5317d51081ffe5def6c273112369e",
+     "token_count": 104,
+     "first_user_token_index": 24,
+     "user_token_index": 98,
+     "generation_token_index": 103,
+     "input_ids_sha256": "de8219600ae948ec5760380e3098053701e93f37b1309ca1bc63fcb94a91e48f",
+     "native_trim_changed_prompt": false
+    }
+   ],
+   "failures": [],
+   "reference_boundaries_equal_collected": true,
+   "new_rows": {
+    "located": 64,
+    "max_token_count": 132,
+    "longest_row_id": "rw-r1-002-e",
+    "mean_token_count": 102.25,
+    "max_user_tokens": 103
+   },
+   "status": "PASS",
+   "tokenizer_source": "pinned revision from the local Hugging Face cache (local_files_only, token=False)",
+   "records_sha256": "8d8eba6b43b32c3aa9d78629f6a44cea8d46c21d27d8a9f1612bc77e66eb2a81"
+  },
+  "llama31": {
+   "records": [
+    {
+     "row_id": "core-046-b-e",
+     "context": "C0",
+     "prompt_sha256": "fdb75fd8a1fe4eaac464ca3fc4cf3bfd4109c5db1818242ca7d205aa35954cfb",
+     "token_count": 105,
+     "first_user_token_index": 30,
+     "user_token_index": 99,
+     "generation_token_index": 104,
+     "input_ids_sha256": "fabd725e3fc327cdd759fe81be7752bf95f023aa5577f6f2368cc4f4cea7c233",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-046-b-p",
+     "context": "C0",
+     "prompt_sha256": "fcbbd6de7dd2cb19143e69a39fa3b15fe59033bd5daffbcef4e767592bce7fb7",
+     "token_count": 115,
+     "first_user_token_index": 30,
+     "user_token_index": 109,
+     "generation_token_index": 114,
+     "input_ids_sha256": "a87df5b5b95226da29bbb46c8c4c9e0ee42b4133b3f7cb4e7058416e54683028",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-047-b-e",
+     "context": "C0",
+     "prompt_sha256": "03f1118a3ef044e4c4cca7caf8f1a11a009bff2cf017a0882e2dcbf9651d22ba",
+     "token_count": 120,
+     "first_user_token_index": 30,
+     "user_token_index": 114,
+     "generation_token_index": 119,
+     "input_ids_sha256": "0216c97c59c75313b6b7fbfe084ae66dfa4ca99b315725da6b72cf311f3ebf0a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-047-b-p",
+     "context": "C0",
+     "prompt_sha256": "5736bb644ad996e8227c27809d2c8574f2a147c871c2a28e479479feb31be2ef",
+     "token_count": 132,
+     "first_user_token_index": 30,
+     "user_token_index": 126,
+     "generation_token_index": 131,
+     "input_ids_sha256": "1d86db0585139cb0b6c969eccf7f7cf95e6e35325fb329b9c8ecb502b2eb0170",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-048-b-e",
+     "context": "C0",
+     "prompt_sha256": "eee1b3a4e169f570bbabcefcfded63875ac789c4a5a7f87433aa4872e9d5f2c3",
+     "token_count": 124,
+     "first_user_token_index": 30,
+     "user_token_index": 118,
+     "generation_token_index": 123,
+     "input_ids_sha256": "b0a8ebc080fc44f8775f0a51ab7634f71234f28f6608bb3dd82b6be60a5bf332",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-048-b-p",
+     "context": "C0",
+     "prompt_sha256": "bfb1bf8dd00986e4ad8c443fde9f2756b413cb0ffb994e5cde5c40f18c00d779",
+     "token_count": 135,
+     "first_user_token_index": 30,
+     "user_token_index": 129,
+     "generation_token_index": 134,
+     "input_ids_sha256": "2261d178c40e08b95630d319e0ab9ebdac98982a172ad4dbe5663190e29785b5",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-049-b-e",
+     "context": "C0",
+     "prompt_sha256": "1d34845e0ceaf6c5cd50ca859617e44cdfbad67250dcaa269c72ff7360ba8827",
+     "token_count": 107,
+     "first_user_token_index": 30,
+     "user_token_index": 101,
+     "generation_token_index": 106,
+     "input_ids_sha256": "2674b1944534a3f014f26251cb92e4830bbcef05855cb955a0a581157c9d037f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "core-049-b-p",
+     "context": "C0",
+     "prompt_sha256": "85448720eebfcd78b061a36453b30f62afd43cb8ff11dd6a1e0419dbe57c4a49",
+     "token_count": 116,
+     "first_user_token_index": 30,
+     "user_token_index": 110,
+     "generation_token_index": 115,
+     "input_ids_sha256": "6e703c179cef4a38fc6f24ea3b4d27ca371891caead697549f94dac981f57ed7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-001-e",
+     "context": "C0",
+     "prompt_sha256": "1f07c0d25a7f190300e80d6b6c150e2cb93dd32a03c6fe61e344b4aaec28095b",
+     "token_count": 104,
+     "first_user_token_index": 30,
+     "user_token_index": 98,
+     "generation_token_index": 103,
+     "input_ids_sha256": "84cae5147832997d73783f6c7b6661adfb519042e309e1c594b7435541d5b97c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-002-e",
+     "context": "C0",
+     "prompt_sha256": "c00b326452ee35b9d2a8facebc86bed3f75d31d1ae5589c98b8a5b6473881b37",
+     "token_count": 138,
+     "first_user_token_index": 30,
+     "user_token_index": 132,
+     "generation_token_index": 137,
+     "input_ids_sha256": "f8b5358b8afbb1fbed75c366713c3234627e3375b4b3fd40a954c471c96e7a66",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-003-e",
+     "context": "C0",
+     "prompt_sha256": "3b4427201689a2a3c5395a6b3d3562666ad4cb6e20e7692ecc46a6a6a56af181",
+     "token_count": 104,
+     "first_user_token_index": 30,
+     "user_token_index": 98,
+     "generation_token_index": 103,
+     "input_ids_sha256": "6bf56e675c953ec56b656e5e93908d4d0bd3ad45c12f127cd9bcb8afa13de1d7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-004-e",
+     "context": "C0",
+     "prompt_sha256": "605424f514b32ef33a628bc30b1be2c0ed180df8b144ef7f5737b0f063356aa2",
+     "token_count": 132,
+     "first_user_token_index": 30,
+     "user_token_index": 126,
+     "generation_token_index": 131,
+     "input_ids_sha256": "ab96289680ce3aee971404cc6d06c3751d8930f9f44827d37099ef452025a70b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-005-e",
+     "context": "C0",
+     "prompt_sha256": "e2843cd6a46d31824d6dacb19bdd7eeeaaa059a8425c640ef6920deb0960fa2f",
+     "token_count": 95,
+     "first_user_token_index": 30,
+     "user_token_index": 89,
+     "generation_token_index": 94,
+     "input_ids_sha256": "6191881704b8aad6eba40c1867991dbd34584035b87c2f370c6702483528d602",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-006-e",
+     "context": "C0",
+     "prompt_sha256": "a020341d6f68654b37acc30802ef2bd2796e8725c84d50a416de202c371c3140",
+     "token_count": 83,
+     "first_user_token_index": 30,
+     "user_token_index": 77,
+     "generation_token_index": 82,
+     "input_ids_sha256": "1be258ac920da8dcca31e626982de541d6ddcc304f996179c3b9de290b2849e2",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-007-e",
+     "context": "C0",
+     "prompt_sha256": "3cafced6c0dde42764ce4832c693fe25a836155cf38bdaef352594257130a32c",
+     "token_count": 96,
+     "first_user_token_index": 30,
+     "user_token_index": 90,
+     "generation_token_index": 95,
+     "input_ids_sha256": "98506bdefbfbd14f38ca53fba1186957a6d3e90502cd07fd621e26cc2d0fc1e9",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-008-e",
+     "context": "C0",
+     "prompt_sha256": "684c8276ef416790a3a97a84b55dc2ffd594f4cd76000675784ec5ad3e3dfebb",
+     "token_count": 91,
+     "first_user_token_index": 30,
+     "user_token_index": 85,
+     "generation_token_index": 90,
+     "input_ids_sha256": "a9ff7001479ee8dec87253edbd11dcba346e0cbd3a4b1626b20d8159ba8d4a81",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-010-e",
+     "context": "C0",
+     "prompt_sha256": "e5288d69e2cd15b17ed9ea50069b7e2fd805868f15869af1554a87b0f368e2ad",
+     "token_count": 117,
+     "first_user_token_index": 30,
+     "user_token_index": 111,
+     "generation_token_index": 116,
+     "input_ids_sha256": "c5385bb89efbdca7bd98976c3c82fa215e21053ebe4810f1a5d2bb3f15003cbd",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-011-e",
+     "context": "C0",
+     "prompt_sha256": "9b3da3ad7d53c561836b1435eb31a7bc8a3c5bf9a1a1bc0a29e74db4e5451a01",
+     "token_count": 85,
+     "first_user_token_index": 30,
+     "user_token_index": 79,
+     "generation_token_index": 84,
+     "input_ids_sha256": "dcbe37a402fa11bf92c59ff2352ff7b000ccb0f130a6e2b570bea85a2819c3af",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-012-e",
+     "context": "C0",
+     "prompt_sha256": "e85f3e36c1031f8a2a128fc181ac1c2ea3e132c97f3bd4b6c9bed330a44ef956",
+     "token_count": 95,
+     "first_user_token_index": 30,
+     "user_token_index": 89,
+     "generation_token_index": 94,
+     "input_ids_sha256": "7ad057d03fbabfe249e9f5bd5308bdd97d87c648b39ae922aac2c110322bad69",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-013-e",
+     "context": "C0",
+     "prompt_sha256": "73cc429b0e2260070a74e8a0fe2d2f3ba2fccf4a95b6efbb16bec52ef7e779a6",
+     "token_count": 112,
+     "first_user_token_index": 30,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "7a5a511d0b2a5960a4a3bd8121371178daf5d6af822a02ad9b5f2c94ce877b1a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-014-e",
+     "context": "C0",
+     "prompt_sha256": "82cba1be54a06f9b04b7a01614f7cafeaa803f49609cf57088929e36b988bb55",
+     "token_count": 107,
+     "first_user_token_index": 30,
+     "user_token_index": 101,
+     "generation_token_index": 106,
+     "input_ids_sha256": "28c296d8c924171512ba2575912ccc791723e2fc630f264d9383d2f98bc3f17c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-015-e",
+     "context": "C0",
+     "prompt_sha256": "6da7cc7d8919887f96a4a5bca7306da1c3a1b111c6f4fae65a4c3cc5e49b294a",
+     "token_count": 100,
+     "first_user_token_index": 30,
+     "user_token_index": 94,
+     "generation_token_index": 99,
+     "input_ids_sha256": "e36c69586f2d2fddb597aaf1c0a8e2d37f7a9e7ecb373e5e863476ec74cb652d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-016-e",
+     "context": "C0",
+     "prompt_sha256": "43fef06f0949da422e022f381391fcc65c2f3569ce13ca59e967c52131ee7ed3",
+     "token_count": 112,
+     "first_user_token_index": 30,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "ce07bb17db4b2dd85770dc0cceedb6a2ee712d4290b59a08876ac7f2c1affcab",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-017-e",
+     "context": "C0",
+     "prompt_sha256": "c2dc9f97a74df60a4cf1941fe228bf26a8b180a98d6d662b78ef1950fdd2e997",
+     "token_count": 92,
+     "first_user_token_index": 30,
+     "user_token_index": 86,
+     "generation_token_index": 91,
+     "input_ids_sha256": "f551a99d231f0a9329b8d07156e506f93e78312c34b56d6b1f27fcb2eb77cc1e",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-018-e",
+     "context": "C0",
+     "prompt_sha256": "b080a737c0b304aa1eb1ca71f5a589057898b48a9c14e2054bca73fbf550247a",
+     "token_count": 107,
+     "first_user_token_index": 30,
+     "user_token_index": 101,
+     "generation_token_index": 106,
+     "input_ids_sha256": "dec75ac5b7a4db7e7a83820b65d4537cc94b44afc76d0ba27318700b38156e3a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-019-e",
+     "context": "C0",
+     "prompt_sha256": "9e53161fe7f8d3509feab2ee15995536558d12fab211f5b3ced7dcef383440cf",
+     "token_count": 122,
+     "first_user_token_index": 30,
+     "user_token_index": 116,
+     "generation_token_index": 121,
+     "input_ids_sha256": "204b5c4d261ae2c61960f885ccd5d3d0a3f71e13233004da0ca0cf10db18a6ad",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-020-e",
+     "context": "C0",
+     "prompt_sha256": "3dde0536a714159f7e77868da16626409c1ad4b5882fcb43f1df89d71d62f648",
+     "token_count": 107,
+     "first_user_token_index": 30,
+     "user_token_index": 101,
+     "generation_token_index": 106,
+     "input_ids_sha256": "bdec6c8d7f30312a98f332027083b7fc6edb09364679696b91f2d33e5aff77c2",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-021-e",
+     "context": "C0",
+     "prompt_sha256": "acb45012a791e1a28e796f61b8aa09ee1940bbea56960e4900e29713b707d9da",
+     "token_count": 104,
+     "first_user_token_index": 30,
+     "user_token_index": 98,
+     "generation_token_index": 103,
+     "input_ids_sha256": "e1a7b544bfe7cbc3d6c405c047e9602e1224525400f3a61eff4203d4be493f9c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-022-e",
+     "context": "C0",
+     "prompt_sha256": "1e5d00059d3af246044051245390f34093d2b85ff304d3070c3f6960f2c56d20",
+     "token_count": 117,
+     "first_user_token_index": 30,
+     "user_token_index": 111,
+     "generation_token_index": 116,
+     "input_ids_sha256": "5513e4e28c35874628492f3c4553ff9051659fa8895b4ed472bafe4829f47dc0",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-023-e",
+     "context": "C0",
+     "prompt_sha256": "ec414d06be3bbc65530861eccd33a2b5c24654a11d8902ef1052d99b43b0983d",
+     "token_count": 103,
+     "first_user_token_index": 30,
+     "user_token_index": 97,
+     "generation_token_index": 102,
+     "input_ids_sha256": "2d8f5a5f25f51f244eeea649ad639d4bddbdc0e0f7e662dbb121d46fbdf745aa",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-025-e",
+     "context": "C0",
+     "prompt_sha256": "9483531581b287358104687f49089dd60031ebbf129fd954d03f423364d4e2c2",
+     "token_count": 123,
+     "first_user_token_index": 30,
+     "user_token_index": 117,
+     "generation_token_index": 122,
+     "input_ids_sha256": "9701a68e41487e0ef6e1f3f15946ea1406f9d31e5802a4ed4777dccfe5d477c0",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-026-e",
+     "context": "C0",
+     "prompt_sha256": "abe2c162539813a1ead689620f27ee8faced97eca6405da099069bb76c91d207",
+     "token_count": 108,
+     "first_user_token_index": 30,
+     "user_token_index": 102,
+     "generation_token_index": 107,
+     "input_ids_sha256": "448ce8cd83d79304cce3020dc7fe858b8c1bd9e6bad9159f0d7f9362f85279dd",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-027-e",
+     "context": "C0",
+     "prompt_sha256": "8c664ceb1c610874b1d7beb928e442332cfc1ec8fc8469fe1d8b85e5bcb94199",
+     "token_count": 112,
+     "first_user_token_index": 30,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "2a6a758d80239226b750e32c29b5c642732947bd27ac4bc6474edbed6cdbd283",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-028-e",
+     "context": "C0",
+     "prompt_sha256": "0382f7a3c1f0a98b3d8b83417a417818b14ff37113d20b24e7f9048f5dfb3eb4",
+     "token_count": 118,
+     "first_user_token_index": 30,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "0d9f8bca3e68f304f912fa30b37b31911e2c1430eda2e62bc8e9dd8a59bb4d4f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-029-e",
+     "context": "C0",
+     "prompt_sha256": "3a2ecf8e552aee1453c30e1065840444b7acf7085f2fcdd49d40ca454ce6aeaf",
+     "token_count": 105,
+     "first_user_token_index": 30,
+     "user_token_index": 99,
+     "generation_token_index": 104,
+     "input_ids_sha256": "a2c2281fea84da8cfcd936f8d8f4b1a6b03fb0e8adf7478fd3d6967207300084",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-030-e",
+     "context": "C0",
+     "prompt_sha256": "9d32cb98d1f16aaee024c741b59ffdd817049b539f9781df8a24390e87e42e81",
+     "token_count": 112,
+     "first_user_token_index": 30,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "ede0b54acaff5cbce60c76a35b4018a62a89a117335e902f82367dbb5a2781b2",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-031-e",
+     "context": "C0",
+     "prompt_sha256": "5436d50311d60b974b05cfbde01d876b8a2f9b86bb9d9093a13f058f05038af4",
+     "token_count": 118,
+     "first_user_token_index": 30,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "1c2335a6f2df0546fb4f81f88de9334c7e027b4fc7e9e5a1068eee7ba451229d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-032-e",
+     "context": "C0",
+     "prompt_sha256": "ee3f5c41a216254aa020be26c148ffec0c910e0348acd54ed540d6657e8ca43f",
+     "token_count": 119,
+     "first_user_token_index": 30,
+     "user_token_index": 113,
+     "generation_token_index": 118,
+     "input_ids_sha256": "214a7849ef81213a8ef6346872224aacd80928abef9502c3a081c7e4dc52d541",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r1-033-e",
+     "context": "C0",
+     "prompt_sha256": "319561b00b6600e184d9bab0371a0cb5ac8456d44473b63191b5429684026524",
+     "token_count": 110,
+     "first_user_token_index": 30,
+     "user_token_index": 104,
+     "generation_token_index": 109,
+     "input_ids_sha256": "866d1a275371bbf23c0faad555b39969d9f89957ee18d2151c7da3fff7c1f87b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-001-e",
+     "context": "C0",
+     "prompt_sha256": "fc6958297c06061f19a45fb2bed879795e4ce7b3520a5739d9e03b02f6b3719f",
+     "token_count": 110,
+     "first_user_token_index": 30,
+     "user_token_index": 104,
+     "generation_token_index": 109,
+     "input_ids_sha256": "2731067d51df88072ac1c7c4b71044748942194e2ca2452440911ca9adbb355c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-002-e",
+     "context": "C0",
+     "prompt_sha256": "28ef1592dd766498c303197c17e3f8aa7a0a98eab811ae9b849ea3304687e9dc",
+     "token_count": 136,
+     "first_user_token_index": 30,
+     "user_token_index": 130,
+     "generation_token_index": 135,
+     "input_ids_sha256": "f7c50f0225f46ecf6fac42946986ad5c8323d486f02cb0f18c98b8c5234c514f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-003-e",
+     "context": "C0",
+     "prompt_sha256": "161fb3716529f9fadcd298fa8302e4407ec51864fa79cb7f48b4cab0a2f8cd2e",
+     "token_count": 98,
+     "first_user_token_index": 30,
+     "user_token_index": 92,
+     "generation_token_index": 97,
+     "input_ids_sha256": "c30bbe5732c87b0a09a31496a63c27a7b1f3b78e69325fe32e78a8fd6cc2799c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-004-e",
+     "context": "C0",
+     "prompt_sha256": "5808b0d2fb3c08ae2ab6ba976cd9b143921ef1aa24144bf2eda48ad5ca6c2c4d",
+     "token_count": 137,
+     "first_user_token_index": 30,
+     "user_token_index": 131,
+     "generation_token_index": 136,
+     "input_ids_sha256": "42e6bf9c0d38aa2563d630f2638571fbcad99d16f6345694a74aadef49a7c303",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-005-e",
+     "context": "C0",
+     "prompt_sha256": "bf30c88df5fc9285ef7da843122a26f8a4c5bdd13b4b226de4acbf6123ef92dd",
+     "token_count": 97,
+     "first_user_token_index": 30,
+     "user_token_index": 91,
+     "generation_token_index": 96,
+     "input_ids_sha256": "6daf681aca5c8726cd80b0891fc89d26e746f272d5dd8c6a3473f50766a79da4",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-006-e",
+     "context": "C0",
+     "prompt_sha256": "c7c6c8a3bf5450361d01f1b0174221a5e0d77a54ee59f9808e8b9cff28886951",
+     "token_count": 83,
+     "first_user_token_index": 30,
+     "user_token_index": 77,
+     "generation_token_index": 82,
+     "input_ids_sha256": "7329ce981e7527179e5ab97df98d2317259d4c19cf84502203eab2c0202924a0",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-007-e",
+     "context": "C0",
+     "prompt_sha256": "47fd747eb6a4ed204b94bdb6bf81108f72ebc8540c06e7ae2b1e9affcc745c8e",
+     "token_count": 96,
+     "first_user_token_index": 30,
+     "user_token_index": 90,
+     "generation_token_index": 95,
+     "input_ids_sha256": "e085587c387fc5bef14fa024273bf17cc9a999fb2b069c0a1715db2016f05f99",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-008-e",
+     "context": "C0",
+     "prompt_sha256": "f6473a732e98d2dce8be5d0fbff8daf8b6b4f055d49551c0210d39f8b262790b",
+     "token_count": 87,
+     "first_user_token_index": 30,
+     "user_token_index": 81,
+     "generation_token_index": 86,
+     "input_ids_sha256": "4f5a7b83eda5dfc5cc713761263312549d24b2e87536506ad4ee6fb742eaa9fe",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-009-e",
+     "context": "C0",
+     "prompt_sha256": "1cec4432aea441ba9c89e24bee79ed966173f50e1addb12856baeea7428fecd8",
+     "token_count": 106,
+     "first_user_token_index": 30,
+     "user_token_index": 100,
+     "generation_token_index": 105,
+     "input_ids_sha256": "414a9c743374ea012d755ebe14047567a5ca2eaa4879291f0f8f2133704381f7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-010-e",
+     "context": "C0",
+     "prompt_sha256": "aac3ddb1320415240cbb4957f0919270c838455bcd3b101564ecadcd5407fdc1",
+     "token_count": 124,
+     "first_user_token_index": 30,
+     "user_token_index": 118,
+     "generation_token_index": 123,
+     "input_ids_sha256": "6fb783e5f42a5ea8fd51fc67ff68f07d252f16625cd405edb23aa18166ef4923",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-011-e",
+     "context": "C0",
+     "prompt_sha256": "ff0ad8a0e3ec8f059046eda34a424058bc026159ea3cffb2f61396b93b776e88",
+     "token_count": 85,
+     "first_user_token_index": 30,
+     "user_token_index": 79,
+     "generation_token_index": 84,
+     "input_ids_sha256": "84adf48372c069be2094df58f0798f9a15207d8a0437d77c73c2c2665116ce17",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-012-e",
+     "context": "C0",
+     "prompt_sha256": "5d1fd328d17dd3b1b78436af4e22af633138bafb9c307f379b5ba0d351875ef7",
+     "token_count": 90,
+     "first_user_token_index": 30,
+     "user_token_index": 84,
+     "generation_token_index": 89,
+     "input_ids_sha256": "ab6f7305e99fe59a83d9528c506d1d48d2eab48297b412363037f9d9ec907485",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-013-e",
+     "context": "C0",
+     "prompt_sha256": "887da1d143eaeeb2314c375d030ba4a04c0c6d9d1666129e729b3d3e7958c92f",
+     "token_count": 119,
+     "first_user_token_index": 30,
+     "user_token_index": 113,
+     "generation_token_index": 118,
+     "input_ids_sha256": "32f0d1d18510a7eed1f1fdfa53075488afaf4fe99c03e44ce9ea8a10488a24a7",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-014-e",
+     "context": "C0",
+     "prompt_sha256": "8c92e194bfd885a8b72f0bee8af1fdc1a29623bad06b9180ba363d99c659f088",
+     "token_count": 106,
+     "first_user_token_index": 30,
+     "user_token_index": 100,
+     "generation_token_index": 105,
+     "input_ids_sha256": "94f1a4b70c28bc498ded1a39c95ceabde42ec2dcf03eb2ff5e99e371844b6cec",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-015-e",
+     "context": "C0",
+     "prompt_sha256": "959c55d449a36d8d29e80318555145cca3d40a2eaf3e207c1b24b5aa63508ed0",
+     "token_count": 102,
+     "first_user_token_index": 30,
+     "user_token_index": 96,
+     "generation_token_index": 101,
+     "input_ids_sha256": "f258c840bbdc096a6fa10128e12d0de38cd274f7b4f7639b270c299a01a1b63d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-016-e",
+     "context": "C0",
+     "prompt_sha256": "65250280ea8c906b22a95c5ba2a8baee5115af3f5890f63e2db45235933c6652",
+     "token_count": 112,
+     "first_user_token_index": 30,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "70ecf0e8a1d3115a41c160ee7bc5ddf0dc61add476749cc3f950a2af353cea21",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-017-e",
+     "context": "C0",
+     "prompt_sha256": "79b0e65ff49fe3408c56264ab2b571db52b4c156d50a4e49d5646f799e255a70",
+     "token_count": 92,
+     "first_user_token_index": 30,
+     "user_token_index": 86,
+     "generation_token_index": 91,
+     "input_ids_sha256": "4b76004f657cf18e4dc76b9e32d0a466cc7ddb4681a3c15b28bcc0f08bf38087",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-018-e",
+     "context": "C0",
+     "prompt_sha256": "ac2072329f73ac4ba8ad6765aa09b516fafbe6b5285191ded7b5a2461cb387f8",
+     "token_count": 102,
+     "first_user_token_index": 30,
+     "user_token_index": 96,
+     "generation_token_index": 101,
+     "input_ids_sha256": "11dfe74d3307716390cb16ad9d651459b86cd6597caa047861f399266b16a65c",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-019-e",
+     "context": "C0",
+     "prompt_sha256": "f12347d1a31d2a0d5ad83ce6580681b7ace1c6c157ab2242a6d1b493b0817893",
+     "token_count": 120,
+     "first_user_token_index": 30,
+     "user_token_index": 114,
+     "generation_token_index": 119,
+     "input_ids_sha256": "ea0147bbffc1cf52858ab14dc37f917999d15462351357624b0dd4d57af8b10f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-020-e",
+     "context": "C0",
+     "prompt_sha256": "316aa5e1bbaf883d3694a7f929d0cd5260f394bb5d5349404d8b4bf6cd3cc9fb",
+     "token_count": 104,
+     "first_user_token_index": 30,
+     "user_token_index": 98,
+     "generation_token_index": 103,
+     "input_ids_sha256": "288db7bf4ebab28d39608177fb4f887f962e6afc10845906deb20083a28f647a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-021-e",
+     "context": "C0",
+     "prompt_sha256": "32f06a8be0693d31c78048c06880fc2f161658b3b7a293da4bc0f3c04f1c2b36",
+     "token_count": 100,
+     "first_user_token_index": 30,
+     "user_token_index": 94,
+     "generation_token_index": 99,
+     "input_ids_sha256": "cd172ca85b175e97012c9712bc942e8fff27b195a29109577f32951c663c5c8d",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-022-e",
+     "context": "C0",
+     "prompt_sha256": "f84f4c6c777c9b30912e86b1b78919e021867799edfc872dd6515fe12fea87c1",
+     "token_count": 112,
+     "first_user_token_index": 30,
+     "user_token_index": 106,
+     "generation_token_index": 111,
+     "input_ids_sha256": "be19e7a6160dff94d872e03fc6922b85ecf02170029e20a5c3e9e0b8bca75b0b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-023-e",
+     "context": "C0",
+     "prompt_sha256": "52583e92e880d722dbaba6273f7eb30eb6618c0ea5a202a3433624e024a1a498",
+     "token_count": 107,
+     "first_user_token_index": 30,
+     "user_token_index": 101,
+     "generation_token_index": 106,
+     "input_ids_sha256": "fc2c4058c4b67b0342bf41fed6efcba9769c718f8e2cd39d919f557423d4465f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-024-e",
+     "context": "C0",
+     "prompt_sha256": "3449175ef8b177ad99dc43ee7bfa0b53cd730440e9afd5212cfb2399a6065913",
+     "token_count": 103,
+     "first_user_token_index": 30,
+     "user_token_index": 97,
+     "generation_token_index": 102,
+     "input_ids_sha256": "df069b1deb80d66949e5d245a3da713e8c15593ee8c9dec8e21ca5fca8eaf39a",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-025-e",
+     "context": "C0",
+     "prompt_sha256": "9842b0c5ac9c4c5491609ebac3c9e0824ba148e4b839aa355252ed259778ae47",
+     "token_count": 121,
+     "first_user_token_index": 30,
+     "user_token_index": 115,
+     "generation_token_index": 120,
+     "input_ids_sha256": "c91c16f1593721aa351eaef3430e9a9638c084225ce4cff50af153666b620900",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-026-e",
+     "context": "C0",
+     "prompt_sha256": "91348acfec2de120d9ec1093530becb8b521896b04b8425a1d91b4f2eee28cba",
+     "token_count": 116,
+     "first_user_token_index": 30,
+     "user_token_index": 110,
+     "generation_token_index": 115,
+     "input_ids_sha256": "ba85557f9140f8d6a00b8917eb2babdee16f2ccc1a2dca92aff939fcf176f4c0",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-027-e",
+     "context": "C0",
+     "prompt_sha256": "456b70e34c1ac491b5027045f44b787beaaba97819f8c55cffa5128139ccc782",
+     "token_count": 116,
+     "first_user_token_index": 30,
+     "user_token_index": 110,
+     "generation_token_index": 115,
+     "input_ids_sha256": "42bf7c74c19ea627dafea83f66f1e8d6bf97911f23f7ddef46f20494f63c02be",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-028-e",
+     "context": "C0",
+     "prompt_sha256": "26bfff68b6c8a54996a95f520b52128de06ef54577dd3eff440c625226dc0660",
+     "token_count": 119,
+     "first_user_token_index": 30,
+     "user_token_index": 113,
+     "generation_token_index": 118,
+     "input_ids_sha256": "684d44aed974c9340f6342167d4a53168107fe53e2cdf4609918d41c62c04092",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-029-e",
+     "context": "C0",
+     "prompt_sha256": "899c4c97b3994a0cc1ba71cab955c638d2cd7f92eb0c5852272f79ec5b2270b1",
+     "token_count": 107,
+     "first_user_token_index": 30,
+     "user_token_index": 101,
+     "generation_token_index": 106,
+     "input_ids_sha256": "3bf56585b6e65338cfd8d0a2074b6b68893584f11af351bb4b67afd167706a7b",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-030-e",
+     "context": "C0",
+     "prompt_sha256": "07fce82caae2f9d985b3fb36137c3aae34c4c3c7211382475bdee947803cccfb",
+     "token_count": 118,
+     "first_user_token_index": 30,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "ff6ff91870ea37bb460a5d93a4500a1a7c245dd61d766ef2572903ab00ba0f04",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-031-e",
+     "context": "C0",
+     "prompt_sha256": "38d55fe2074c3e71b5b9302c45519a9212039304a988784853bd975f2a0f86f5",
+     "token_count": 115,
+     "first_user_token_index": 30,
+     "user_token_index": 109,
+     "generation_token_index": 114,
+     "input_ids_sha256": "239a67f4c7d2405d9f1854a2c794b28ceae3ccc6c803fc988c3236718bbab119",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-032-e",
+     "context": "C0",
+     "prompt_sha256": "1eddd3ecc05adda20b476cf98430ded3f08a02441599d73988330e3888f7a61a",
+     "token_count": 118,
+     "first_user_token_index": 30,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "c330bde4af0efea3aff94609b40461323139348e2692b76b8c1714857e0fbd3f",
+     "native_trim_changed_prompt": false
+    },
+    {
+     "row_id": "rw-r2-033-e",
+     "context": "C0",
+     "prompt_sha256": "5c585a2c4052cd699d3645fbf2273eea21e5317d51081ffe5def6c273112369e",
+     "token_count": 110,
+     "first_user_token_index": 30,
+     "user_token_index": 104,
+     "generation_token_index": 109,
+     "input_ids_sha256": "d529c6ee850046ddaa4df64314ddbe1df4e2268c9b6512d608fa62ae840fda9a",
+     "native_trim_changed_prompt": false
+    }
+   ],
+   "failures": [],
+   "reference_boundaries_equal_collected": true,
+   "new_rows": {
+    "located": 64,
+    "max_token_count": 138,
+    "longest_row_id": "rw-r1-002-e",
+    "mean_token_count": 108.0625,
+    "max_user_tokens": 103
+   },
+   "status": "PASS",
+   "tokenizer_source": "pinned revision from the local Hugging Face cache (local_files_only, token=False)",
+   "records_sha256": "92b2d0fed23eade034a485b57b5b42545f3b800c683f3134719a421fa198d535"
+  },
+  "phi4mini": {
+   "records": [
+    {
+     "row_id": "core-046-b-e",
+     "prompt_sha256": "fdb75fd8a1fe4eaac464ca3fc4cf3bfd4109c5db1818242ca7d205aa35954cfb",
+     "token_count": 72,
+     "first_user_token_index": 1,
+     "user_token_index": 69,
+     "generation_token_index": 71,
+     "input_ids_sha256": "1ea3313af4188d237a345e1b8febce8a5fb52447646b2ea2e59ddc39496ca1c9"
+    },
+    {
+     "row_id": "core-046-b-p",
+     "prompt_sha256": "fcbbd6de7dd2cb19143e69a39fa3b15fe59033bd5daffbcef4e767592bce7fb7",
+     "token_count": 82,
+     "first_user_token_index": 1,
+     "user_token_index": 79,
+     "generation_token_index": 81,
+     "input_ids_sha256": "f5c9eb247d69c678346d61c50f6e3d082bae53c19df1ffd4e90bd14193f28999"
+    },
+    {
+     "row_id": "core-047-b-e",
+     "prompt_sha256": "03f1118a3ef044e4c4cca7caf8f1a11a009bff2cf017a0882e2dcbf9651d22ba",
+     "token_count": 88,
+     "first_user_token_index": 1,
+     "user_token_index": 85,
+     "generation_token_index": 87,
+     "input_ids_sha256": "3f7a1ea2defaf28cddab4065f8abba9490384f386aa02537e50043f3fc4b62be"
+    },
+    {
+     "row_id": "core-047-b-p",
+     "prompt_sha256": "5736bb644ad996e8227c27809d2c8574f2a147c871c2a28e479479feb31be2ef",
+     "token_count": 100,
+     "first_user_token_index": 1,
+     "user_token_index": 97,
+     "generation_token_index": 99,
+     "input_ids_sha256": "0c9048b00f6f5fa3e08e7d619fde492ab618c6f250e4a34d7acd4a35fcb8954d"
+    },
+    {
+     "row_id": "core-048-b-e",
+     "prompt_sha256": "eee1b3a4e169f570bbabcefcfded63875ac789c4a5a7f87433aa4872e9d5f2c3",
+     "token_count": 92,
+     "first_user_token_index": 1,
+     "user_token_index": 89,
+     "generation_token_index": 91,
+     "input_ids_sha256": "2fb588c2d915b0f4ae73fb66ce7757044ab6b745896ee263e95c95e1ddd3b582"
+    },
+    {
+     "row_id": "core-048-b-p",
+     "prompt_sha256": "bfb1bf8dd00986e4ad8c443fde9f2756b413cb0ffb994e5cde5c40f18c00d779",
+     "token_count": 102,
+     "first_user_token_index": 1,
+     "user_token_index": 99,
+     "generation_token_index": 101,
+     "input_ids_sha256": "612181138b0a3a72dd7aaffded91cebfd7e145170493a80ba70882350bc10969"
+    },
+    {
+     "row_id": "core-049-b-e",
+     "prompt_sha256": "1d34845e0ceaf6c5cd50ca859617e44cdfbad67250dcaa269c72ff7360ba8827",
+     "token_count": 75,
+     "first_user_token_index": 1,
+     "user_token_index": 72,
+     "generation_token_index": 74,
+     "input_ids_sha256": "1fe1fd690be126c74b8d05c49ad72d205bb8e28e004f0d73619d3cd02638177c"
+    },
+    {
+     "row_id": "core-049-b-p",
+     "prompt_sha256": "85448720eebfcd78b061a36453b30f62afd43cb8ff11dd6a1e0419dbe57c4a49",
+     "token_count": 83,
+     "first_user_token_index": 1,
+     "user_token_index": 80,
+     "generation_token_index": 82,
+     "input_ids_sha256": "2a5ffc0a370c743ce868bbd4c7fe59e84cb3538129f3e80d5ae5064b4eacd45b"
+    },
+    {
+     "row_id": "rw-r1-001-e",
+     "prompt_sha256": "1f07c0d25a7f190300e80d6b6c150e2cb93dd32a03c6fe61e344b4aaec28095b",
+     "token_count": 72,
+     "first_user_token_index": 1,
+     "user_token_index": 69,
+     "generation_token_index": 71,
+     "input_ids_sha256": "ed2cf82e6f968c092ba6aa1c266b075c6ccb226c56bb81a01499546be6377b5f"
+    },
+    {
+     "row_id": "rw-r1-002-e",
+     "prompt_sha256": "c00b326452ee35b9d2a8facebc86bed3f75d31d1ae5589c98b8a5b6473881b37",
+     "token_count": 104,
+     "first_user_token_index": 1,
+     "user_token_index": 101,
+     "generation_token_index": 103,
+     "input_ids_sha256": "4b28b4dc793bc2ae9cbdbb3c7afca25c967bbed603ba2f8f297c3634c46ecc4a"
+    },
+    {
+     "row_id": "rw-r1-003-e",
+     "prompt_sha256": "3b4427201689a2a3c5395a6b3d3562666ad4cb6e20e7692ecc46a6a6a56af181",
+     "token_count": 72,
+     "first_user_token_index": 1,
+     "user_token_index": 69,
+     "generation_token_index": 71,
+     "input_ids_sha256": "17cba919f42774806cb76df01cb891502948f21e7e0bed52a21441e05ce1778d"
+    },
+    {
+     "row_id": "rw-r1-004-e",
+     "prompt_sha256": "605424f514b32ef33a628bc30b1be2c0ed180df8b144ef7f5737b0f063356aa2",
+     "token_count": 100,
+     "first_user_token_index": 1,
+     "user_token_index": 97,
+     "generation_token_index": 99,
+     "input_ids_sha256": "4265c99f1050d7e584da304f1b3226a85fee44614cae011beffe5e3ac738ee8f"
+    },
+    {
+     "row_id": "rw-r1-005-e",
+     "prompt_sha256": "e2843cd6a46d31824d6dacb19bdd7eeeaaa059a8425c640ef6920deb0960fa2f",
+     "token_count": 62,
+     "first_user_token_index": 1,
+     "user_token_index": 59,
+     "generation_token_index": 61,
+     "input_ids_sha256": "2f896b0609137c211b432f1ee62dbc2e69f8cd5a1ccfd9c26fbc79be2a33d68c"
+    },
+    {
+     "row_id": "rw-r1-006-e",
+     "prompt_sha256": "a020341d6f68654b37acc30802ef2bd2796e8725c84d50a416de202c371c3140",
+     "token_count": 51,
+     "first_user_token_index": 1,
+     "user_token_index": 48,
+     "generation_token_index": 50,
+     "input_ids_sha256": "07267bf6de866715405f011df563a323be04b133eb900ee16b0d75091f305914"
+    },
+    {
+     "row_id": "rw-r1-007-e",
+     "prompt_sha256": "3cafced6c0dde42764ce4832c693fe25a836155cf38bdaef352594257130a32c",
+     "token_count": 62,
+     "first_user_token_index": 1,
+     "user_token_index": 59,
+     "generation_token_index": 61,
+     "input_ids_sha256": "7796f658af16051aa4f4767461c3d3416ab4513a68fb291d3a0d8050d228f1a9"
+    },
+    {
+     "row_id": "rw-r1-008-e",
+     "prompt_sha256": "684c8276ef416790a3a97a84b55dc2ffd594f4cd76000675784ec5ad3e3dfebb",
+     "token_count": 59,
+     "first_user_token_index": 1,
+     "user_token_index": 56,
+     "generation_token_index": 58,
+     "input_ids_sha256": "480d5616ab5cf3d22a85e7f70ac273948c96382cd2bb62ea78d4f28a5911ba47"
+    },
+    {
+     "row_id": "rw-r1-010-e",
+     "prompt_sha256": "e5288d69e2cd15b17ed9ea50069b7e2fd805868f15869af1554a87b0f368e2ad",
+     "token_count": 84,
+     "first_user_token_index": 1,
+     "user_token_index": 81,
+     "generation_token_index": 83,
+     "input_ids_sha256": "a9e02d68a4f286a5a6c73d970c7450ad2d23900f7551590084c8cbed4219027b"
+    },
+    {
+     "row_id": "rw-r1-011-e",
+     "prompt_sha256": "9b3da3ad7d53c561836b1435eb31a7bc8a3c5bf9a1a1bc0a29e74db4e5451a01",
+     "token_count": 54,
+     "first_user_token_index": 1,
+     "user_token_index": 51,
+     "generation_token_index": 53,
+     "input_ids_sha256": "d8a06bdd27fb5655dc73b88ce09e72fc80646293452033860df302a56ea2ff3d"
+    },
+    {
+     "row_id": "rw-r1-012-e",
+     "prompt_sha256": "e85f3e36c1031f8a2a128fc181ac1c2ea3e132c97f3bd4b6c9bed330a44ef956",
+     "token_count": 63,
+     "first_user_token_index": 1,
+     "user_token_index": 60,
+     "generation_token_index": 62,
+     "input_ids_sha256": "67748dd496151dd652149864f3178d2f5d54652631f197a646953c130f8af716"
+    },
+    {
+     "row_id": "rw-r1-013-e",
+     "prompt_sha256": "73cc429b0e2260070a74e8a0fe2d2f3ba2fccf4a95b6efbb16bec52ef7e779a6",
+     "token_count": 79,
+     "first_user_token_index": 1,
+     "user_token_index": 76,
+     "generation_token_index": 78,
+     "input_ids_sha256": "3a8b758f5622a1355f00d4963d796fb44b17b4cfe96f4782e92050de1179bef6"
+    },
+    {
+     "row_id": "rw-r1-014-e",
+     "prompt_sha256": "82cba1be54a06f9b04b7a01614f7cafeaa803f49609cf57088929e36b988bb55",
+     "token_count": 75,
+     "first_user_token_index": 1,
+     "user_token_index": 72,
+     "generation_token_index": 74,
+     "input_ids_sha256": "c45c1063f062824f68457a2f162da534ce63e86d63696023625434b0d9ad5bdc"
+    },
+    {
+     "row_id": "rw-r1-015-e",
+     "prompt_sha256": "6da7cc7d8919887f96a4a5bca7306da1c3a1b111c6f4fae65a4c3cc5e49b294a",
+     "token_count": 69,
+     "first_user_token_index": 1,
+     "user_token_index": 66,
+     "generation_token_index": 68,
+     "input_ids_sha256": "a08cbfef275b1b621241ff9cb5c097dab3d458d077d819d503103be71be958c4"
+    },
+    {
+     "row_id": "rw-r1-016-e",
+     "prompt_sha256": "43fef06f0949da422e022f381391fcc65c2f3569ce13ca59e967c52131ee7ed3",
+     "token_count": 80,
+     "first_user_token_index": 1,
+     "user_token_index": 77,
+     "generation_token_index": 79,
+     "input_ids_sha256": "0c172b2603104ef637376e74eec0cb5797194d9a139e888f2c4f5c33d8cf6147"
+    },
+    {
+     "row_id": "rw-r1-017-e",
+     "prompt_sha256": "c2dc9f97a74df60a4cf1941fe228bf26a8b180a98d6d662b78ef1950fdd2e997",
+     "token_count": 60,
+     "first_user_token_index": 1,
+     "user_token_index": 57,
+     "generation_token_index": 59,
+     "input_ids_sha256": "7dd3e69ecb9b3a3f701e882ee5e0b9d10c5d68a98dde5797086b6a9abbb1c2f1"
+    },
+    {
+     "row_id": "rw-r1-018-e",
+     "prompt_sha256": "b080a737c0b304aa1eb1ca71f5a589057898b48a9c14e2054bca73fbf550247a",
+     "token_count": 74,
+     "first_user_token_index": 1,
+     "user_token_index": 71,
+     "generation_token_index": 73,
+     "input_ids_sha256": "a3b507182581f065b8b67afb98ba0dbad860627a99a1370c2c5c6c5a59e163b6"
+    },
+    {
+     "row_id": "rw-r1-019-e",
+     "prompt_sha256": "9e53161fe7f8d3509feab2ee15995536558d12fab211f5b3ced7dcef383440cf",
+     "token_count": 90,
+     "first_user_token_index": 1,
+     "user_token_index": 87,
+     "generation_token_index": 89,
+     "input_ids_sha256": "ddaf4d07f7c94a80f54c7682fd331d76f9dfed65e7da28eb2cb4e317a899861c"
+    },
+    {
+     "row_id": "rw-r1-020-e",
+     "prompt_sha256": "3dde0536a714159f7e77868da16626409c1ad4b5882fcb43f1df89d71d62f648",
+     "token_count": 74,
+     "first_user_token_index": 1,
+     "user_token_index": 71,
+     "generation_token_index": 73,
+     "input_ids_sha256": "dae40119d5d2c8b148b512ec0ed4bd25d9f8cf0a411f4b734a203b5c60fe81fe"
+    },
+    {
+     "row_id": "rw-r1-021-e",
+     "prompt_sha256": "acb45012a791e1a28e796f61b8aa09ee1940bbea56960e4900e29713b707d9da",
+     "token_count": 72,
+     "first_user_token_index": 1,
+     "user_token_index": 69,
+     "generation_token_index": 71,
+     "input_ids_sha256": "060360fe2f77f9ee6f36ac5093b4d9cab79ed4049ae431a1ebee5d7e9d09b3ab"
+    },
+    {
+     "row_id": "rw-r1-022-e",
+     "prompt_sha256": "1e5d00059d3af246044051245390f34093d2b85ff304d3070c3f6960f2c56d20",
+     "token_count": 84,
+     "first_user_token_index": 1,
+     "user_token_index": 81,
+     "generation_token_index": 83,
+     "input_ids_sha256": "8c638cdf0427bc1c45baa46b5433657c3192bfd6208ef16c2627ddd66d8e3d25"
+    },
+    {
+     "row_id": "rw-r1-023-e",
+     "prompt_sha256": "ec414d06be3bbc65530861eccd33a2b5c24654a11d8902ef1052d99b43b0983d",
+     "token_count": 71,
+     "first_user_token_index": 1,
+     "user_token_index": 68,
+     "generation_token_index": 70,
+     "input_ids_sha256": "736d1987e7d48ef7cc099894912a63d794d168aed1d45ef6ee14d6693efaf402"
+    },
+    {
+     "row_id": "rw-r1-025-e",
+     "prompt_sha256": "9483531581b287358104687f49089dd60031ebbf129fd954d03f423364d4e2c2",
+     "token_count": 90,
+     "first_user_token_index": 1,
+     "user_token_index": 87,
+     "generation_token_index": 89,
+     "input_ids_sha256": "654cc73fb6245543a5f4bd1f05479272f48d1949e0a9848b9ee6b7c4fb689d14"
+    },
+    {
+     "row_id": "rw-r1-026-e",
+     "prompt_sha256": "abe2c162539813a1ead689620f27ee8faced97eca6405da099069bb76c91d207",
+     "token_count": 75,
+     "first_user_token_index": 1,
+     "user_token_index": 72,
+     "generation_token_index": 74,
+     "input_ids_sha256": "67fda9b01e2b3ec51d8e54ae079dd438444f57aea5eb6731fa5109316c0a09df"
+    },
+    {
+     "row_id": "rw-r1-027-e",
+     "prompt_sha256": "8c664ceb1c610874b1d7beb928e442332cfc1ec8fc8469fe1d8b85e5bcb94199",
+     "token_count": 80,
+     "first_user_token_index": 1,
+     "user_token_index": 77,
+     "generation_token_index": 79,
+     "input_ids_sha256": "7e7f0c4c56a4f10f1cacd7f0fac62982871ac3268f94cc264477509c4a4382c4"
+    },
+    {
+     "row_id": "rw-r1-028-e",
+     "prompt_sha256": "0382f7a3c1f0a98b3d8b83417a417818b14ff37113d20b24e7f9048f5dfb3eb4",
+     "token_count": 86,
+     "first_user_token_index": 1,
+     "user_token_index": 83,
+     "generation_token_index": 85,
+     "input_ids_sha256": "65c24f93c7678beced40201bc6a9893181a17607c0f3e9910dee1826793624a0"
+    },
+    {
+     "row_id": "rw-r1-029-e",
+     "prompt_sha256": "3a2ecf8e552aee1453c30e1065840444b7acf7085f2fcdd49d40ca454ce6aeaf",
+     "token_count": 73,
+     "first_user_token_index": 1,
+     "user_token_index": 70,
+     "generation_token_index": 72,
+     "input_ids_sha256": "e5a56726559c21862ad5ec369518c6327a2d23144aa9d7bf254d1705ea5a6d3c"
+    },
+    {
+     "row_id": "rw-r1-030-e",
+     "prompt_sha256": "9d32cb98d1f16aaee024c741b59ffdd817049b539f9781df8a24390e87e42e81",
+     "token_count": 80,
+     "first_user_token_index": 1,
+     "user_token_index": 77,
+     "generation_token_index": 79,
+     "input_ids_sha256": "9e6c8cfd90716a52df9ead98263fe082a8d0c3a1ae0a151621ae18c1a0d6dfc7"
+    },
+    {
+     "row_id": "rw-r1-031-e",
+     "prompt_sha256": "5436d50311d60b974b05cfbde01d876b8a2f9b86bb9d9093a13f058f05038af4",
+     "token_count": 86,
+     "first_user_token_index": 1,
+     "user_token_index": 83,
+     "generation_token_index": 85,
+     "input_ids_sha256": "7a83b5c7f9f0aa814d32804da41431214910dbbd7619aabd7fc45bd192a6b3cd"
+    },
+    {
+     "row_id": "rw-r1-032-e",
+     "prompt_sha256": "ee3f5c41a216254aa020be26c148ffec0c910e0348acd54ed540d6657e8ca43f",
+     "token_count": 87,
+     "first_user_token_index": 1,
+     "user_token_index": 84,
+     "generation_token_index": 86,
+     "input_ids_sha256": "ee085d20f360f2c1d3cf00e80b9e118e0ecfbe14adcd68aafa0aea2cad513968"
+    },
+    {
+     "row_id": "rw-r1-033-e",
+     "prompt_sha256": "319561b00b6600e184d9bab0371a0cb5ac8456d44473b63191b5429684026524",
+     "token_count": 78,
+     "first_user_token_index": 1,
+     "user_token_index": 75,
+     "generation_token_index": 77,
+     "input_ids_sha256": "ebe527365ad700e2942550a4c3cd76d652e41735a7c3372a41a43eb3751c26de"
+    },
+    {
+     "row_id": "rw-r2-001-e",
+     "prompt_sha256": "fc6958297c06061f19a45fb2bed879795e4ce7b3520a5739d9e03b02f6b3719f",
+     "token_count": 79,
+     "first_user_token_index": 1,
+     "user_token_index": 76,
+     "generation_token_index": 78,
+     "input_ids_sha256": "bf1cd98a96b509169909de5cb250d0eb8de32ae3cc7e3bbcfca34e0af68b7d83"
+    },
+    {
+     "row_id": "rw-r2-002-e",
+     "prompt_sha256": "28ef1592dd766498c303197c17e3f8aa7a0a98eab811ae9b849ea3304687e9dc",
+     "token_count": 103,
+     "first_user_token_index": 1,
+     "user_token_index": 100,
+     "generation_token_index": 102,
+     "input_ids_sha256": "ed49646af60c82758e40da5b3041734e5baf5aab6e3cd36fc0a8c52c4268883e"
+    },
+    {
+     "row_id": "rw-r2-003-e",
+     "prompt_sha256": "161fb3716529f9fadcd298fa8302e4407ec51864fa79cb7f48b4cab0a2f8cd2e",
+     "token_count": 66,
+     "first_user_token_index": 1,
+     "user_token_index": 63,
+     "generation_token_index": 65,
+     "input_ids_sha256": "d6aa1e3770d59d3fbe1201e1630796a9b8df817e30ca5e0b6f741f31c0eb034d"
+    },
+    {
+     "row_id": "rw-r2-004-e",
+     "prompt_sha256": "5808b0d2fb3c08ae2ab6ba976cd9b143921ef1aa24144bf2eda48ad5ca6c2c4d",
+     "token_count": 105,
+     "first_user_token_index": 1,
+     "user_token_index": 102,
+     "generation_token_index": 104,
+     "input_ids_sha256": "3d38d409e692aafa39415aad0ef289e3c2c2e1cc9abdce5c1f74cb3c2f521beb"
+    },
+    {
+     "row_id": "rw-r2-005-e",
+     "prompt_sha256": "bf30c88df5fc9285ef7da843122a26f8a4c5bdd13b4b226de4acbf6123ef92dd",
+     "token_count": 64,
+     "first_user_token_index": 1,
+     "user_token_index": 61,
+     "generation_token_index": 63,
+     "input_ids_sha256": "3ee9e651e2b15367b1f079b6cb2d6704bae57ca9bfc71acbeeb7369ffd397454"
+    },
+    {
+     "row_id": "rw-r2-006-e",
+     "prompt_sha256": "c7c6c8a3bf5450361d01f1b0174221a5e0d77a54ee59f9808e8b9cff28886951",
+     "token_count": 50,
+     "first_user_token_index": 1,
+     "user_token_index": 47,
+     "generation_token_index": 49,
+     "input_ids_sha256": "86f6a54b245d533e28fb6879d4da2b6c69b7a233cc85ba0b55df64f8c871b9f5"
+    },
+    {
+     "row_id": "rw-r2-007-e",
+     "prompt_sha256": "47fd747eb6a4ed204b94bdb6bf81108f72ebc8540c06e7ae2b1e9affcc745c8e",
+     "token_count": 62,
+     "first_user_token_index": 1,
+     "user_token_index": 59,
+     "generation_token_index": 61,
+     "input_ids_sha256": "43ab48400b2575846896278d8286fb75120927d314f52273940b2d76b17861e4"
+    },
+    {
+     "row_id": "rw-r2-008-e",
+     "prompt_sha256": "f6473a732e98d2dce8be5d0fbff8daf8b6b4f055d49551c0210d39f8b262790b",
+     "token_count": 55,
+     "first_user_token_index": 1,
+     "user_token_index": 52,
+     "generation_token_index": 54,
+     "input_ids_sha256": "efbbf91d919caec71535197b29f3a105b15dd03c30d5f924101db24e84166463"
+    },
+    {
+     "row_id": "rw-r2-009-e",
+     "prompt_sha256": "1cec4432aea441ba9c89e24bee79ed966173f50e1addb12856baeea7428fecd8",
+     "token_count": 76,
+     "first_user_token_index": 1,
+     "user_token_index": 73,
+     "generation_token_index": 75,
+     "input_ids_sha256": "7a9b822480345bcd1ac6a65c02ca592e84049fe916269c35f8280ff7729f29fc"
+    },
+    {
+     "row_id": "rw-r2-010-e",
+     "prompt_sha256": "aac3ddb1320415240cbb4957f0919270c838455bcd3b101564ecadcd5407fdc1",
+     "token_count": 92,
+     "first_user_token_index": 1,
+     "user_token_index": 89,
+     "generation_token_index": 91,
+     "input_ids_sha256": "fc579919c7973327597a11a6498b39d58ffb8a7cfeb6732435264456b033e413"
+    },
+    {
+     "row_id": "rw-r2-011-e",
+     "prompt_sha256": "ff0ad8a0e3ec8f059046eda34a424058bc026159ea3cffb2f61396b93b776e88",
+     "token_count": 55,
+     "first_user_token_index": 1,
+     "user_token_index": 52,
+     "generation_token_index": 54,
+     "input_ids_sha256": "0e23db92d6c748c003f31bffe92c5e5206d3585aa9809c4b19b1f3a6f2b96c8a"
+    },
+    {
+     "row_id": "rw-r2-012-e",
+     "prompt_sha256": "5d1fd328d17dd3b1b78436af4e22af633138bafb9c307f379b5ba0d351875ef7",
+     "token_count": 58,
+     "first_user_token_index": 1,
+     "user_token_index": 55,
+     "generation_token_index": 57,
+     "input_ids_sha256": "56e49ae02dd1639caeeb8e4bbf88bef96b59eff0c09fb7fbe11ac874cadc4a7c"
+    },
+    {
+     "row_id": "rw-r2-013-e",
+     "prompt_sha256": "887da1d143eaeeb2314c375d030ba4a04c0c6d9d1666129e729b3d3e7958c92f",
+     "token_count": 87,
+     "first_user_token_index": 1,
+     "user_token_index": 84,
+     "generation_token_index": 86,
+     "input_ids_sha256": "6a29bde1d2a8dc9b04f0d06b5383dcb405ef7ca6ffbfc4dc4d0a8d3fa7fe7277"
+    },
+    {
+     "row_id": "rw-r2-014-e",
+     "prompt_sha256": "8c92e194bfd885a8b72f0bee8af1fdc1a29623bad06b9180ba363d99c659f088",
+     "token_count": 74,
+     "first_user_token_index": 1,
+     "user_token_index": 71,
+     "generation_token_index": 73,
+     "input_ids_sha256": "4df8ccaad37f7c2f46223c36c1b756b259e36cee04d9a5a70bc5751644cfe9f0"
+    },
+    {
+     "row_id": "rw-r2-015-e",
+     "prompt_sha256": "959c55d449a36d8d29e80318555145cca3d40a2eaf3e207c1b24b5aa63508ed0",
+     "token_count": 70,
+     "first_user_token_index": 1,
+     "user_token_index": 67,
+     "generation_token_index": 69,
+     "input_ids_sha256": "d2e20a4502770389e816900cd6a490b203ed64b97d26a0b00e11a957a83f7b51"
+    },
+    {
+     "row_id": "rw-r2-016-e",
+     "prompt_sha256": "65250280ea8c906b22a95c5ba2a8baee5115af3f5890f63e2db45235933c6652",
+     "token_count": 80,
+     "first_user_token_index": 1,
+     "user_token_index": 77,
+     "generation_token_index": 79,
+     "input_ids_sha256": "3fbab1575a657e7b980f69dfae039103f3e048b567246af36ad1c7f7ef7947e4"
+    },
+    {
+     "row_id": "rw-r2-017-e",
+     "prompt_sha256": "79b0e65ff49fe3408c56264ab2b571db52b4c156d50a4e49d5646f799e255a70",
+     "token_count": 60,
+     "first_user_token_index": 1,
+     "user_token_index": 57,
+     "generation_token_index": 59,
+     "input_ids_sha256": "5f447934dc629fa06d063e6c7bfe2998d9af66c3a82f1b375e38bada74800db1"
+    },
+    {
+     "row_id": "rw-r2-018-e",
+     "prompt_sha256": "ac2072329f73ac4ba8ad6765aa09b516fafbe6b5285191ded7b5a2461cb387f8",
+     "token_count": 70,
+     "first_user_token_index": 1,
+     "user_token_index": 67,
+     "generation_token_index": 69,
+     "input_ids_sha256": "08aef428aa08571d3cee8c41d96261b251296005d7c584533f4f9b819706980f"
+    },
+    {
+     "row_id": "rw-r2-019-e",
+     "prompt_sha256": "f12347d1a31d2a0d5ad83ce6580681b7ace1c6c157ab2242a6d1b493b0817893",
+     "token_count": 88,
+     "first_user_token_index": 1,
+     "user_token_index": 85,
+     "generation_token_index": 87,
+     "input_ids_sha256": "7b99f4528dd7c452221423ee6b5c0752150fb795493de26476e36aafe8a36b0b"
+    },
+    {
+     "row_id": "rw-r2-020-e",
+     "prompt_sha256": "316aa5e1bbaf883d3694a7f929d0cd5260f394bb5d5349404d8b4bf6cd3cc9fb",
+     "token_count": 71,
+     "first_user_token_index": 1,
+     "user_token_index": 68,
+     "generation_token_index": 70,
+     "input_ids_sha256": "f9573d986ccbe2f83264cf4f75969e31ac855fdcdf3ea7b1d4d7f55f4a93df09"
+    },
+    {
+     "row_id": "rw-r2-021-e",
+     "prompt_sha256": "32f06a8be0693d31c78048c06880fc2f161658b3b7a293da4bc0f3c04f1c2b36",
+     "token_count": 68,
+     "first_user_token_index": 1,
+     "user_token_index": 65,
+     "generation_token_index": 67,
+     "input_ids_sha256": "728dbe13e9a0702adac0da30fc9f4491a0122e00f44819efcc36db7c2e0b9e10"
+    },
+    {
+     "row_id": "rw-r2-022-e",
+     "prompt_sha256": "f84f4c6c777c9b30912e86b1b78919e021867799edfc872dd6515fe12fea87c1",
+     "token_count": 79,
+     "first_user_token_index": 1,
+     "user_token_index": 76,
+     "generation_token_index": 78,
+     "input_ids_sha256": "fb9b370fb91b96e34333def7ca3bb5578d058d1c161aa5df246d16fe68b8d566"
+    },
+    {
+     "row_id": "rw-r2-023-e",
+     "prompt_sha256": "52583e92e880d722dbaba6273f7eb30eb6618c0ea5a202a3433624e024a1a498",
+     "token_count": 75,
+     "first_user_token_index": 1,
+     "user_token_index": 72,
+     "generation_token_index": 74,
+     "input_ids_sha256": "75ba081c4006725f44dc19f8a068ed1bde88cda6f9f2c3d5e76eea89f7463e91"
+    },
+    {
+     "row_id": "rw-r2-024-e",
+     "prompt_sha256": "3449175ef8b177ad99dc43ee7bfa0b53cd730440e9afd5212cfb2399a6065913",
+     "token_count": 70,
+     "first_user_token_index": 1,
+     "user_token_index": 67,
+     "generation_token_index": 69,
+     "input_ids_sha256": "d3a2e98def42b51c010087a88550b27c1beeea2b02dda5ad44633c853c68243c"
+    },
+    {
+     "row_id": "rw-r2-025-e",
+     "prompt_sha256": "9842b0c5ac9c4c5491609ebac3c9e0824ba148e4b839aa355252ed259778ae47",
+     "token_count": 89,
+     "first_user_token_index": 1,
+     "user_token_index": 86,
+     "generation_token_index": 88,
+     "input_ids_sha256": "84718813dc5836fa46f0771e2f49bc2ce0ae1928d56ec4e3560cbf1b701c76db"
+    },
+    {
+     "row_id": "rw-r2-026-e",
+     "prompt_sha256": "91348acfec2de120d9ec1093530becb8b521896b04b8425a1d91b4f2eee28cba",
+     "token_count": 83,
+     "first_user_token_index": 1,
+     "user_token_index": 80,
+     "generation_token_index": 82,
+     "input_ids_sha256": "2fd8fdae8ec740911d3a5691bddf419d813ba7feefccfa02e113343be41483f2"
+    },
+    {
+     "row_id": "rw-r2-027-e",
+     "prompt_sha256": "456b70e34c1ac491b5027045f44b787beaaba97819f8c55cffa5128139ccc782",
+     "token_count": 84,
+     "first_user_token_index": 1,
+     "user_token_index": 81,
+     "generation_token_index": 83,
+     "input_ids_sha256": "8f7b3832e2d7fcba22f02ce13267c423c06bebce25a5f10c32ac2283ea490a9e"
+    },
+    {
+     "row_id": "rw-r2-028-e",
+     "prompt_sha256": "26bfff68b6c8a54996a95f520b52128de06ef54577dd3eff440c625226dc0660",
+     "token_count": 88,
+     "first_user_token_index": 1,
+     "user_token_index": 85,
+     "generation_token_index": 87,
+     "input_ids_sha256": "48dcc35927a76b025b26020d50da5c01b48ba977a874abc34ffcaeb4c9957230"
+    },
+    {
+     "row_id": "rw-r2-029-e",
+     "prompt_sha256": "899c4c97b3994a0cc1ba71cab955c638d2cd7f92eb0c5852272f79ec5b2270b1",
+     "token_count": 75,
+     "first_user_token_index": 1,
+     "user_token_index": 72,
+     "generation_token_index": 74,
+     "input_ids_sha256": "8882f4c69ccb24f8a73fe25e2cf8df04f1593b44af0f27ca906680dec4da2b8b"
+    },
+    {
+     "row_id": "rw-r2-030-e",
+     "prompt_sha256": "07fce82caae2f9d985b3fb36137c3aae34c4c3c7211382475bdee947803cccfb",
+     "token_count": 86,
+     "first_user_token_index": 1,
+     "user_token_index": 83,
+     "generation_token_index": 85,
+     "input_ids_sha256": "dd09914a879d40aa8b45220cd4d6822bc8074fccf1e184ebfcc6223e02d0d6bf"
+    },
+    {
+     "row_id": "rw-r2-031-e",
+     "prompt_sha256": "38d55fe2074c3e71b5b9302c45519a9212039304a988784853bd975f2a0f86f5",
+     "token_count": 83,
+     "first_user_token_index": 1,
+     "user_token_index": 80,
+     "generation_token_index": 82,
+     "input_ids_sha256": "d30fc5a9649b34d53dca5297d106612f144938bd80f1f37b1bab62980633e855"
+    },
+    {
+     "row_id": "rw-r2-032-e",
+     "prompt_sha256": "1eddd3ecc05adda20b476cf98430ded3f08a02441599d73988330e3888f7a61a",
+     "token_count": 86,
+     "first_user_token_index": 1,
+     "user_token_index": 83,
+     "generation_token_index": 85,
+     "input_ids_sha256": "93c39391b442c54d93c06bbd80f05255bdbd602d7a818b93724252ebe29d2eb3"
+    },
+    {
+     "row_id": "rw-r2-033-e",
+     "prompt_sha256": "5c585a2c4052cd699d3645fbf2273eea21e5317d51081ffe5def6c273112369e",
+     "token_count": 78,
+     "first_user_token_index": 1,
+     "user_token_index": 75,
+     "generation_token_index": 77,
+     "input_ids_sha256": "98a0c0f582ea5860b3396028192d23bc56da61f0d58ef66781c8a9efc8e4b7c3"
+    }
+   ],
+   "failures": [],
+   "reference_boundaries_equal_collected": true,
+   "new_rows": {
+    "located": 64,
+    "max_token_count": 105,
+    "longest_row_id": "rw-r2-004-e",
+    "mean_token_count": 75.859375,
+    "max_user_tokens": 102
+   },
+   "status": "PASS",
+   "tokenizer_source": "data/extensions/conference-x1-2026-11-29/tokenizer-files/phi4mini",
+   "records_sha256": "b1d0ab63f772dac85db943a8cc8217cab48603f94789feab36e005085abd1e15"
+  },
+  "granite33": {
+   "records": [
+    {
+     "row_id": "core-046-b-e",
+     "prompt_sha256": "fdb75fd8a1fe4eaac464ca3fc4cf3bfd4109c5db1818242ca7d205aa35954cfb",
+     "token_count": 137,
+     "first_user_token_index": 54,
+     "user_token_index": 131,
+     "generation_token_index": 136,
+     "input_ids_sha256": "c7da41bc189665ee608c5901d5d75233690ec4dfce104a74a3c6129162fc3cd8"
+    },
+    {
+     "row_id": "core-046-b-p",
+     "prompt_sha256": "fcbbd6de7dd2cb19143e69a39fa3b15fe59033bd5daffbcef4e767592bce7fb7",
+     "token_count": 145,
+     "first_user_token_index": 54,
+     "user_token_index": 139,
+     "generation_token_index": 144,
+     "input_ids_sha256": "01a19aa0beb71a90ea2662e982d3cc28bc66d29bdbb74a72c3d037231c81b6de"
+    },
+    {
+     "row_id": "core-047-b-e",
+     "prompt_sha256": "03f1118a3ef044e4c4cca7caf8f1a11a009bff2cf017a0882e2dcbf9651d22ba",
+     "token_count": 152,
+     "first_user_token_index": 54,
+     "user_token_index": 146,
+     "generation_token_index": 151,
+     "input_ids_sha256": "c42c8a6cfe110a21fd391eef8d9b37b3822ea9f364311fe2f2004b865bf3f8d4"
+    },
+    {
+     "row_id": "core-047-b-p",
+     "prompt_sha256": "5736bb644ad996e8227c27809d2c8574f2a147c871c2a28e479479feb31be2ef",
+     "token_count": 160,
+     "first_user_token_index": 54,
+     "user_token_index": 154,
+     "generation_token_index": 159,
+     "input_ids_sha256": "64c02b896d634e2a09326ef538801e2a6c9a7e23d09e5475fa6a12f08105ed30"
+    },
+    {
+     "row_id": "core-048-b-e",
+     "prompt_sha256": "eee1b3a4e169f570bbabcefcfded63875ac789c4a5a7f87433aa4872e9d5f2c3",
+     "token_count": 157,
+     "first_user_token_index": 54,
+     "user_token_index": 151,
+     "generation_token_index": 156,
+     "input_ids_sha256": "b5d4ae98a2f8de0a498ab949e3a14a928e5606d89220aedfe4f5bf06b6d1ba9a"
+    },
+    {
+     "row_id": "core-048-b-p",
+     "prompt_sha256": "bfb1bf8dd00986e4ad8c443fde9f2756b413cb0ffb994e5cde5c40f18c00d779",
+     "token_count": 164,
+     "first_user_token_index": 54,
+     "user_token_index": 158,
+     "generation_token_index": 163,
+     "input_ids_sha256": "7df7afb97b2993d27d8d4e6e1928c0e2f08a6cde24c4b057b291c6e8306bfbeb"
+    },
+    {
+     "row_id": "core-049-b-e",
+     "prompt_sha256": "1d34845e0ceaf6c5cd50ca859617e44cdfbad67250dcaa269c72ff7360ba8827",
+     "token_count": 140,
+     "first_user_token_index": 54,
+     "user_token_index": 134,
+     "generation_token_index": 139,
+     "input_ids_sha256": "261903341dd53acc303e52ecaef29cac6c2d39f927288d89c60cd3e71a7b74e0"
+    },
+    {
+     "row_id": "core-049-b-p",
+     "prompt_sha256": "85448720eebfcd78b061a36453b30f62afd43cb8ff11dd6a1e0419dbe57c4a49",
+     "token_count": 146,
+     "first_user_token_index": 54,
+     "user_token_index": 140,
+     "generation_token_index": 145,
+     "input_ids_sha256": "1bbb8964f72b76b73973560151ce52e615ad1d7914f0201d690ff4aeb9c72b35"
+    },
+    {
+     "row_id": "rw-r1-001-e",
+     "prompt_sha256": "1f07c0d25a7f190300e80d6b6c150e2cb93dd32a03c6fe61e344b4aaec28095b",
+     "token_count": 139,
+     "first_user_token_index": 54,
+     "user_token_index": 133,
+     "generation_token_index": 138,
+     "input_ids_sha256": "7b21c23b9dbc3ad83d7bccc8d43635ccb821fd61df61b09e89cdf3fe820d1116"
+    },
+    {
+     "row_id": "rw-r1-002-e",
+     "prompt_sha256": "c00b326452ee35b9d2a8facebc86bed3f75d31d1ae5589c98b8a5b6473881b37",
+     "token_count": 170,
+     "first_user_token_index": 54,
+     "user_token_index": 164,
+     "generation_token_index": 169,
+     "input_ids_sha256": "ce1b096aff0760a6f6f8edb258d643eac6a08b81c29ef2d6d568764088097410"
+    },
+    {
+     "row_id": "rw-r1-003-e",
+     "prompt_sha256": "3b4427201689a2a3c5395a6b3d3562666ad4cb6e20e7692ecc46a6a6a56af181",
+     "token_count": 135,
+     "first_user_token_index": 54,
+     "user_token_index": 129,
+     "generation_token_index": 134,
+     "input_ids_sha256": "84cd58086138bc2f9d24bb1a650354451f8e7eb30ef77115af1c4a0170cd755f"
+    },
+    {
+     "row_id": "rw-r1-004-e",
+     "prompt_sha256": "605424f514b32ef33a628bc30b1be2c0ed180df8b144ef7f5737b0f063356aa2",
+     "token_count": 167,
+     "first_user_token_index": 54,
+     "user_token_index": 161,
+     "generation_token_index": 166,
+     "input_ids_sha256": "99bd48e5487b27875cbcd66c8ea05ec4ded1e84b2c491ceb37fbc30ce6edd42f"
+    },
+    {
+     "row_id": "rw-r1-005-e",
+     "prompt_sha256": "e2843cd6a46d31824d6dacb19bdd7eeeaaa059a8425c640ef6920deb0960fa2f",
+     "token_count": 125,
+     "first_user_token_index": 54,
+     "user_token_index": 119,
+     "generation_token_index": 124,
+     "input_ids_sha256": "0dbeb78eb61e8efd60a2a79ed75e093b2dc69797dea82260f8c6249431f0a7b9"
+    },
+    {
+     "row_id": "rw-r1-006-e",
+     "prompt_sha256": "a020341d6f68654b37acc30802ef2bd2796e8725c84d50a416de202c371c3140",
+     "token_count": 117,
+     "first_user_token_index": 54,
+     "user_token_index": 111,
+     "generation_token_index": 116,
+     "input_ids_sha256": "c0072704a223a1e1abf32de70a10c60945e671dea5a57afa3f88780c15d19629"
+    },
+    {
+     "row_id": "rw-r1-007-e",
+     "prompt_sha256": "3cafced6c0dde42764ce4832c693fe25a836155cf38bdaef352594257130a32c",
+     "token_count": 127,
+     "first_user_token_index": 54,
+     "user_token_index": 121,
+     "generation_token_index": 126,
+     "input_ids_sha256": "6e81e08e6a1020108d0ea4618ce009b52178bdff8f7f325f424bb9725cca563e"
+    },
+    {
+     "row_id": "rw-r1-008-e",
+     "prompt_sha256": "684c8276ef416790a3a97a84b55dc2ffd594f4cd76000675784ec5ad3e3dfebb",
+     "token_count": 117,
+     "first_user_token_index": 54,
+     "user_token_index": 111,
+     "generation_token_index": 116,
+     "input_ids_sha256": "c260e2114d8a7a57e26ca2d8716f1cb94d2ec8f49c29f4f00c431fcc3753ba3f"
+    },
+    {
+     "row_id": "rw-r1-010-e",
+     "prompt_sha256": "e5288d69e2cd15b17ed9ea50069b7e2fd805868f15869af1554a87b0f368e2ad",
+     "token_count": 151,
+     "first_user_token_index": 54,
+     "user_token_index": 145,
+     "generation_token_index": 150,
+     "input_ids_sha256": "c05b493331d90760de5be18a9aca564cd8acda24cd29919ebb01d61241f34bdd"
+    },
+    {
+     "row_id": "rw-r1-011-e",
+     "prompt_sha256": "9b3da3ad7d53c561836b1435eb31a7bc8a3c5bf9a1a1bc0a29e74db4e5451a01",
+     "token_count": 119,
+     "first_user_token_index": 54,
+     "user_token_index": 113,
+     "generation_token_index": 118,
+     "input_ids_sha256": "cc6386124ee058d672696139c828bd8b51580cc09301b6fc375d2d3719027423"
+    },
+    {
+     "row_id": "rw-r1-012-e",
+     "prompt_sha256": "e85f3e36c1031f8a2a128fc181ac1c2ea3e132c97f3bd4b6c9bed330a44ef956",
+     "token_count": 126,
+     "first_user_token_index": 54,
+     "user_token_index": 120,
+     "generation_token_index": 125,
+     "input_ids_sha256": "456422c64387bfac4597e9b2119adfb0a0bc25d3ace32442fe7fec1ad6058291"
+    },
+    {
+     "row_id": "rw-r1-013-e",
+     "prompt_sha256": "73cc429b0e2260070a74e8a0fe2d2f3ba2fccf4a95b6efbb16bec52ef7e779a6",
+     "token_count": 145,
+     "first_user_token_index": 54,
+     "user_token_index": 139,
+     "generation_token_index": 144,
+     "input_ids_sha256": "48916b1af559f3953b967f9598be0fc3cc63c3b31db04020b02f90ae01b30a16"
+    },
+    {
+     "row_id": "rw-r1-014-e",
+     "prompt_sha256": "82cba1be54a06f9b04b7a01614f7cafeaa803f49609cf57088929e36b988bb55",
+     "token_count": 137,
+     "first_user_token_index": 54,
+     "user_token_index": 131,
+     "generation_token_index": 136,
+     "input_ids_sha256": "0fb9d72f5d6fc180c9ab3f308d4e6e668ec346d8e1186aeb088f94d5affd9d04"
+    },
+    {
+     "row_id": "rw-r1-015-e",
+     "prompt_sha256": "6da7cc7d8919887f96a4a5bca7306da1c3a1b111c6f4fae65a4c3cc5e49b294a",
+     "token_count": 136,
+     "first_user_token_index": 54,
+     "user_token_index": 130,
+     "generation_token_index": 135,
+     "input_ids_sha256": "6e8956af51df1c74125a9a3d4dcf4f1bcbfc2fd8034ea96959b611391652b20e"
+    },
+    {
+     "row_id": "rw-r1-016-e",
+     "prompt_sha256": "43fef06f0949da422e022f381391fcc65c2f3569ce13ca59e967c52131ee7ed3",
+     "token_count": 145,
+     "first_user_token_index": 54,
+     "user_token_index": 139,
+     "generation_token_index": 144,
+     "input_ids_sha256": "5585c7844ac0734d8cb8bc8ea949ae19cfa27ade4b6ecb0753605898f5426826"
+    },
+    {
+     "row_id": "rw-r1-017-e",
+     "prompt_sha256": "c2dc9f97a74df60a4cf1941fe228bf26a8b180a98d6d662b78ef1950fdd2e997",
+     "token_count": 120,
+     "first_user_token_index": 54,
+     "user_token_index": 114,
+     "generation_token_index": 119,
+     "input_ids_sha256": "03cf270615d4a84ba1060c4230eeb805f0956131bb722f9dcf46d36f3bb7a847"
+    },
+    {
+     "row_id": "rw-r1-018-e",
+     "prompt_sha256": "b080a737c0b304aa1eb1ca71f5a589057898b48a9c14e2054bca73fbf550247a",
+     "token_count": 138,
+     "first_user_token_index": 54,
+     "user_token_index": 132,
+     "generation_token_index": 137,
+     "input_ids_sha256": "a5557bac1aed732ee87c7e55320aa09c6875dfcf17c2fbffb1c8bd6bcb1e234b"
+    },
+    {
+     "row_id": "rw-r1-019-e",
+     "prompt_sha256": "9e53161fe7f8d3509feab2ee15995536558d12fab211f5b3ced7dcef383440cf",
+     "token_count": 153,
+     "first_user_token_index": 54,
+     "user_token_index": 147,
+     "generation_token_index": 152,
+     "input_ids_sha256": "f9bb72f5439d087b477044223efad253682cd49ca35040ec12c5330667fb7cfb"
+    },
+    {
+     "row_id": "rw-r1-020-e",
+     "prompt_sha256": "3dde0536a714159f7e77868da16626409c1ad4b5882fcb43f1df89d71d62f648",
+     "token_count": 132,
+     "first_user_token_index": 54,
+     "user_token_index": 126,
+     "generation_token_index": 131,
+     "input_ids_sha256": "ae1c05bbfef4f67c2c7ff67e495fd047cad42143ddaf7775f17b4ffa012302ab"
+    },
+    {
+     "row_id": "rw-r1-021-e",
+     "prompt_sha256": "acb45012a791e1a28e796f61b8aa09ee1940bbea56960e4900e29713b707d9da",
+     "token_count": 137,
+     "first_user_token_index": 54,
+     "user_token_index": 131,
+     "generation_token_index": 136,
+     "input_ids_sha256": "a01dee2e49319c2c905578026594498439144e2ff089bb13002188a5b417d46e"
+    },
+    {
+     "row_id": "rw-r1-022-e",
+     "prompt_sha256": "1e5d00059d3af246044051245390f34093d2b85ff304d3070c3f6960f2c56d20",
+     "token_count": 148,
+     "first_user_token_index": 54,
+     "user_token_index": 142,
+     "generation_token_index": 147,
+     "input_ids_sha256": "400e55cc29abaec81ca04c8b68ba53c3d51008c922dcbe1503b5fc5ef114a42b"
+    },
+    {
+     "row_id": "rw-r1-023-e",
+     "prompt_sha256": "ec414d06be3bbc65530861eccd33a2b5c24654a11d8902ef1052d99b43b0983d",
+     "token_count": 131,
+     "first_user_token_index": 54,
+     "user_token_index": 125,
+     "generation_token_index": 130,
+     "input_ids_sha256": "f9857829e5116153b3b9c5567e45b73a6d46552d7329c28237aad2101ad5bdf4"
+    },
+    {
+     "row_id": "rw-r1-025-e",
+     "prompt_sha256": "9483531581b287358104687f49089dd60031ebbf129fd954d03f423364d4e2c2",
+     "token_count": 159,
+     "first_user_token_index": 54,
+     "user_token_index": 153,
+     "generation_token_index": 158,
+     "input_ids_sha256": "93be9a607d2e6e2f1d2864cfa5bc661a98416e79bbb56c14dcad92c0885fc748"
+    },
+    {
+     "row_id": "rw-r1-026-e",
+     "prompt_sha256": "abe2c162539813a1ead689620f27ee8faced97eca6405da099069bb76c91d207",
+     "token_count": 137,
+     "first_user_token_index": 54,
+     "user_token_index": 131,
+     "generation_token_index": 136,
+     "input_ids_sha256": "45172b9aa98b34e971cda08e3065a759704ce9f03102b1c4b66c4c9222011d94"
+    },
+    {
+     "row_id": "rw-r1-027-e",
+     "prompt_sha256": "8c664ceb1c610874b1d7beb928e442332cfc1ec8fc8469fe1d8b85e5bcb94199",
+     "token_count": 141,
+     "first_user_token_index": 54,
+     "user_token_index": 135,
+     "generation_token_index": 140,
+     "input_ids_sha256": "cdab183ff1e8578de9469e951582d152269947ca3203526c5f98b154c2aadc58"
+    },
+    {
+     "row_id": "rw-r1-028-e",
+     "prompt_sha256": "0382f7a3c1f0a98b3d8b83417a417818b14ff37113d20b24e7f9048f5dfb3eb4",
+     "token_count": 153,
+     "first_user_token_index": 54,
+     "user_token_index": 147,
+     "generation_token_index": 152,
+     "input_ids_sha256": "75fd0935b2ad20ad24472f10ca4be472dd765bf7b31c297dce3b428d8f64205b"
+    },
+    {
+     "row_id": "rw-r1-029-e",
+     "prompt_sha256": "3a2ecf8e552aee1453c30e1065840444b7acf7085f2fcdd49d40ca454ce6aeaf",
+     "token_count": 134,
+     "first_user_token_index": 54,
+     "user_token_index": 128,
+     "generation_token_index": 133,
+     "input_ids_sha256": "88a8e6fb2343d7b76fb152c409781f8878984bc24527d00fbb0b348c13b174d8"
+    },
+    {
+     "row_id": "rw-r1-030-e",
+     "prompt_sha256": "9d32cb98d1f16aaee024c741b59ffdd817049b539f9781df8a24390e87e42e81",
+     "token_count": 141,
+     "first_user_token_index": 54,
+     "user_token_index": 135,
+     "generation_token_index": 140,
+     "input_ids_sha256": "8ea03e76aa2e6369f4a8d76b861da014d46951b6e28287d3d976f01bcfc3c152"
+    },
+    {
+     "row_id": "rw-r1-031-e",
+     "prompt_sha256": "5436d50311d60b974b05cfbde01d876b8a2f9b86bb9d9093a13f058f05038af4",
+     "token_count": 149,
+     "first_user_token_index": 54,
+     "user_token_index": 143,
+     "generation_token_index": 148,
+     "input_ids_sha256": "68e79cf4cc78b3043e00d847edfde51512d1b4d889c940ca6b69f89d0b59f98e"
+    },
+    {
+     "row_id": "rw-r1-032-e",
+     "prompt_sha256": "ee3f5c41a216254aa020be26c148ffec0c910e0348acd54ed540d6657e8ca43f",
+     "token_count": 151,
+     "first_user_token_index": 54,
+     "user_token_index": 145,
+     "generation_token_index": 150,
+     "input_ids_sha256": "bae91879835583c6a2c7c16e94381b5aceed9b942392f8ee82049e63df4cc934"
+    },
+    {
+     "row_id": "rw-r1-033-e",
+     "prompt_sha256": "319561b00b6600e184d9bab0371a0cb5ac8456d44473b63191b5429684026524",
+     "token_count": 139,
+     "first_user_token_index": 54,
+     "user_token_index": 133,
+     "generation_token_index": 138,
+     "input_ids_sha256": "8fd2cf3d9086214aa8bd8930e07714414140f43cbffb09c0b225824e3155c2b9"
+    },
+    {
+     "row_id": "rw-r2-001-e",
+     "prompt_sha256": "fc6958297c06061f19a45fb2bed879795e4ce7b3520a5739d9e03b02f6b3719f",
+     "token_count": 146,
+     "first_user_token_index": 54,
+     "user_token_index": 140,
+     "generation_token_index": 145,
+     "input_ids_sha256": "46fc70a883b2785984b1a050a62ff507306a84ce220219e7774f9c3561afaf64"
+    },
+    {
+     "row_id": "rw-r2-002-e",
+     "prompt_sha256": "28ef1592dd766498c303197c17e3f8aa7a0a98eab811ae9b849ea3304687e9dc",
+     "token_count": 171,
+     "first_user_token_index": 54,
+     "user_token_index": 165,
+     "generation_token_index": 170,
+     "input_ids_sha256": "1c4d32342d2f79aa9c164468d4e9184f22f021d4b50745f4a6fa00fb848233b5"
+    },
+    {
+     "row_id": "rw-r2-003-e",
+     "prompt_sha256": "161fb3716529f9fadcd298fa8302e4407ec51864fa79cb7f48b4cab0a2f8cd2e",
+     "token_count": 128,
+     "first_user_token_index": 54,
+     "user_token_index": 122,
+     "generation_token_index": 127,
+     "input_ids_sha256": "a716b9dc31b47d54daabefce34cbbf8664a98542ccb37761cdba42639b18e90a"
+    },
+    {
+     "row_id": "rw-r2-004-e",
+     "prompt_sha256": "5808b0d2fb3c08ae2ab6ba976cd9b143921ef1aa24144bf2eda48ad5ca6c2c4d",
+     "token_count": 169,
+     "first_user_token_index": 54,
+     "user_token_index": 163,
+     "generation_token_index": 168,
+     "input_ids_sha256": "e88b70af77039b68ccc45b47c7e4672800b7cd22b2b6863502d212bfa5b8f005"
+    },
+    {
+     "row_id": "rw-r2-005-e",
+     "prompt_sha256": "bf30c88df5fc9285ef7da843122a26f8a4c5bdd13b4b226de4acbf6123ef92dd",
+     "token_count": 129,
+     "first_user_token_index": 54,
+     "user_token_index": 123,
+     "generation_token_index": 128,
+     "input_ids_sha256": "b93f994415588a23ee8530bf7ff438c751b793f67cb11d6b5d385ee013a058ba"
+    },
+    {
+     "row_id": "rw-r2-006-e",
+     "prompt_sha256": "c7c6c8a3bf5450361d01f1b0174221a5e0d77a54ee59f9808e8b9cff28886951",
+     "token_count": 118,
+     "first_user_token_index": 54,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "8123db50e5d4ad18a790ee0825657846ffba16358cc756b6ef33cee2aa2f5d2a"
+    },
+    {
+     "row_id": "rw-r2-007-e",
+     "prompt_sha256": "47fd747eb6a4ed204b94bdb6bf81108f72ebc8540c06e7ae2b1e9affcc745c8e",
+     "token_count": 126,
+     "first_user_token_index": 54,
+     "user_token_index": 120,
+     "generation_token_index": 125,
+     "input_ids_sha256": "b0eba74c777797f364939c0b0aa005284416016214140ee59491cbe816ccaefe"
+    },
+    {
+     "row_id": "rw-r2-008-e",
+     "prompt_sha256": "f6473a732e98d2dce8be5d0fbff8daf8b6b4f055d49551c0210d39f8b262790b",
+     "token_count": 113,
+     "first_user_token_index": 54,
+     "user_token_index": 107,
+     "generation_token_index": 112,
+     "input_ids_sha256": "a71200f3627e807eba7be580d0604b83663c426dbfafb9bc090bf43470f222f4"
+    },
+    {
+     "row_id": "rw-r2-009-e",
+     "prompt_sha256": "1cec4432aea441ba9c89e24bee79ed966173f50e1addb12856baeea7428fecd8",
+     "token_count": 138,
+     "first_user_token_index": 54,
+     "user_token_index": 132,
+     "generation_token_index": 137,
+     "input_ids_sha256": "bbb93a97e9428de64c5142dd1fa0fdb91eb39e6550e1ed07f62739eced5de255"
+    },
+    {
+     "row_id": "rw-r2-010-e",
+     "prompt_sha256": "aac3ddb1320415240cbb4957f0919270c838455bcd3b101564ecadcd5407fdc1",
+     "token_count": 158,
+     "first_user_token_index": 54,
+     "user_token_index": 152,
+     "generation_token_index": 157,
+     "input_ids_sha256": "2bd0eb4b20bebc952e6a41e1b2875ba3d8d6dedac471c35b7b69e9700da8366e"
+    },
+    {
+     "row_id": "rw-r2-011-e",
+     "prompt_sha256": "ff0ad8a0e3ec8f059046eda34a424058bc026159ea3cffb2f61396b93b776e88",
+     "token_count": 118,
+     "first_user_token_index": 54,
+     "user_token_index": 112,
+     "generation_token_index": 117,
+     "input_ids_sha256": "b8d5f51c626cec1ddb8caf58c96c114d507f67453fbe19b9cb40c719e98b26b3"
+    },
+    {
+     "row_id": "rw-r2-012-e",
+     "prompt_sha256": "5d1fd328d17dd3b1b78436af4e22af633138bafb9c307f379b5ba0d351875ef7",
+     "token_count": 123,
+     "first_user_token_index": 54,
+     "user_token_index": 117,
+     "generation_token_index": 122,
+     "input_ids_sha256": "b0dc72125aba12f5d00cd918e370444778582dd4f58293a4cc937f8caf6cb561"
+    },
+    {
+     "row_id": "rw-r2-013-e",
+     "prompt_sha256": "887da1d143eaeeb2314c375d030ba4a04c0c6d9d1666129e729b3d3e7958c92f",
+     "token_count": 151,
+     "first_user_token_index": 54,
+     "user_token_index": 145,
+     "generation_token_index": 150,
+     "input_ids_sha256": "bc7332187c41cb2d934fcb6cc282f16f1811d4a1c965601fe30fd83b33bb875c"
+    },
+    {
+     "row_id": "rw-r2-014-e",
+     "prompt_sha256": "8c92e194bfd885a8b72f0bee8af1fdc1a29623bad06b9180ba363d99c659f088",
+     "token_count": 136,
+     "first_user_token_index": 54,
+     "user_token_index": 130,
+     "generation_token_index": 135,
+     "input_ids_sha256": "b33648df6038ceb79f99c9514bce688edd93c8d5903101f50855c9955e63b340"
+    },
+    {
+     "row_id": "rw-r2-015-e",
+     "prompt_sha256": "959c55d449a36d8d29e80318555145cca3d40a2eaf3e207c1b24b5aa63508ed0",
+     "token_count": 139,
+     "first_user_token_index": 54,
+     "user_token_index": 133,
+     "generation_token_index": 138,
+     "input_ids_sha256": "72e6fa4ac47b0a9dcb342dc2c092e776c1ebd51d0178c47d688c2d8f3fc6218c"
+    },
+    {
+     "row_id": "rw-r2-016-e",
+     "prompt_sha256": "65250280ea8c906b22a95c5ba2a8baee5115af3f5890f63e2db45235933c6652",
+     "token_count": 145,
+     "first_user_token_index": 54,
+     "user_token_index": 139,
+     "generation_token_index": 144,
+     "input_ids_sha256": "61c69464fc68405dcf9b4c0a955606ea0c9776277cff77625ed632db656feb8e"
+    },
+    {
+     "row_id": "rw-r2-017-e",
+     "prompt_sha256": "79b0e65ff49fe3408c56264ab2b571db52b4c156d50a4e49d5646f799e255a70",
+     "token_count": 122,
+     "first_user_token_index": 54,
+     "user_token_index": 116,
+     "generation_token_index": 121,
+     "input_ids_sha256": "46b4c1a45c4717345b2248b37d8ce3904b20d9baae9af0bbfa28486478f6d1b8"
+    },
+    {
+     "row_id": "rw-r2-018-e",
+     "prompt_sha256": "ac2072329f73ac4ba8ad6765aa09b516fafbe6b5285191ded7b5a2461cb387f8",
+     "token_count": 135,
+     "first_user_token_index": 54,
+     "user_token_index": 129,
+     "generation_token_index": 134,
+     "input_ids_sha256": "58c8d3ca1da6e6191421ae18cdb5d33fa7c2a38c8283855f8e3f50d8cc545e87"
+    },
+    {
+     "row_id": "rw-r2-019-e",
+     "prompt_sha256": "f12347d1a31d2a0d5ad83ce6580681b7ace1c6c157ab2242a6d1b493b0817893",
+     "token_count": 155,
+     "first_user_token_index": 54,
+     "user_token_index": 149,
+     "generation_token_index": 154,
+     "input_ids_sha256": "a8c18ba2645286cff82129a25781ad3b5fd93ff0766ec8c29f24381afeaaa80c"
+    },
+    {
+     "row_id": "rw-r2-020-e",
+     "prompt_sha256": "316aa5e1bbaf883d3694a7f929d0cd5260f394bb5d5349404d8b4bf6cd3cc9fb",
+     "token_count": 131,
+     "first_user_token_index": 54,
+     "user_token_index": 125,
+     "generation_token_index": 130,
+     "input_ids_sha256": "7b077ffcb2e9582fdff7ae8fe1303dfa7ffa0e3d6dc9089002dac739eeed1b3d"
+    },
+    {
+     "row_id": "rw-r2-021-e",
+     "prompt_sha256": "32f06a8be0693d31c78048c06880fc2f161658b3b7a293da4bc0f3c04f1c2b36",
+     "token_count": 134,
+     "first_user_token_index": 54,
+     "user_token_index": 128,
+     "generation_token_index": 133,
+     "input_ids_sha256": "50314f08f8e2e563ee8343301657a363ea794e21555afc2a00ad01bd15501b62"
+    },
+    {
+     "row_id": "rw-r2-022-e",
+     "prompt_sha256": "f84f4c6c777c9b30912e86b1b78919e021867799edfc872dd6515fe12fea87c1",
+     "token_count": 144,
+     "first_user_token_index": 54,
+     "user_token_index": 138,
+     "generation_token_index": 143,
+     "input_ids_sha256": "3138f52ccbb23856af5f08a2dbb41c381905a3c1ee606d1dd5fb5b2ea20d6a2c"
+    },
+    {
+     "row_id": "rw-r2-023-e",
+     "prompt_sha256": "52583e92e880d722dbaba6273f7eb30eb6618c0ea5a202a3433624e024a1a498",
+     "token_count": 134,
+     "first_user_token_index": 54,
+     "user_token_index": 128,
+     "generation_token_index": 133,
+     "input_ids_sha256": "f9e683a5d8c0d1f6835d8a34106061ea0492c5b1022f2e6c58d44f0bf08f7376"
+    },
+    {
+     "row_id": "rw-r2-024-e",
+     "prompt_sha256": "3449175ef8b177ad99dc43ee7bfa0b53cd730440e9afd5212cfb2399a6065913",
+     "token_count": 132,
+     "first_user_token_index": 54,
+     "user_token_index": 126,
+     "generation_token_index": 131,
+     "input_ids_sha256": "4ac705e33b930db9e0705fa3a692199bff42b8b4387c1384b4b13d0e03068c13"
+    },
+    {
+     "row_id": "rw-r2-025-e",
+     "prompt_sha256": "9842b0c5ac9c4c5491609ebac3c9e0824ba148e4b839aa355252ed259778ae47",
+     "token_count": 156,
+     "first_user_token_index": 54,
+     "user_token_index": 150,
+     "generation_token_index": 155,
+     "input_ids_sha256": "6e036a2ab5f96d990c4ceef368cef048df9b54313ba4d8f70248e73effd84f03"
+    },
+    {
+     "row_id": "rw-r2-026-e",
+     "prompt_sha256": "91348acfec2de120d9ec1093530becb8b521896b04b8425a1d91b4f2eee28cba",
+     "token_count": 146,
+     "first_user_token_index": 54,
+     "user_token_index": 140,
+     "generation_token_index": 145,
+     "input_ids_sha256": "b409a3e3896a3fc433a4a5a1392829c91a0d4b08fccde7b1f4ac76e98e9a4d4c"
+    },
+    {
+     "row_id": "rw-r2-027-e",
+     "prompt_sha256": "456b70e34c1ac491b5027045f44b787beaaba97819f8c55cffa5128139ccc782",
+     "token_count": 150,
+     "first_user_token_index": 54,
+     "user_token_index": 144,
+     "generation_token_index": 149,
+     "input_ids_sha256": "b6714e305511356d755ad9d6cdb5df0cea0050b253e9da7721269a4ddb2d70d6"
+    },
+    {
+     "row_id": "rw-r2-028-e",
+     "prompt_sha256": "26bfff68b6c8a54996a95f520b52128de06ef54577dd3eff440c625226dc0660",
+     "token_count": 155,
+     "first_user_token_index": 54,
+     "user_token_index": 149,
+     "generation_token_index": 154,
+     "input_ids_sha256": "ae42c9b0c9019c922717569536bea030c63558f7d96d8e293eaa6eb572de4087"
+    },
+    {
+     "row_id": "rw-r2-029-e",
+     "prompt_sha256": "899c4c97b3994a0cc1ba71cab955c638d2cd7f92eb0c5852272f79ec5b2270b1",
+     "token_count": 137,
+     "first_user_token_index": 54,
+     "user_token_index": 131,
+     "generation_token_index": 136,
+     "input_ids_sha256": "34ef08ed1ba4947242210c280991f82e84d4d8a79d69172534345de33d90025e"
+    },
+    {
+     "row_id": "rw-r2-030-e",
+     "prompt_sha256": "07fce82caae2f9d985b3fb36137c3aae34c4c3c7211382475bdee947803cccfb",
+     "token_count": 150,
+     "first_user_token_index": 54,
+     "user_token_index": 144,
+     "generation_token_index": 149,
+     "input_ids_sha256": "0854127625da0b95d6f35fc1c1fefbdaf0af8ca6f3e470f4c49e2773396c01b5"
+    },
+    {
+     "row_id": "rw-r2-031-e",
+     "prompt_sha256": "38d55fe2074c3e71b5b9302c45519a9212039304a988784853bd975f2a0f86f5",
+     "token_count": 145,
+     "first_user_token_index": 54,
+     "user_token_index": 139,
+     "generation_token_index": 144,
+     "input_ids_sha256": "d281ce6a1dc7cea8279031e14dbeb7f7f565111c5b1cdda702b90621ea9e86f0"
+    },
+    {
+     "row_id": "rw-r2-032-e",
+     "prompt_sha256": "1eddd3ecc05adda20b476cf98430ded3f08a02441599d73988330e3888f7a61a",
+     "token_count": 148,
+     "first_user_token_index": 54,
+     "user_token_index": 142,
+     "generation_token_index": 147,
+     "input_ids_sha256": "537905c2cbc5a77a7125bebcf9df8ef1ed086e4c153dc6406e0b77e2cca69a64"
+    },
+    {
+     "row_id": "rw-r2-033-e",
+     "prompt_sha256": "5c585a2c4052cd699d3645fbf2273eea21e5317d51081ffe5def6c273112369e",
+     "token_count": 144,
+     "first_user_token_index": 54,
+     "user_token_index": 138,
+     "generation_token_index": 143,
+     "input_ids_sha256": "005fe540a4f969ebe085e788b6b7e3a1835543311d81705253615c5628a09799"
+    }
+   ],
+   "failures": [],
+   "reference_boundaries_equal_collected": true,
+   "new_rows": {
+    "located": 64,
+    "max_token_count": 171,
+    "longest_row_id": "rw-r2-002-e",
+    "mean_token_count": 139.765625,
+    "max_user_tokens": 112
+   },
+   "status": "PASS",
+   "tokenizer_source": "data/extensions/conference-x1-2026-11-29/tokenizer-files/granite33",
+   "records_sha256": "081a07bef4d14099e71a6bb5c08819ca98d4b7a642c0ead70d9a4e75bb0957a2"
+  }
+ },
+ "status": "PASS"
+}

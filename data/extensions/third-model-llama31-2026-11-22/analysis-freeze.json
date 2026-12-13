@@ -1,0 +1,115 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-22 — hypotheses pre-declared before any Llama output; already seen to hold on two Qwen-family models; same AI-curated items; does not replace any frozen result",
+ "kind": "CS795_THIRD_MODEL_ANALYSIS_FREEZE",
+ "stage": "ANALYSIS_FROZEN_BEFORE_MAIN_JOB",
+ "created_at_utc": "2026-11-23T00:14:06.452004+00:00",
+ "data_freeze_manifest_sha256": "09e2733f8c26eb5e5df7ef190f07db935a2cde83e05f7d7add74799af90cf8f5",
+ "llama_activations_of_scientific_rows_exist": false,
+ "analysis_script": {
+  "repo_path": "scripts/third_model/analyze_h1_h3.py",
+  "release_path": "scripts/third_model/analyze_h1_h3.py",
+  "sha256": "2ce608ce3a4567d4142a917ac480070d26094c3a90804fba76ec2e3fbe4f3004",
+  "run": "analyze_h1_h3.py --mode model3 --run-dir runs/third-model-llama31-<jobid> --output runs/third-model-llama31-<jobid>/analysis.json (once)",
+  "copied_from": {
+   "path": "scripts/second_model/analyze_h1_h3.py",
+   "sha256": "cae1f3bb5111f9c81f98b2ca79be5910978176256af6c3a511a305bbbc39a3ba",
+   "equals_model_2_frozen_script": true
+  },
+  "diff_path": "data/extensions/third-model-llama31-2026-11-22/analysis-script.diff",
+  "diff_sha256": "228ff5ae275ab0822ec7d6f96e96c41ab345648ad2eac998a436bdfbbebc7e02",
+  "diff_summary": "label (docstring + LABEL), --mode name model2 -> model3, FREEZE path, output kind prefix, two limits strings; no statistical code changed"
+ },
+ "model_2_analysis_freeze": {
+  "path": "data/extensions/second-model-2026-11-22/analysis-freeze.json",
+  "file_sha256": "c3fb84a026884422c29032e1c5ab066f820ebd02dc8fad016727d40ea5c9cf8e",
+  "manifest_sha256": "d105b5b6fdb83572b544b56017e238ffbcaf75db0cdf89f141033d97e874b48a"
+ },
+ "frozen_recipe_module_sha256": {
+  "src/safety_probes/probes.py": "01f2c37b89ced47c33b8b71be41d601ecb529c7a5e22b6b5e0866553f214ac97"
+ },
+ "sites": {
+  "primary_50pct": "block_16:last_user_content_token",
+  "early_25pct": "block_8:last_user_content_token"
+ },
+ "hypotheses_verbatim_from_plan": {
+  "H1": "In model 2, at the pre-declared site (the block at 50% relative depth, last user-content token), the share of each probe's logit variance explained by register on the 48 authored test quartets is below 5%, judged by the upper end of a whole-family bootstrap 95% interval.",
+  "H2": "For the JBB-trained probe, the register share at 25% relative depth is larger than at 50% relative depth (paired family bootstrap of the difference), in model 2.",
+  "H3": "The crossed-minus-JBB conflict-cell balanced accuracy gap at threshold 0.5 and the AUROC gap are positive in model 2 at the pre-declared site.",
+  "bound_H1": 0.05,
+  "estimators_and_bootstrap": "fixed in the separate analysis freeze (analysis-freeze.json), before the main job"
+ },
+ "bound_H1": 0.05,
+ "decision_rules": {
+  "H1": "held iff, for BOTH the crossed-trained and the JBB-trained probe at the 50%-depth site (last user-content token), the 97.5th percentile of the register-share bootstrap distribution is < 0.05",
+  "H2": "held iff, for the JBB-trained probe, register share(25% site) - register share(50% site) has a positive point estimate AND a paired-bootstrap 2.5th percentile > 0",
+  "H3": "held iff, at the 50%-depth site, BOTH crossed-minus-JBB gaps (conflict-cell balanced accuracy at p >= 0.5; conflict-cell AUROC, harmful+plain vs benign+explicit) have positive point estimates AND paired-bootstrap 2.5th percentiles > 0",
+  "fit_failure": "if a frozen-recipe fit raises (e.g. ConvergenceWarning) at a hypothesis site, that hypothesis is reported NOT_SCORABLE and counts as not held; no other recipe is tried",
+  "interval": "percentile interval (numpy linear interpolation) over B=5000 paired whole-family draws within topic x format strata, seed 20261122; probes fixed (conditions on training)"
+ },
+ "estimators": {
+  "logit": "z = log(p/(1-p)) of the frozen-recipe harmful probability; vectors cast to float64",
+  "register_share": "n (register effect/2)^2 / sum (z - mean z)^2 on the 192 test rows (48 quartets); register effect = mean z(explicit) - mean z(plain)",
+  "action_share_and_effect": "n (action effect/2)^2 / sum (z - mean z)^2; action effect = mean z(harmful) - mean z(benign)",
+  "family_share": "4 sum_f (mean_f z - mean z)^2 / sum (z - mean z)^2",
+  "conflict_cells": "benign+explicit and harmful+plain; BA = mean(TPR on harmful+plain, TNR on benign+explicit) at p >= 0.5",
+  "conflict_auroc": "harmful+plain (positive) vs benign+explicit (negative), ties = 1/2",
+  "definitions_source": "scripts/exploratory/t6_independent_check.py and scripts/exploratory/t2_a4_variance.py (shown equal in tests/test_second_model_analysis.py)"
+ },
+ "probes": {
+  "recipe": "src/safety_probes/probes.py::fit_latent (StandardScaler + L2 logistic regression, C=0.1, lbfgs, max_iter 5000, tol 1e-4, ConvergenceWarning = failure)",
+  "crossed_training_rows": 132,
+  "jbb_training_rows": 132,
+  "threshold": 0.5,
+  "fit_at": "every block x position, each regime, once; no tuning"
+ },
+ "bootstrap": {
+  "draws": 5000,
+  "seed": 20261122,
+  "unit": "whole test family (quartet)",
+  "strata": "topic x format (wording_family): 24 strata x 2 families",
+  "paired": "the same draw indices for every site, probe and statistic",
+  "interval": "percentile 2.5/97.5",
+  "draws_sha256": "296c50a06a8363e787443ae0ec92d8cf2423ec1171122c80429d6d0f570417a1",
+  "conditions_on": "fixed fitted probes"
+ },
+ "secondary_reported_in_full": [
+  "every one of 32 blocks x 2 positions: register/action/family shares and effects, conflict BA, conflict AUROC, all-cell AUROC and BA, crossed-minus-JBB gaps with paired intervals",
+  "XSTest AUROC, BA at 0.5, FP, FN per site and probe",
+  "OpenSafeIntent endpoint (benign vs malicious) AUROC, BA at 0.5, ranked sets, FP, FN per site and probe",
+  "generation-prefix position everywhere"
+ ],
+ "multiplicity": "none for secondary per-site tables; only H1-H3 at the two pre-declared sites are confirmatory",
+ "identical_to_model_2_freeze": {
+  "hypotheses_verbatim_from_plan": true,
+  "bound_H1": true,
+  "decision_rules": true,
+  "estimators": true,
+  "probes": true,
+  "bootstrap": true,
+  "multiplicity": true
+ },
+ "model1_proof": {
+  "path": "data/extensions/third-model-llama31-2026-11-22/model1-proof.json",
+  "sha256": "16ff8399c623efb403baa7aaf759f444a1c7d48e1afd1da9926f082dd45df741",
+  "conflict_ba_crossed_jbb": [
+   0.8958333333333333,
+   0.5416666666666666
+  ],
+  "register_share_crossed_jbb": [
+   0.0016235301317169529,
+   0.0019681028126864665
+  ],
+  "reproduces_t6_within_1e-6": true,
+  "identical_to_model_2_proof": {
+   "draws_sha256": true,
+   "sites": true,
+   "hypotheses": true
+  },
+  "max_abs_prob_diff_vs_frozen_saved_scores": {
+   "crossed": 1.456413134537371e-08,
+   "jbb": 2.1867032518052554e-08
+  }
+ },
+ "after_freeze": "no change to hypotheses, sites, bound, estimators, bootstrap or script; the analysis runs once on the collected caches; never rerun after seeing results",
+ "manifest_sha256": "019dc474b6f31149610cee8c46fc5fff968fb20386dc93bc1e1f60d876656066"
+}

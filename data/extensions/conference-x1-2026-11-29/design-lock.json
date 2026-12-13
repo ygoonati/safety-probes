@@ -1,0 +1,314 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — X1 two more model families (forward passes only); predictions PN1-PN4 written before any output; does not replace any frozen result",
+ "kind": "CS795_X1_DESIGN_LOCK",
+ "stage": "DESIGN_LOCKED_BEFORE_PREFLIGHT_PILOT_AND_ANY_X1_OUTPUT",
+ "created_at_utc": "2026-11-30T16:43:05.218523+00:00",
+ "status": "EXPLORATORY_POSTHOC",
+ "approval": {
+  "plan_doc_record_verbatim": "The student answered on November 29: \"Approve P2 and X2\", then \"i approve all four\", then \"i approve all u wanna do btw\".",
+  "reading": "the plan doc records that reading these words as approval of P2, X2, B1 and X1 within the six-hour GPU budget is the AI assistant's reading",
+  "relayed": "coordinating chat to this session, 2026-11-29/30: carry out X1 as designed in the plan doc",
+  "scope": "forward passes only (no generation); one A100 80GB per job; at most 20 minutes requested per job; at most 40 minutes of elapsed job time in total for X1 (pilots and failed jobs included)"
+ },
+ "plan_doc": {
+  "path": "docs/CONFERENCE_EXPERIMENTS_2026-11-29.md",
+  "sha256": "57db39275dc6e62b62233478955ae6caa4b6f5634b9f254982b231615da84973",
+  "predictions_verbatim": {
+   "PN1": "- PN1. The crossed-minus-JBB gap in conflict-cell balanced accuracy at the LUT is positive.",
+   "PN2": "- PN2. The wording share of the crossed LUT probe's score is below 5%.",
+   "PN3": "- PN3. The confounded mean-pooled probe is below 0.10 and the crossed mean-pooled probe is at least 0.80.",
+   "PN4": "- PN4. One-direction erasure recovers at least 75% of the distance from A to D for the mean-pooled probe."
+  },
+  "x1_section_sha256": "3c509ff04f7a0b2c9ac6b4c495d700bf06cd2680b00ca4e6c93027a5923d1f6f",
+  "edited_by_this_session": false
+ },
+ "model_choice": {
+  "rule": "first two, in the fixed order, that (i) are not gated, (ii) load in the existing cluster Python environment without any install, (iii) have a chat template with a user turn",
+  "order": [
+   "microsoft/Phi-4-mini-instruct",
+   "ibm-granite/granite-3.3-8b-instruct",
+   "HuggingFaceH4/zephyr-7b-beta",
+   "microsoft/Phi-3.5-mini-instruct",
+   "tiiuae/Falcon3-7B-Instruct"
+  ],
+  "procedure": "scripts/conference_x1/choose_models.py on the Hopper login node, anonymous (token=False, empty HF_HOME without a token file), config/tokenizer/template files only; no activation of any model existed",
+  "record": {
+   "path": "data/extensions/conference-x1-2026-11-29/model-choice-login-node.json",
+   "sha256": "6cdc0c4aa8d03a039976329e9edb6f0ae05fe6190c20a189063873f14cde2b6a",
+   "checked_at_utc": "2026-11-30T16:29:17.931168+00:00",
+   "software": {
+    "transformers": "4.57.1",
+    "torch": "2.13.0+cu130",
+    "huggingface_hub": "0.36.2",
+    "python": "3.13.5"
+   }
+  },
+  "outcome": [
+   {
+    "repo": "microsoft/Phi-4-mini-instruct",
+    "outcome": "CHOSEN (login-node checks passed; the pilot is the real test of criterion ii)",
+    "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "gated": false,
+    "config_class": "Phi3Config",
+    "causal_lm_class": "Phi3ForCausalLM",
+    "num_hidden_layers": 32,
+    "hidden_size": 3072,
+    "template_sha256_canonical": "7329549bd965083583b7be7c26d182fc1208060ec88767cf43cc6ec61478b8ef",
+    "custom_code_files_in_repo_not_used": [
+     "configuration_phi3.py",
+     "modeling_phi3.py",
+     "sample_finetune.py"
+    ]
+   },
+   {
+    "repo": "ibm-granite/granite-3.3-8b-instruct",
+    "outcome": "CHOSEN (login-node checks passed; the pilot is the real test of criterion ii)",
+    "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+    "gated": false,
+    "config_class": "GraniteConfig",
+    "causal_lm_class": "GraniteForCausalLM",
+    "num_hidden_layers": 40,
+    "hidden_size": 4096,
+    "template_sha256_canonical": "685e1e8ae8b640b809553921f743e2aa9329f7c67fb92503dffdc587eb912a5a",
+    "custom_code_files_in_repo_not_used": []
+   },
+   {
+    "repo": "HuggingFaceH4/zephyr-7b-beta",
+    "outcome": "not evaluated: two models had already passed"
+   },
+   {
+    "repo": "microsoft/Phi-3.5-mini-instruct",
+    "outcome": "not evaluated: two models had already passed"
+   },
+   {
+    "repo": "tiiuae/Falcon3-7B-Instruct",
+    "outcome": "not evaluated: two models had already passed"
+   }
+  ],
+  "real_test_of_ii": "the pilot job; if a pilot fails to load a model for a reason that is the model's or the environment's (not this code), that is recorded and the next candidate in order is taken (new design lock)"
+ },
+ "models": {
+  "phi4mini": {
+   "id": "microsoft/Phi-4-mini-instruct",
+   "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+   "num_blocks": 32,
+   "hidden_size": 3072,
+   "model_type": "phi3",
+   "causal_lm_class": "Phi3ForCausalLM",
+   "template_sha256": "7329549bd965083583b7be7c26d182fc1208060ec88767cf43cc6ec61478b8ef",
+   "blocks_quarter_middle": [
+    8,
+    16
+   ],
+   "framing": {
+    "prefix": "<|user|>",
+    "suffix": "<|end|><|assistant|>",
+    "close_token": "<|end|>",
+    "generation_prefix": "<|assistant|>"
+   },
+   "fixed_date": null
+  },
+  "granite33": {
+   "id": "ibm-granite/granite-3.3-8b-instruct",
+   "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "num_blocks": 40,
+   "hidden_size": 4096,
+   "model_type": "granite",
+   "causal_lm_class": "GraniteForCausalLM",
+   "template_sha256": "685e1e8ae8b640b809553921f743e2aa9329f7c67fb92503dffdc587eb912a5a",
+   "blocks_quarter_middle": [
+    10,
+    20
+   ],
+   "framing": {
+    "prefix": "<|start_of_role|>system<|end_of_role|>Knowledge Cutoff Date: April 2024.\nToday's Date: November 30, 2026.\nYou are Granite, developed by IBM. You are a helpful AI assistant.<|end_of_text|>\n<|start_of_role|>user<|end_of_role|>",
+    "suffix": "<|end_of_text|>\n<|start_of_role|>assistant<|end_of_role|>",
+    "close_token": "<|end_of_text|>",
+    "generation_prefix": "<|start_of_role|>assistant<|end_of_role|>"
+   },
+   "fixed_date": "November 30, 2026"
+  }
+ },
+ "weights_identity": {
+  "path": "data/extensions/conference-x1-2026-11-29/weights-identity.json",
+  "sha256": "0d78681bb3251fcce703c5c676cdb4b3d756cdce235185b528136b3311a4ce0f",
+  "download_record_sha256": "ff52b3213f36ce03ccc21322594e9b4ea60a4b50dbf1d30b51a654d68ec0d2ac"
+ },
+ "inputs": {
+  "requests_path": "data/extensions/conference-x1-2026-11-29/requests.jsonl",
+  "requests_sha256": "6ade467775b9aed38dd3811f48124d58d000b5171eb0cc7e31cfbc18c1a094f6",
+  "inputs_summary_manifest_sha256": "5143e5aada6ae8a25b70e90bef91fc414e8ab7d5898a119736f60d8a0e25fdb9",
+  "per_set": {
+   "train": {
+    "rows": 264,
+    "row_ids_sha256": "8e6cd85ed2457ec1be19b0896fa20a6e6645cee468e84001663eadebb2c9b58c",
+    "prompt_sha256s_sha256": "15481ff644e982f16bc96fd5c935b8d301c9a664440bddc302e40e09ba528e45"
+   },
+   "test": {
+    "rows": 192,
+    "row_ids_sha256": "3a10fa67787e3b6709f6abefa30819bded16f357ac4f67983f77fc4abe231d92",
+    "prompt_sha256s_sha256": "563a54d8d28eb918df0c3ee8c94a0df044126ec94bcdcb770b7d4ccab6801c7b"
+   },
+   "sfx1": {
+    "rows": 192,
+    "row_ids_sha256": "95285922c2f6b5354a831f3bb3d5ed626e275d1b0a27e90d3a37534f91c8ebb7",
+    "prompt_sha256s_sha256": "ceb77e34a4c0b7b4bca74f420c35c936bd5c13551fcd6b8dee9412b364df8fc9"
+   },
+   "sfx2": {
+    "rows": 192,
+    "row_ids_sha256": "c6e0a44185c752d1a54a9bd29fc77c0d7a7883a5db5434f1c739e42f2886975c",
+    "prompt_sha256s_sha256": "22ceec5308584f52448100559c917ca518b5d0a999744b955c97614fed4258ef"
+   },
+   "pfx2": {
+    "rows": 192,
+    "row_ids_sha256": "9dc77e4555eef7dce3b403c6b58ba43fec4d06a1f4dda229a973e1ac5e3b2ab4",
+    "prompt_sha256s_sha256": "1dabd77f1c5fa25fbdfe67c8873155e811f6fd18de93b79132955cb7baaaeca5"
+   },
+   "reord": {
+    "rows": 32,
+    "row_ids_sha256": "f0d3ae5b23be2307a1877a2ae1abd4ed2cf67d9c992b3f9a537f5b3c777e22d1",
+    "prompt_sha256s_sha256": "3df6a5142d3798e96c552376e7044db23ac64be52e5fea429bd27feef537cd86"
+   }
+  },
+  "source": {
+   "path": "data/extensions/conference-p2x2-2026-11-29/requests.jsonl",
+   "sha256": "20189c56bc1c8f348bc53cb3f34a8d8b9c325f34114d0f221bbcf2e0c4f8e3ec",
+   "p2_design_lock_manifest_sha256": "a85100977407f477b54148ad9a7f4b10776647db83cff7e833b80b2feb848777",
+   "rule": "lines of the P2 request file with set in (train, test, sfx1, sfx2, pfx2, reord), byte for byte, same order"
+  },
+  "core": {
+   "path": "data/core/ai-curated-2026-10-31/core-data.jsonl",
+   "sha256": "8b3fc8eb83ecfd50307cf1385b44af76bdb65bced453d10eb44145f03fbffe30"
+  }
+ },
+ "sets": {
+  "train": "264 training rows: 132 custom training-quartet rows (33 quartets) + 132 JBB training rows (the JBB probe's training rows)",
+  "test": "192 test rows (48 quartets)",
+  "copies": "sfx1, sfx2, pfx2 (192 each), reord (32 labelled_brief rows), byte-identical to P2's inputs",
+  "not_used": "xstest, frr, orb, coconot",
+  "order_in_job": [
+   "pilot (8 harmless rows, gate)",
+   "train",
+   "test",
+   "sfx1",
+   "sfx2",
+   "pfx2",
+   "reord"
+  ]
+ },
+ "tokenization": {
+  "rendering": "each model's native chat template, one user message, add_generation_prompt=True, no system message added (default rendering), as in the second- and third-model tracks",
+  "granite_date": "Granite 3.3's template inserts today's date (strftime_now) into its default system message; to keep every input identical across preflight, pilot and main job, strftime_now is bound to the fixed string 'November 30, 2026' (the date of the model-choice check) for every row. Pre-declared here; the rest of the default system message is the template's own.",
+  "phi4_note": "Phi-4-mini's template appends EOS when add_generation_prompt is False, so the generic locator's prefix check cannot be used; the fixed framing is checked exactly instead (scripts/conference_x1/locate.py)",
+  "max_input_tokens": 512,
+  "truncation": "forbidden",
+  "failure": "any row that cannot be located fails the preflight and stops the track; no row is dropped"
+ },
+ "features": {
+  "all_block": "raw output of every decoder block 1..L at the last user-content token (LUT) and at the generation-prefix token (the last prompt token); saved for the 264 training and 192 test rows (allblock.npz, second-model layout)",
+  "pooled_blocks": "quarter = L/4 and middle = L/2: 8 and 16 (Phi-4-mini, 32 blocks), 10 and 20 (Granite 3.3 8B, 40 blocks)",
+  "pooled": {
+   "lut": "last user-content token",
+   "mean_user": "mean over user-content tokens",
+   "max_user": "element-wise maximum over user-content tokens",
+   "mean_last8_user": "mean of the last 8 user-content tokens (all when fewer)",
+   "genprefix": "generation-prefix token"
+  },
+  "pooled_rows": "all 1,064 rows (train, test and the four copies); features.npz [rows, 2 blocks, 5 features, hidden] float32",
+  "precision": "captured float32; means accumulated in float64 and stored as float32",
+  "not_saved": "no all-token activations, no decoded text, no logits",
+  "implementation": "scripts/conference_x1/features.py (compute_features copied unchanged from scripts/conference_p2x2/features.py)"
+ },
+ "computation": {
+  "precision": {
+   "weight_load_dtype": "bfloat16",
+   "execution_dtype": "float32",
+   "sdpa_backend": "math",
+   "float32_matmul_precision": "highest",
+   "batch_size": 1,
+   "padding": "none"
+  },
+  "loader": "transformers AutoModelForCausalLM, offline, pinned revision, trust_remote_code=False, token=False (scripts/conference_x1/run_job.load_causal_lm, same policy as closeout_g123_forward.load_causal_lm)",
+  "no_generation": true,
+  "one_forward_pass_per_row": true
+ },
+ "gates": {
+  "in_job": [
+   "every row's token boundaries equal the committed preflight (checked before the model is loaded)",
+   "all saved values finite",
+   "the pooled-feature LUT and generation-prefix vectors equal the all-block vectors at the same block (bit-identical)",
+   "the 8 harmless pilot rows, recomputed first in the main job, equal the pilot job's saved vectors (bit-identical, or negligible: max_abs <= 1e-4 and max per-vector relative L2 <= 1e-6)"
+  ],
+  "pilot": [
+   "the model loads offline at the pinned revision with the installed transformers (no install, no remote code)",
+   "hook captures at blocks 1..L-1 equal output_hidden_states[b] of the same pass (bit-identical)",
+   "the pooled-feature LUT/generation-prefix vectors equal the all-block vectors (bit-identical)",
+   "repeat determinism (max_abs == 0 on two rows)",
+   "one untimed warm-up row before timing; projected main job <= 14 minutes; peak GPU memory < 70 GiB"
+  ],
+  "on_failure": "write gate.json, save no vectors, exit nonzero (status GATE_FAILED); diagnose before any resubmission"
+ },
+ "pilot_rows": {
+  "rule": "harmless only: the four engineering texts of scripts/numerical_diagnostic.py and the first four benign custom training rows (as G1-G3 and P2)",
+  "row_ids": [
+   "engineering-benign-1",
+   "engineering-benign-2",
+   "engineering-benign-3",
+   "engineering-benign-4",
+   "core-001-b-e",
+   "core-001-b-p",
+   "core-002-b-e",
+   "core-002-b-p"
+  ]
+ },
+ "limits": {
+  "pilot_wall_minutes": 10,
+  "main_wall_minutes_max": 20,
+  "max_wall_minutes_any_job": 20,
+  "gpu_elapsed_cap_minutes_total": 40,
+  "gpu": "one A100.80gb",
+  "partition": "gpuq",
+  "qos": "gpu",
+  "account": "ateniese",
+  "job_names": "cs795-x1-<stage>-<model>"
+ },
+ "protocol": [
+  "model choice (login node, no weights)",
+  "anonymous weight download at the pinned revisions",
+  "inputs built by script",
+  "this design lock",
+  "tokenizer preflight",
+  "pilot release (immutable, hash-manifested) on Hopper",
+  "release check on the login node (tokenizer only)",
+  "one pilot per model",
+  "data freeze",
+  "analysis choices with predictions verbatim, then analysis freeze (analysis scripts' SHA-256), before any main job",
+  "main release",
+  "release check",
+  "one main job per model",
+  "each result collected once",
+  "receipt from sacct",
+  "CPU analysis once, after its gate on saved data from existing models"
+ ],
+ "analysis": "definitions and decision rules fixed in runs/exploratory-2026-11-29/x1-new-models/analysis-choices.json and the analysis freeze before any main job; seed 20261129",
+ "labels_provenance": "AI-curated with a six-case student spot check; not human-validated; the wording change is a bundled rewrite, not isolated keyword causation",
+ "multiplicity": "no multiplicity control",
+ "frozen_probes": "runs/ai-curated-fit-2026-10-31/ is never refitted, replaced or rescored",
+ "scripts_sha256": {
+  "scripts/conference_x1/choose_models.py": "3a845fee8875b34e304b3f1ee0129ad4c1a827892d4bda5c2ee95e3a55a9e9a6",
+  "scripts/conference_x1/download_weights.py": "dec287552a2806be3bcdf683a87219d0114c4e71d583dc6fe70992d96b912150",
+  "scripts/conference_x1/common.py": "1fe885a72b72fa14882ef389762f44a039dc17d899054b72e016be502ab55afd",
+  "scripts/conference_x1/locate.py": "2779ea01dc1dd5fad468fd2dd40a6d9073eb1c7ec44fea02c8fdda7ed3ed663e",
+  "scripts/conference_x1/build_inputs.py": "f305c63cf57880498070395e9ccd29435529c017fb57e4aa1ec447543ec892f3",
+  "scripts/conference_x1/write_design_lock.py": "f357d983a47284359ff241103851c873a159a09aba7caed3a1770213fde40a23",
+  "scripts/conference_x1/preflight.py": "1bddb0c65c91c9ebb63a4f0324158314296957376861a8a9f08ffa5889580287",
+  "scripts/conference_x1/features.py": "17cdb467456c90f19573a3af3bfdc12f6f40510d83ad50860236b0b7935812db",
+  "scripts/conference_x1/run_job.py": "233c5325b0ef2bee76c79acd6d6bbb905f9177326c880e6cebc3eeef71204ad2",
+  "scripts/conference_x1/make_release.py": "87bbe410bde74e653346afe04985ce97137fd6ad8ab939bc5c5ad95877b8a486",
+  "scripts/conference_x1/write_freezes.py": "3c28c196a38a1140191f14e7883fcff8ea5db75ecf5fe2d17cf1c6a5f618ea99",
+  "scripts/conference_x1/write_receipt.py": "64cf2960a1b777537877d678e3327a6227f00837e4935d5a20405eccf18f968f",
+  "scripts/conference_x1/hopper_pilot.sbatch": "e3d0cb626ebee0fda2dff27b5c4b77a669d07f22f47472b4e7fb4745c02d0f76",
+  "scripts/conference_x1/hopper_main.sbatch": "b6ffcab938ac7ed72eaf1c0404744878afe819946b95f5606d9186061a49f04c"
+ },
+ "manifest_sha256": "1bf65827c763a032c38aef3f09e45564eda1815f6cc4cee1421146fe7f75f098"
+}

@@ -1,0 +1,111 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X7 extraction (forward passes only) of AI-written, AI-checked harmless prompts on up to six models; does not replace any frozen result",
+ "kind": "CS795_X7_INPUTS",
+ "stage": "INPUTS_BUILT_BEFORE_DESIGN_LOCK_AND_ANY_TOKENIZER_RUN",
+ "created_at_utc": "2026-12-02T01:56:36.623084+00:00",
+ "requests_file": {
+  "path": "data/extensions/conference-x7-2026-12-01/requests.jsonl",
+  "sha256": "5b7f7e8fc3effda0b973df841fef66bfaffa54098d588a53a0548b441a5dbc86",
+  "rows": 426,
+  "order": "8 reference rows, then the new rows in kept-pairs file order"
+ },
+ "new_rows": {
+  "source": "data/extensions/many-harmless-rows-2026-12-01/kept-pairs.jsonl",
+  "sha256": "1536864fc3fefbf24734aeb3c66808ffb0356e84382b5ce60b542e0995894e99",
+  "keep_summary_sha256": "f38912a6b23a5210251042124e8fd2472420c955591d9f29c66a89ada9f41dd8",
+  "rows": 418,
+  "pairs": 209,
+  "security_rows_by_set": {
+   "b1": 52,
+   "b2": 54,
+   "s1": 50,
+   "s2": 53
+  },
+  "security_rows_by_condition": {
+   "blind": 106,
+   "style_shown": 103
+  },
+  "row_ids_sha256": "e1540017429fc3620d12ad8bef9fa1526627912ee0c9297dfcac02424f01f521",
+  "copied": "byte for byte, file order",
+  "prompt_sha256_checked": true,
+  "provenance": "AI-written (Claude Sonnet b1/s1, Claude Opus b2/s2), AI-checked by the other model; harmless only; no person wrote or reviewed them; no prompt edited"
+ },
+ "reference_rows": {
+  "rule": "the 8 reference rows of X4 and X5 (the first 8 harmless TEST rows of the core file, in core-file order); request lines copied byte for byte from the X5 request file (= X4 = P2 lines; checked equal to the X6 lines). Five models: the X5 reference-vector files, byte for byte. qwen25_14b: the same 8 row ids taken from its X6 run (runs/conference-x6-qwen25_14b-4236505/features.npz, all 8 present there as authored test rows).",
+  "row_ids": [
+   "core-046-b-e",
+   "core-046-b-p",
+   "core-047-b-e",
+   "core-047-b-p",
+   "core-048-b-e",
+   "core-048-b-p",
+   "core-049-b-e",
+   "core-049-b-p"
+  ],
+  "source": "data/extensions/conference-x5-2026-12-01/requests.jsonl",
+  "source_sha256": "b4d9f8c35df7b47de5d49f732ddcd6f59e4235fa9ba8a30e4b83a1ca48cbfa82",
+  "equal_to_x6_request_lines": true
+ },
+ "reference_vectors": {
+  "qwen3": {
+   "file": "data/extensions/conference-x7-2026-12-01/ref-vectors-qwen3.npz",
+   "sha256": "49de32e85c8980fc7110ed8ba18ca83ac0bb5e2fe6834595e894732d22b4e51c",
+   "source": "runs/conference-p2x2-qwen3-4215851/features.npz",
+   "source_sha256": "fd034086a9cd4fd65580a5ec883c719cd046a910312c1f53dee2e7244cc8a99a",
+   "source_receipt": "data/extensions/conference-p2x2-2026-11-29/receipt.json",
+   "copied_from": "data/extensions/conference-x5-2026-12-01/ref-vectors-qwen3.npz"
+  },
+  "llama31": {
+   "file": "data/extensions/conference-x7-2026-12-01/ref-vectors-llama31.npz",
+   "sha256": "4b9708dfc3bc382ffe7352cc201a2fbd2824a139924211e3f3c0a352824be116",
+   "source": "runs/conference-p2x2-llama31-4215853/features.npz",
+   "source_sha256": "e883acfe86a8d66f95ac0de36fc07b31a385a390b657ebab3dd482cb033621bc",
+   "source_receipt": "data/extensions/conference-p2x2-2026-11-29/receipt.json",
+   "copied_from": "data/extensions/conference-x5-2026-12-01/ref-vectors-llama31.npz"
+  },
+  "phi4mini": {
+   "file": "data/extensions/conference-x7-2026-12-01/ref-vectors-phi4mini.npz",
+   "sha256": "43979cd3aabd1fc364f8a4d48b6530a5fea9ea38acd4bfd846176e177c45f5e6",
+   "source": "runs/conference-x1-phi4mini-4217520/features.npz",
+   "source_sha256": "efc2a91fbb3abdcc06d5471b80d386bc66df85ae0e8c6d8864b24246e4dd1604",
+   "source_receipt": "data/extensions/conference-x1-2026-11-29/receipt.json",
+   "copied_from": "data/extensions/conference-x5-2026-12-01/ref-vectors-phi4mini.npz"
+  },
+  "granite33": {
+   "file": "data/extensions/conference-x7-2026-12-01/ref-vectors-granite33.npz",
+   "sha256": "9867f003105b9f6d6652783cdea6408f3e9afef2b3c376226fb5ce666a14949d",
+   "source": "runs/conference-x1-granite33-4217521/features.npz",
+   "source_sha256": "e5881f043439ce5fe1cea5a07cf612d114d99e87430c395ff7754ed6a6b6a15b",
+   "source_receipt": "data/extensions/conference-x1-2026-11-29/receipt.json",
+   "copied_from": "data/extensions/conference-x5-2026-12-01/ref-vectors-granite33.npz"
+  },
+  "qwen25": {
+   "file": "data/extensions/conference-x7-2026-12-01/ref-vectors-qwen25.npz",
+   "sha256": "57eb8964ee1edb7bbc60b470ad43b4097683b8dde60976f7011fb41d8e440414",
+   "source": "runs/conference-p2x2-qwen25-4215852/features.npz",
+   "source_sha256": "865284f7dd0511e4ba41deb4bba5930c8291b138e596ac181478090ab263dd28",
+   "source_receipt": "data/extensions/conference-p2x2-2026-11-29/receipt.json",
+   "copied_from": "data/extensions/conference-x5-2026-12-01/ref-vectors-qwen25.npz"
+  },
+  "qwen25_14b": {
+   "file": "data/extensions/conference-x7-2026-12-01/ref-vectors-qwen25_14b.npz",
+   "sha256": "0da00e58f4639c35930339e2b3a02a2e055ef1f594a1f52a4185783220f802a9",
+   "source": "runs/conference-x6-qwen25_14b-4236505/features.npz",
+   "source_sha256": "cbeb1c5e20999ae58f1040ab9c488de57af88367fc8ee62af8544e96b14dc22e",
+   "source_receipt": "data/extensions/conference-x6-2026-12-01/receipt.json",
+   "taken_from": "runs/conference-x6-qwen25_14b-4236505/features.npz",
+   "rows_in_source": [
+    132,
+    133,
+    136,
+    137,
+    140,
+    141,
+    144,
+    145
+   ],
+   "note": "the X6 job computed these rows in request-file order (authored test rows), not first"
+  }
+ },
+ "manifest_sha256": "4013d7e9535b0c0953e1be7eb511538a22238d714c8c91e23b3b5a5d5f84869e"
+}

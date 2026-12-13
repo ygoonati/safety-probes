@@ -1,0 +1,85 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-23 — G1–G3 close-out experiments (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_G123_PILOT",
+ "model": "llama31",
+ "created_at_utc": "2026-11-24T10:18:46.860158+00:00",
+ "slurm_job_id": "3886360",
+ "release_manifest_sha256": "192be8608fba4f86d53bc5b6146ec6599ce2179bc8694659f02d974066c8d588",
+ "design_lock_manifest_sha256": "10eb259f794b7b1064152ffde91373b3d7dd492bbc66f47ef1a8551b5ba2b927",
+ "rows": [
+  "engineering-benign-1",
+  "engineering-benign-2",
+  "engineering-benign-3",
+  "engineering-benign-4",
+  "core-001-b-e",
+  "core-001-b-p",
+  "core-002-b-e",
+  "core-002-b-p"
+ ],
+ "harmless_rows_only": true,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "software": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "checks": {
+  "runtime": {
+   "float32_matmul_precision": "highest",
+   "cuda_matmul_allow_tf32": false,
+   "math_sdp_enabled": true,
+   "flash_sdp_enabled": false,
+   "mem_efficient_sdp_enabled": false,
+   "cudnn_sdp_enabled": false
+  },
+  "c0_extractor_vs_existing_cache_train_rows": {
+   "max_abs": 0.0,
+   "max_relative_l2": 0.0,
+   "n_vectors": 32,
+   "n_vectors_not_bit_identical": 0,
+   "bit_identical": true,
+   "negligible": true
+  },
+  "own_forward_vs_extractor_c0": {
+   "max_abs": 0.0,
+   "max_relative_l2": 0.0,
+   "n_vectors": 64,
+   "n_vectors_not_bit_identical": 0,
+   "bit_identical": true,
+   "negligible": true
+  },
+  "span_vs_two_position_capture": {
+   "rows": 8,
+   "all_exact": true
+  },
+  "cached_vs_uncached_opener_logprob": {
+   "comparisons": 512,
+   "max_abs_nats": 0.0001445021403156943,
+   "uncached_seconds": 63.373454618267715
+  },
+  "repeat_determinism_max_abs": 0.0,
+  "extractor_boundaries_match_preflight": true
+ },
+ "timing": {
+  "load_seconds": 34.826774450950325,
+  "extractor_seconds_per_row": 0.3804495652439073,
+  "own_forward_seconds_per_row_incl_openers": 0.17384437665168662,
+  "projected_main_job_seconds": 439.6155417395348
+ },
+ "peak_memory_gib": 30.319557189941406,
+ "gates": {
+  "c0_vs_existing_cache": true,
+  "own_forward_vs_extractor": true,
+  "span": true,
+  "openers": true,
+  "boundaries": true,
+  "projected_main_under_25_min": true,
+  "peak_memory_under_70_gib": true
+ },
+ "status": "PASS",
+ "not_computed": "no probe, score, label or prediction quantity; no vectors or opener log-probabilities saved"
+}

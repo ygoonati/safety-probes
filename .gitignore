@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.DS_Store
+paper/figures/_meta/
+
+# Decoded model replies are never committed.
+**/*DO-NOT-PRINT*
+**/*replies*.jsonl
+.export-manifest.json

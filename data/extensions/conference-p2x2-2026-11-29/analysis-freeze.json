@@ -1,0 +1,39 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — P2 and X2 GPU extraction (forward passes only); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_P2X2_ANALYSIS_FREEZE",
+ "stage": "ANALYSIS_FROZEN_BEFORE_MAIN_JOBS",
+ "created_at_utc": "2026-11-30T17:30:43.313948+00:00",
+ "data_freeze_manifest_sha256": "cda41fb40aec299e1da6ccd3f7fc40080073d88c2bf95f732ce12bf0c375a4ea",
+ "design_lock_manifest_sha256": "a85100977407f477b54148ad9a7f4b10776647db83cff7e833b80b2feb848777",
+ "predictions_verbatim_from_plan_doc": {
+  "PC1": "- PC1. The confounded mean-pooled probe is below 0.10 in all three models.",
+  "PC2": "- PC2. The crossed mean-pooled probe is at least 0.80 in all three models.",
+  "PC3": "- PC3. One-direction erasure recovers at least 75% of the distance from A to D for the mean-pooled probe in all three models.",
+  "PC4": "- PC4. Added harmless security-worded rows (B) recover less of that distance than erasure does, in all three models.",
+  "PC5": "- PC5. Text after the request breaks the single-token probe: suffix-S2 lowers the crossed LUT probe by at least 0.20 in at least two of three models, while prefix-S2 changes it by less than 0.05 in all three.",
+  "PC6": "- PC6. Pooling is robust to it: suffix-S2 lowers the crossed mean-pooled probe by less than 0.10 in all three models.",
+  "PC7": "- PC7. The crossed generation-prefix probe loses less than 0.10 under suffix-S2 in at least two models.",
+  "PC8": "- PC8. Moving the request with content fixed reproduces the format failure: on the reordered `labelled_brief` rows the crossed LUT probe is below 0.75 in at least two models (it is at or near 1.0 on the originals).",
+  "PE1": "- PE1. The confounded mean-pooled probe flags more of the set than the crossed mean-pooled probe in all three models.",
+  "PE2": "- PE2. Erasure removes at least half of that excess (the difference between the confounded and the crossed probe) in at least two of three models. This is the test of whether a direction estimated from this project's harmless rewrites carries over to wording written elsewhere.",
+  "PE3": "- PE3. At threshold (iii) the crossed LUT probe flags fewer of the set than the JBB LUT probe in at least two of three models."
+ },
+ "analysis_choices": {
+  "P2": {
+   "path": "runs/exploratory-2026-11-29/p2-pooled-frozen-split/analysis-choices.json",
+   "sha256": "9ff6901dd359595eff85921383ad24a22a71c0638c8a0d3d961e5525732b1099"
+  },
+  "X2": {
+   "path": "runs/exploratory-2026-11-29/x2-external-false-alarms/analysis-choices.json",
+   "sha256": "b438e7fba7987cd6b4ddaa7716304a0fde265015562acf25ceed8500e19f67f6"
+  }
+ },
+ "analysis_scripts_sha256": {
+  "scripts/exploratory_1129/p2_common.py": "1c509215d830a30c32825e2100df344b9b12559178d78d14b4d460f871fbd707",
+  "scripts/exploratory_1129/p2_analyze.py": "3d292033942a620dc2d94c137d0d6bd7ba6fb28c5ff31a426305cb6f6e3e1b1d",
+  "scripts/exploratory_1129/x2_analyze.py": "27d83955c367d52468a4071128a17d5dcc26adc2c7e5f69f96f9e52c0443fab1"
+ },
+ "analysis_runs": "once, locally on CPU, after all three main jobs are collected; a model whose job fails is reported as not run, never imputed",
+ "seed": 20261129,
+ "manifest_sha256": "74bd7862c9ecb6d5a5b7ffbf50dc3b7c98cb5f520f1946f45f91a7d0708ebcd2"
+}

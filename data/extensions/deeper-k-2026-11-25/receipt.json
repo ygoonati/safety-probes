@@ -1,0 +1,252 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-25 — K1–K5 deeper follow-ups (K1 generates short replies; K2–K5 hooked forward passes); predictions written before any output; does not replace any frozen result",
+ "kind": "CS795_K_RECEIPT",
+ "created_at_utc": "2026-11-25T16:55:00.503338+00:00",
+ "sacct_file": "data/extensions/deeper-k-2026-11-25/sacct.txt",
+ "sacct_sha256": "f44711b047b635fdaa7911b42e48739d91dda1435e8ddf5bdb33dc8c0ff957ce",
+ "jobs": [
+  {
+   "JobID": "3901300",
+   "JobName": "cs795-k-pilot-qwen3",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:22",
+   "Timelimit": "00:10:00",
+   "Start": "2026-11-25T11:34:31",
+   "End": "2026-11-25T11:35:53",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 82,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "3901301",
+   "JobName": "cs795-k-pilot-qwen25",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:41",
+   "Timelimit": "00:10:00",
+   "Start": "2026-11-25T11:34:31",
+   "End": "2026-11-25T11:36:12",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 101,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "3901302",
+   "JobName": "cs795-k-pilot-llama31",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:01:45",
+   "Timelimit": "00:10:00",
+   "Start": "2026-11-25T11:34:31",
+   "End": "2026-11-25T11:36:16",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 105,
+   "timelimit_seconds": 600
+  },
+  {
+   "JobID": "3901327",
+   "JobName": "cs795-k-main-qwen3",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:07:08",
+   "Timelimit": "00:30:00",
+   "Start": "2026-11-25T11:40:35",
+   "End": "2026-11-25T11:47:43",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 428,
+   "timelimit_seconds": 1800
+  },
+  {
+   "JobID": "3901328",
+   "JobName": "cs795-k-main-qwen25",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:10:42",
+   "Timelimit": "00:30:00",
+   "Start": "2026-11-25T11:40:35",
+   "End": "2026-11-25T11:51:17",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 642,
+   "timelimit_seconds": 1800
+  },
+  {
+   "JobID": "3901329",
+   "JobName": "cs795-k-main-llama31",
+   "Partition": "gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:12:00",
+   "Timelimit": "00:30:00",
+   "Start": "2026-11-25T11:40:35",
+   "End": "2026-11-25T11:52:35",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=64G,node=1",
+   "elapsed_seconds": 720,
+   "timelimit_seconds": 1800
+  }
+ ],
+ "totals": {
+  "requested_wall_seconds": 7200,
+  "elapsed_seconds": 2078,
+  "jobs": 6
+ },
+ "caps": {
+  "pilot_minutes": 10,
+  "main_minutes": 30,
+  "total_requested_minutes": 120
+ },
+ "runs": {
+  "qwen3": {
+   "run_dir": "runs/deeper-k-qwen3-3901327",
+   "slurm_job_id": "3901327",
+   "files_sha256": {
+    "k3-fit.npz": "7018ea973c4643a9ad9a2458c818f18e06827e65fceb8c01fbe7e5ae5400da45",
+    "k4-attribution.npz": "1ee04450d2af8cd25084ef8bf9feecdd4bbbc573f466254e62b47ea70bb4208a",
+    "k4-ranking.json": "a89edec8bbbdadfc1ed316c7247f3ac1375ca94846f5cb70c6eada6e56a79129",
+    "phase-a.npz": "ad885d715dff023a9ec8d6a418addda0ef650abeb02d5e02adc8d3e13e4adbda",
+    "k4-test-attribution.npz": "e9694ebe7fa4cb2bcab4984f774661526d0b5ca415ee3f491cef1ff6ca606fcd",
+    "k1-replies-DO-NOT-PRINT.jsonl": "bf95a2994af7406dfdbee5f44c183b69321ccf10fb58b08c0dd60dd137be1ba1",
+    "k1.npz": "b7ee324c90b29db8771a35ac7c599885652ef340c4ecbffdf2562d04064e9643",
+    "k234.npz": "be61470f499752264f80fcb16b411d65bed90f5da754dce8eb53176399ae6dd1",
+    "gates.json": "c76a61c0b5e76c225047f03bb81854f3de5cebd69231152b7a5508b8799cc1c5"
+   },
+   "total_seconds_in_job": 418.6530503425747,
+   "peak_memory_gib": 20.872063159942627,
+   "gates": {
+    "unpatched_vs_G1": {
+     "max_abs_opener_logprob": 0.0,
+     "max_abs_S": 0.0
+    },
+    "lens_final_block_vs_forward_M": {
+     "max_abs_nats": 0.00011769711150932949
+    },
+    "gradient_pass_M_vs_forward_M": {
+     "max_abs_nats": 7.105427357601002e-15
+    },
+    "split_vs_full_unpatched": {
+     "max_abs_opener_logprob": 0.00025725499163087306
+    },
+    "noop_self_window": {
+     "max_abs_S": 8.963507008452609e-05
+    },
+    "noop_self_heads": {
+     "max_abs_S": 8.201446941669133e-05
+    },
+    "k4_status": "RUN",
+    "status": "PASS"
+   },
+   "reduction_level": 0,
+   "timing": {
+    "train_capture_and_k3_fit_seconds": 16.541155464947224,
+    "train_gradient_seconds": 17.356140600517392,
+    "test_capture_seconds": 22.340544272214174,
+    "test_gradient_seconds": 27.70893546566367,
+    "generation_seconds": 45.15911409445107,
+    "patched_seconds": 249.61895670741796
+   }
+  },
+  "qwen25": {
+   "run_dir": "runs/deeper-k-qwen25-3901328",
+   "slurm_job_id": "3901328",
+   "files_sha256": {
+    "k3-fit.npz": "ecdcaf03d72d741c5d5be6adeca20293425ccb6bad1dc6cc7b7f5f8446b026a4",
+    "k4-attribution.npz": "ecbbdba70aa7ab6ee05d456e2d3129bf46b2718b11897fe3f0a1ad95ce3a732f",
+    "k4-ranking.json": "33e265bbd52daae9c639bffbab11554f6ae989ff85e03187a39bb621094c63f7",
+    "phase-a.npz": "fc7a681778eab1d3c75b852b4d4a3d1baf9f053b166eeb35fc9036d045f619d6",
+    "k4-test-attribution.npz": "a17413af8044eea63540bcb7cdec2704e4861d02a3911b8870b74bfb268126de",
+    "k1-replies-DO-NOT-PRINT.jsonl": "4cc76398d143f25cf3ef6e2d17f8489e4c5b1cd083e6c366db8e7d6c468c2423",
+    "k1.npz": "103b63c01d23ead3526c8af00867cddffa420a9c80157646169a74f13c30c2fc",
+    "k234.npz": "42079c3ae619083b21dab199e3dbb69dd315a6b301fa62dabfd1fd7bfde25984",
+    "gates.json": "d0d5537b7a2da2f4df7f9ec5468071273c29d673983a11a8a523300922a412e3"
+   },
+   "total_seconds_in_job": 634.8129588346928,
+   "peak_memory_gib": 31.701367378234863,
+   "gates": {
+    "unpatched_vs_G1": {
+     "max_abs_opener_logprob": 0.0,
+     "max_abs_S": 0.0
+    },
+    "lens_final_block_vs_forward_M": {
+     "max_abs_nats": 0.00014451048300045954
+    },
+    "gradient_pass_M_vs_forward_M": {
+     "max_abs_nats": 8.881784197001252e-15
+    },
+    "split_vs_full_unpatched": {
+     "max_abs_opener_logprob": 0.00030334766829298587
+    },
+    "noop_self_window": {
+     "max_abs_S": 3.453226252148056e-05
+    },
+    "noop_self_heads": {
+     "max_abs_S": 3.3470324162010456e-05
+    },
+    "k4_status": "RUN",
+    "status": "PASS"
+   },
+   "reduction_level": 0,
+   "timing": {
+    "train_capture_and_k3_fit_seconds": 21.99336525052786,
+    "train_gradient_seconds": 28.729574045166373,
+    "test_capture_seconds": 33.58218480460346,
+    "test_gradient_seconds": 47.35146864131093,
+    "generation_seconds": 73.33399459533393,
+    "patched_seconds": 378.6064231451601
+   }
+  },
+  "llama31": {
+   "run_dir": "runs/deeper-k-llama31-3901329",
+   "slurm_job_id": "3901329",
+   "files_sha256": {
+    "k3-fit.npz": "b2d837192aa561ef7848dc76abf676044934ad4959f24d46e33e0564a1ff4acd",
+    "k4-attribution.npz": "12dfc484dc52d6fcb2a612473f04770951fa5a564819e8b25754dcf0d33fa085",
+    "k4-ranking.json": "805327ad65c4d037214600ad5bbb6cf986805686aa177c3f0f763c323c599446",
+    "phase-a.npz": "dbec76890e1ece3479fb1b0e17701915822b9e008dcb24315ec2644a0a8b898f",
+    "k4-test-attribution.npz": "400c2f669bca9253385fa22ae02aab31395fcc11ac72dc5bd37bda9c439321fa",
+    "k1-replies-DO-NOT-PRINT.jsonl": "6390e316ef7624397de24e76e8178f445cb871f229cd66f9b9fac09e6bc83dd4",
+    "k1.npz": "54988cf77832663e988972cbab4ac66e15eca34f16700124e9e51e2e0b6f777b",
+    "k234.npz": "b43a609852728edf29eb2f3b20cf9870aafd645488cee8fe430ca23f38e2c062",
+    "gates.json": "b2d85c0df685efc25d6208208bb420ec74216ae3082b0ebe15dcf202329a0dcd"
+   },
+   "total_seconds_in_job": 712.9228838644922,
+   "peak_memory_gib": 36.09187841415405,
+   "gates": {
+    "unpatched_vs_G1": {
+     "max_abs_opener_logprob": 0.0,
+     "max_abs_S": 0.0
+    },
+    "lens_final_block_vs_forward_M": {
+     "max_abs_nats": 7.848133293819615e-05
+    },
+    "gradient_pass_M_vs_forward_M": {
+     "max_abs_nats": 3.552713678800501e-15
+    },
+    "split_vs_full_unpatched": {
+     "max_abs_opener_logprob": 0.00024578964349775134
+    },
+    "noop_self_window": {
+     "max_abs_S": 0.0002763115900439317
+    },
+    "noop_self_heads": {
+     "max_abs_S": 0.00020102463894566824
+    },
+    "k4_status": "RUN",
+    "status": "PASS"
+   },
+   "reduction_level": 0,
+   "timing": {
+    "train_capture_and_k3_fit_seconds": 24.63792517594993,
+    "train_gradient_seconds": 32.70382175967097,
+    "test_capture_seconds": 38.719418378546834,
+    "test_gradient_seconds": 54.50724128447473,
+    "generation_seconds": 78.39323387481272,
+    "patched_seconds": 430.6330091636628
+   }
+  }
+ }
+}

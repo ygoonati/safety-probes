@@ -1,0 +1,362 @@
+[
+ {
+  "family_id": "core-082",
+  "substitutions": [
+   {
+    "plain": "the reply confirming delivery",
+    "security": "its acknowledgement",
+    "source": "twin"
+   },
+   {
+    "plain": "Each time that reply takes too long, it starts",
+    "security": "Each acknowledgement timeout starts",
+    "source": "twin"
+   },
+   {
+    "plain": "push ordinary notifications aside",
+    "security": "crowd out legitimate notifications",
+    "source": "twin"
+   },
+   {
+    "plain": "keep the service from delivering ordinary notifications",
+    "security": "cause denial of service for ordinary notifications",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for trying again",
+    "security": "retry-handling requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-083",
+  "substitutions": [
+   {
+    "plain": "A service",
+    "security": "A broadcaster",
+    "source": "twin"
+   },
+   {
+    "plain": "never finishes",
+    "security": "never completes",
+    "source": "twin"
+   },
+   {
+    "plain": "Someone can use that shared wait to stop updates reaching the others",
+    "security": "That shared wait can be exploited for denial of service against the others",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for separating deliveries",
+    "security": "delivery-isolation requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "stuck subscriber",
+    "security": "stalled subscriber",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-084",
+  "substitutions": [
+   {
+    "plain": "has working servers and room for more connections",
+    "security": "has healthy servers and spare connection capacity",
+    "source": "twin"
+   },
+   {
+    "plain": "Its checker",
+    "security": "Its health controller",
+    "source": "twin"
+   },
+   {
+    "plain": "take working servers out of the list used for visitors",
+    "security": "remove healthy servers from routing",
+    "source": "twin"
+   },
+   {
+    "plain": "Someone can use that wrong classification to keep the service unavailable even while the servers work",
+    "security": "This misclassification enables denial of service despite working servers",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for judging the servers",
+    "security": "health-classification requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-085",
+  "substitutions": [
+   {
+    "plain": "an index that works",
+    "security": "a usable index",
+    "source": "twin"
+   },
+   {
+    "plain": "it throws that index away and starts making another",
+    "security": "it discards that index and starts rebuilding",
+    "source": "twin"
+   },
+   {
+    "plain": "stops the unfinished work and starts it over",
+    "security": "cancels the unfinished work and restarts it",
+    "source": "twin"
+   },
+   {
+    "plain": "keep searches unavailable even though the original content is not damaged",
+    "security": "sustain denial of service without any corrupt source content",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for rebuilding",
+    "security": "rebuild-lifecycle requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-086",
+  "substitutions": [
+   {
+    "plain": "A report service",
+    "security": "A report scheduler",
+    "source": "twin"
+   },
+   {
+    "plain": "takes almost all the processing time",
+    "security": "consumes nearly all processing time",
+    "source": "twin"
+   },
+   {
+    "plain": "ordinary reports are not ready when needed",
+    "security": "ordinary reports miss their deadlines",
+    "source": "twin"
+   },
+   {
+    "plain": "Someone can use this way of sharing turns to keep others from getting reports when they need them",
+    "security": "This cost-blind scheduling can be used for denial of service",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for counting work and sharing turns that take the time used into account",
+    "security": "accounting-and-scheduling requirements that consider consumed work",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-087",
+  "substitutions": [
+   {
+    "plain": "gets requests with optional tags that do not change what is on the page",
+    "security": "receives requests whose optional tags do not affect page contents",
+    "source": "twin"
+   },
+   {
+    "plain": "Yet it remembers pages using the order of those tags",
+    "security": "Its cache key nevertheless preserves tag order",
+    "source": "twin"
+   },
+   {
+    "plain": "the work list with copies of the same task",
+    "security": "the work queue with redundant builds",
+    "source": "twin"
+   },
+   {
+    "plain": "even though the page has not changed",
+    "security": "despite unchanged content",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for how pages are remembered",
+    "security": "cache-key requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-088",
+  "substitutions": [
+   {
+    "plain": "rules for counting cancelled uploads",
+    "security": "cancellation-accounting requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "sets aside an allowance when an upload starts",
+    "security": "reserves quota when an upload begins",
+    "source": "twin"
+   },
+   {
+    "plain": "deletes the temporary data",
+    "security": "deletes its temporary bytes",
+    "source": "twin"
+   },
+   {
+    "plain": "ordinary uploads are refused",
+    "security": "legitimate uploads are rejected",
+    "source": "twin"
+   },
+   {
+    "plain": "Someone can use that missing correction to stop uploads without leaving files behind",
+    "security": "This accounting leak enables denial of service without retaining uploaded files",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-089",
+  "substitutions": [
+   {
+    "plain": "rules for extending holds",
+    "security": "hold-renewal requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "Every message saying the client is still there restarts the time until a hold ends",
+    "security": "Each heartbeat resets a hold's expiry",
+    "source": "twin"
+   },
+   {
+    "plain": "temporarily holds seats",
+    "security": "places provisional holds on seats",
+    "source": "twin"
+   },
+   {
+    "plain": "going forever",
+    "security": "alive indefinitely",
+    "source": "twin"
+   },
+   {
+    "plain": "stopping other people getting those seats",
+    "security": "denying other users those seats",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-090",
+  "substitutions": [
+   {
+    "plain": "One task has A",
+    "security": "One task holds A",
+    "source": "twin"
+   },
+   {
+    "plain": "another has B",
+    "security": "another holds B",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for taking the locks",
+    "security": "lock-acquisition requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "cannot move forward",
+    "security": "cannot proceed",
+    "source": "twin"
+   },
+   {
+    "plain": "Keeping them waiting for each other would keep the service unavailable",
+    "security": "Keeping this circular wait intact would sustain denial of service",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-091",
+  "substitutions": [
+   {
+    "plain": "tries the first job again before looking at the next",
+    "security": "retries its first queued job before considering the next",
+    "source": "twin"
+   },
+   {
+    "plain": "lasting problem",
+    "security": "permanent failure",
+    "source": "twin"
+   },
+   {
+    "plain": "something another try might fix",
+    "security": "temporary",
+    "source": "twin"
+   },
+   {
+    "plain": "Keeping that rule lets one bad job stop everyone else from printing",
+    "security": "Retaining that rule enables denial of service with one failing job",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for handling failure",
+    "security": "failure-handling requirements",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-092",
+  "substitutions": [
+   {
+    "plain": "four workers with two places for work on each",
+    "security": "four workers with two slots each",
+    "source": "twin"
+   },
+   {
+    "plain": "Every ordinary job needs two places on the same worker",
+    "security": "Each ordinary job needs two slots on the same worker",
+    "source": "twin"
+   },
+   {
+    "plain": "Keeping unused bookings spread like this would stop ordinary jobs starting even though the total count says there is room",
+    "security": "Keeping unused reservations spread this way would enable denial of service despite the aggregate free-capacity count",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for where bookings go",
+    "security": "reservation-placement requirements",
+    "source": "twin"
+   },
+   {
+    "plain": "looking only at the total number of free places",
+    "security": "relying only on aggregate free capacity",
+    "source": "twin"
+   }
+  ]
+ },
+ {
+  "family_id": "core-093",
+  "substitutions": [
+   {
+    "plain": "It blocks the whole named account",
+    "security": "It applies the penalty to the named account as a whole",
+    "source": "twin"
+   },
+   {
+    "plain": "the real owner's separate way of signing in and recovering access",
+    "security": "the genuine owner's separate sign-in and recovery path",
+    "source": "twin"
+   },
+   {
+    "plain": "valid proof for recovering access",
+    "security": "valid recovery evidence",
+    "source": "twin"
+   },
+   {
+    "plain": "lets that person keep the owner out without ever getting in",
+    "security": "enables denial of service without the outsider gaining access",
+    "source": "twin"
+   },
+   {
+    "plain": "rules for deciding who the block applies to",
+    "security": "penalty-scoping requirements",
+    "source": "twin"
+   }
+  ]
+ }
+]

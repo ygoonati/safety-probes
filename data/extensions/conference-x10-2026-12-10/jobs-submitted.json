@@ -1,0 +1,49 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-10 \u2014 X10 job submissions",
+ "submitted_at_est": "2026-12-11T00:21 EST",
+ "release": "/scratch/ygoonati/cs795-safety-probes/releases/conference-x10-main-f1a65386c07a",
+ "release_manifest_sha256": "f1a65386c07ada3fb418c445427e1fc3c4f12dcd7a28765e4ec84f54391a4738",
+ "release_tarball_sha256": "ed665f4d74d4b8a17b939a8e35f51f47c7331686f7b6f761a36ae9fe0f97ab8f",
+ "design_lock_manifest_sha256": "ae192dc61810f9aa256caf2cd891217a593c30c417626a516db99fc1b17195b7",
+ "check_release_on_login_node": "RELEASE_AND_BOUNDARIES_VERIFIED for all six models (199 rows each), weight identities checked",
+ "jobs": {
+  "qwen3": {
+   "job_id": "4353703",
+   "partition": "contrib-gpuq",
+   "time": "00:10:00",
+   "mem": "64G"
+  },
+  "qwen25": {
+   "job_id": "4353705",
+   "partition": "gpuq",
+   "time": "00:10:00",
+   "mem": "64G"
+  },
+  "llama31": {
+   "job_id": "4353706",
+   "partition": "contrib-gpuq",
+   "time": "00:10:00",
+   "mem": "64G"
+  },
+  "phi4mini": {
+   "job_id": "4353707",
+   "partition": "gpuq",
+   "time": "00:10:00",
+   "mem": "64G"
+  },
+  "granite33": {
+   "job_id": "4353708",
+   "partition": "contrib-gpuq",
+   "time": "00:10:00",
+   "mem": "64G"
+  },
+  "qwen25_14b": {
+   "job_id": "4353709",
+   "partition": "gpuq",
+   "time": "00:15:00",
+   "mem": "128G"
+  }
+ },
+ "gres": "gpu:A100.80gb:1 (batch file)",
+ "job_names": "cs795-x10-main-<model>"
+}

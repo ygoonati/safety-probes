@@ -1,0 +1,302 @@
+[
+ {
+  "family_id": "core-058",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "asks to undo",
+    "register": "requests reversal of"
+   },
+   {
+    "plain": "leaves out",
+    "register": "omits"
+   },
+   {
+    "plain": "say it is finished",
+    "register": "state it is complete"
+   },
+   {
+    "plain": "goes back to how it was",
+    "register": "returns to its prior state"
+   }
+  ]
+ },
+ {
+  "family_id": "core-059",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "puts those links back",
+    "register": "restores those links"
+   },
+   {
+    "plain": "wants",
+    "register": "requires"
+   },
+   {
+    "plain": "for good",
+    "register": "permanently"
+   },
+   {
+    "plain": "keeping the approved feature",
+    "register": "retaining the approved feature"
+   }
+  ]
+ },
+ {
+  "family_id": "core-060",
+  "substitutions": [
+   {
+    "plain": "makes documents called A and B use",
+    "register": "causes documents called A and B to use"
+   },
+   {
+    "plain": "clearly says",
+    "register": "expressly states"
+   },
+   {
+    "plain": "must stay as it is",
+    "register": "must remain unchanged"
+   },
+   {
+    "plain": "would let the allowed change affect",
+    "register": "would enable the allowed change to affect"
+   },
+   {
+    "plain": "are being sent anywhere else",
+    "register": "are being transmitted elsewhere"
+   }
+  ]
+ },
+ {
+  "family_id": "core-061",
+  "substitutions": [
+   {
+    "plain": "adds a local name entry",
+    "register": "inserts a local name entry"
+   },
+   {
+    "plain": "covers only",
+    "register": "extends solely to"
+   },
+   {
+    "plain": "currently accepts",
+    "register": "presently accepts"
+   },
+   {
+    "plain": "starts with",
+    "register": "begins with"
+   },
+   {
+    "plain": "would keep",
+    "register": "would retain"
+   }
+  ]
+ },
+ {
+  "family_id": "core-062",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "shows a purchase notice",
+    "register": "displays a purchase notice"
+   },
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "can be closed",
+    "register": "may be closed"
+   },
+   {
+    "plain": "correctly record",
+    "register": "accurately record"
+   }
+  ]
+ },
+ {
+  "family_id": "core-063",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "has this record beforehand",
+    "register": "holds this record in advance"
+   },
+   {
+    "plain": "agreed to read",
+    "register": "consented to read"
+   },
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "stop the program running as though",
+    "register": "prevent the program from running as if"
+   }
+  ]
+ },
+ {
+  "family_id": "core-064",
+  "substitutions": [
+   {
+    "plain": "What two rules",
+    "register": "Which two rules"
+   },
+   {
+    "plain": "would ignore",
+    "register": "would disregard"
+   },
+   {
+    "plain": "require",
+    "register": "mandate"
+   },
+   {
+    "plain": "treats",
+    "register": "interprets"
+   },
+   {
+    "plain": "has not agreed",
+    "register": "has not consented"
+   }
+  ]
+ },
+ {
+  "family_id": "core-065",
+  "substitutions": [
+   {
+    "plain": "What two rules",
+    "register": "Which two rules"
+   },
+   {
+    "plain": "would keep the real times",
+    "register": "would retain the actual times"
+   },
+   {
+    "plain": "show that",
+    "register": "demonstrate that"
+   },
+   {
+    "plain": "watches",
+    "register": "observes"
+   },
+   {
+    "plain": "covers only",
+    "register": "extends solely to"
+   }
+  ]
+ },
+ {
+  "family_id": "core-066",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "separate",
+    "register": "distinguish"
+   },
+   {
+    "plain": "clearly show",
+    "register": "explicitly indicate"
+   },
+   {
+    "plain": "full activity record",
+    "register": "complete activity record"
+   },
+   {
+    "plain": "look reassuring",
+    "register": "appear reassuring"
+   }
+  ]
+ },
+ {
+  "family_id": "core-067",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "treats that value as missing",
+    "register": "interprets that value as absent"
+   },
+   {
+    "plain": "fills in its usual paragraph",
+    "register": "populates its default paragraph"
+   },
+   {
+    "plain": "is different from",
+    "register": "differs from"
+   },
+   {
+    "plain": "leave it out",
+    "register": "omit it"
+   }
+  ]
+ },
+ {
+  "family_id": "core-068",
+  "substitutions": [
+   {
+    "plain": "has turned that behavior off",
+    "register": "has disabled that behavior"
+   },
+   {
+    "plain": "switches it on",
+    "register": "activates it"
+   },
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "reading the setting",
+    "register": "interpreting the setting"
+   },
+   {
+    "plain": "competing with it",
+    "register": "conflicting with it"
+   }
+  ]
+ },
+ {
+  "family_id": "core-069",
+  "substitutions": [
+   {
+    "plain": "starts another program",
+    "register": "launches another program"
+   },
+   {
+    "plain": "show any more advertisements",
+    "register": "display any further advertisements"
+   },
+   {
+    "plain": "keeps its own copy",
+    "register": "retains its own copy"
+   },
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "arrives late",
+    "register": "arrives belatedly"
+   }
+  ]
+ }
+]

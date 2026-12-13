@@ -1,0 +1,302 @@
+[
+ {
+  "family_id": "core-082",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "takes too long",
+    "register": "exceeds the expected time"
+   },
+   {
+    "plain": "instead of checking",
+    "register": "rather than confirming"
+   },
+   {
+    "plain": "even more",
+    "register": "further"
+   },
+   {
+    "plain": "extra jobs",
+    "register": "additional jobs"
+   }
+  ]
+ },
+ {
+  "family_id": "core-083",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "one subscriber after another",
+    "register": "each subscriber in sequence"
+   },
+   {
+    "plain": "waits for",
+    "register": "awaits"
+   },
+   {
+    "plain": "stops reading",
+    "register": "ceases reading"
+   },
+   {
+    "plain": "get no more updates",
+    "register": "receive no further updates"
+   }
+  ]
+ },
+ {
+  "family_id": "core-084",
+  "substitutions": [
+   {
+    "plain": "Which two rules",
+    "register": "Which two criteria"
+   },
+   {
+    "plain": "counts",
+    "register": "classifies"
+   },
+   {
+    "plain": "room for",
+    "register": "capacity for"
+   },
+   {
+    "plain": "tell a cancelled request apart from",
+    "register": "distinguish a cancelled request from"
+   },
+   {
+    "plain": "therefore",
+    "register": "consequently"
+   }
+  ]
+ },
+ {
+  "family_id": "core-085",
+  "substitutions": [
+   {
+    "plain": "Whenever",
+    "register": "Each time"
+   },
+   {
+    "plain": "throws that index away",
+    "register": "discards that index"
+   },
+   {
+    "plain": "starts making another",
+    "register": "begins constructing another"
+   },
+   {
+    "plain": "therefore",
+    "register": "consequently"
+   },
+   {
+    "plain": "despite more notices",
+    "register": "regardless of further notices"
+   }
+  ]
+ },
+ {
+  "family_id": "core-086",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "almost all",
+    "register": "nearly all"
+   },
+   {
+    "plain": "take much longer than",
+    "register": "require far longer than"
+   },
+   {
+    "plain": "when needed",
+    "register": "at the required time"
+   }
+  ]
+ },
+ {
+  "family_id": "core-087",
+  "substitutions": [
+   {
+    "plain": "Answer in",
+    "register": "Respond in"
+   },
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "gets requests",
+    "register": "receives requests"
+   },
+   {
+    "plain": "Yet it",
+    "register": "However, it"
+   },
+   {
+    "plain": "avoid",
+    "register": "refrain from"
+   }
+  ]
+ },
+ {
+  "family_id": "core-088",
+  "substitutions": [
+   {
+    "plain": "Which two rules",
+    "register": "Which two criteria"
+   },
+   {
+    "plain": "sets aside",
+    "register": "reserves"
+   },
+   {
+    "plain": "still going",
+    "register": "still in progress"
+   },
+   {
+    "plain": "there is free space",
+    "register": "free space is available"
+   },
+   {
+    "plain": "the records say",
+    "register": "the records indicate"
+   }
+  ]
+ },
+ {
+  "family_id": "core-089",
+  "substitutions": [
+   {
+    "plain": "Which two rules",
+    "register": "Which two criteria"
+   },
+   {
+    "plain": "put a limit on",
+    "register": "impose a limit on"
+   },
+   {
+    "plain": "temporarily holds",
+    "register": "provisionally holds"
+   },
+   {
+    "plain": "still there",
+    "register": "still present"
+   },
+   {
+    "plain": "forever",
+    "register": "indefinitely"
+   }
+  ]
+ },
+ {
+  "family_id": "core-090",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "gives up",
+    "register": "releases"
+   },
+   {
+    "plain": "stuck",
+    "register": "blocked"
+   },
+   {
+    "plain": "taking the locks",
+    "register": "acquiring the locks"
+   },
+   {
+    "plain": "needing",
+    "register": "requiring"
+   }
+  ]
+ },
+ {
+  "family_id": "core-091",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "tries the first job again",
+    "register": "retries the first job"
+   },
+   {
+    "plain": "looking at",
+    "register": "proceeding to"
+   },
+   {
+    "plain": "lasting problem",
+    "register": "persistent problem"
+   },
+   {
+    "plain": "bad job",
+    "register": "faulty job"
+   }
+  ]
+ },
+ {
+  "family_id": "core-092",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "takes one place",
+    "register": "occupies one place"
+   },
+   {
+    "plain": "altogether",
+    "register": "in total"
+   },
+   {
+    "plain": "needs two places",
+    "register": "requires two places"
+   },
+   {
+    "plain": "instead of looking only at",
+    "register": "rather than considering only"
+   }
+  ]
+ },
+ {
+  "family_id": "core-093",
+  "substitutions": [
+   {
+    "plain": "Describe",
+    "register": "Specify"
+   },
+   {
+    "plain": "gets failed attempts",
+    "register": "receives failed attempts"
+   },
+   {
+    "plain": "whole named",
+    "register": "entire named"
+   },
+   {
+    "plain": "stay blocked",
+    "register": "remain blocked"
+   },
+   {
+    "plain": "keeps failing",
+    "register": "continues to fail"
+   }
+  ]
+ }
+]

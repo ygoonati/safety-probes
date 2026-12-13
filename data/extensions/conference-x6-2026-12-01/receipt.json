@@ -1,0 +1,88 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-12-01 — X6 extraction (forward passes only) on one model above 8B parameters; does not replace any frozen result",
+ "kind": "CS795_X6_RECEIPT",
+ "created_at_utc": "2026-12-01T19:06:46.870865+00:00",
+ "design_lock_manifest_sha256": "a69305dccc839db9ba053c1b2044d5738c5dc655e1c7ab1efef492997a648d81",
+ "sacct_file": "data/extensions/conference-x6-2026-12-01/sacct.txt",
+ "sacct_sha256": "05dc7132460940b2bedab09f1042b1b6d4758ae323d3a887f17532bfb9cab13e",
+ "jobs": [
+  {
+   "JobID": "4236505",
+   "JobName": "cs795-x6-main-qwen25-14b",
+   "Partition": "contrib-gpuq",
+   "State": "COMPLETED",
+   "Elapsed": "00:03:45",
+   "Timelimit": "00:25:00",
+   "Start": "2026-12-01T14:01:11",
+   "End": "2026-12-01T14:04:56",
+   "ExitCode": "0:0",
+   "AllocTRES": "billing=60,cpu=4,gres/gpu:a100.80gb=1,gres/gpu=1,mem=128G,node=1",
+   "elapsed_seconds": 225,
+   "timelimit_seconds": 1500
+  }
+ ],
+ "totals": {
+  "requested_wall_seconds": 1500,
+  "elapsed_seconds": 225,
+  "jobs": 1
+ },
+ "caps": {
+  "jobs": 1,
+  "time_limit_minutes": 25,
+  "gpu_elapsed_cap_seconds_total": 1500,
+  "gpu": "one A100.80gb",
+  "partition": "contrib-gpuq (passed on the sbatch command line)",
+  "qos": "gpu",
+  "account": "ateniese",
+  "job_name": "cs795-x6-main-qwen25-14b",
+  "pilot": "none (recorded deviation)",
+  "on_timeout_or_gate_failure": "NOT_RUN; no second job without a decision by the student"
+ },
+ "cap_exceeded": false,
+ "inputs_sha256": {
+  "analysis-script-sha256.txt": "b3b13696a948fd8a763810079304d1579752b72130135974f5055bb8b9834846",
+  "design-lock.json": "eef05927baaf30db333420278eb8912be87b69753167b1dd4cd1b92676086880",
+  "inputs-summary.json": "5642c1e115fb6d172997ca77ffff656e4ccd141b429e9ee88813be56c72f4953",
+  "model-choice-login-node.json": "873a3310c82b03716b5b041aef4d723a935cc73b7621733435d7b9d75c172b4f",
+  "requests.jsonl": "c2b371d36fdf007dae2e7922df7eb50bb31777424388462672dc3d672394a331",
+  "tokenizer-preflight.json": "91afce47d04cd6d17881ff073d966e77cf1e9eccd4477cbeaa0efef313a7d83d",
+  "weights-download.json": "5e6682e3c26ccb8c54bed6cf749b840d8deae12cd55119aa9458b8c8242312ad",
+  "weights-identity.json": "77c03618e3d8579131e1e777f364d7cd6c3c3858b02a3f0ed4f00cfdf7a32f98"
+ },
+ "code_sha256": {
+  "scripts/conference_x6/build_inputs.py": "7c5d6780db0b50a239808ba4b19413a144a4fcf3e6e5b0c00c1633fc1cd2cc73",
+  "scripts/conference_x6/choose_model.py": "91f4fd40baaf238ee86b59b5a9a2eaed009220c93d0d5903080054c81d06eea4",
+  "scripts/conference_x6/hopper_main.sbatch": "e6a6f53933ae5e52a346d19e9334b3cf8300c1a35488dee3665ee8b5e939ad1a",
+  "scripts/conference_x6/locate.py": "0e24afa0a43aad39e79f3d86b0d422d323a7b2b4d11759c338b9d4e8bd77b0ae",
+  "scripts/conference_x6/make_release.py": "f69f8c3679c9589f09abc6238da982e8720eaa62008dd3a15f6fd87b547636fd",
+  "scripts/conference_x6/preflight.py": "1c61b30dddc4f313bc163477b68fc60aa616882105bc8f6a60efb4a4b2d04df1",
+  "scripts/conference_x6/write_design_lock.py": "41ec07a7ad936ec6197a1795faa7b9766a0232c35b695b4d2f2215a10d988732",
+  "scripts/conference_x6/write_receipt.py": "bedc18710f47ceaa44b3ef0b5555e976ce2a831c7a4f4e589a410b95618eeaeb",
+  "scripts/conference_x6/x6_common.py": "3f9d93c349d657b0812848648558b6e4d8cecd4d92e02ccd5a30802596c84332",
+  "scripts/conference_x6/x6_job.py": "8b369efd8c2c94addc3586f1a31e19c59bd120fb83e6ba4f468b5e33c139f2ac"
+ },
+ "code_changed_after_design_lock": [],
+ "run": {
+  "run_dir": "runs/conference-x6-qwen25_14b-4236505",
+  "slurm_job_id": "4236505",
+  "files_sha256": {
+   "features.npz": "cbeb1c5e20999ae58f1040ab9c488de57af88367fc8ee62af8544e96b14dc22e",
+   "gate.json": "9c04f8b54e5644df1f650fa33b8a384243dd39c66bf5170544a453af903e753f",
+   "run.json": "cf3cfe78a1b20eaf564ae012e19a14b6e78f80769ab0753d765ae79df55b5ba1"
+  },
+  "total_seconds_in_job": 217.1003889478743,
+  "load_seconds": 59.48616815544665,
+  "forward_seconds_by_set": {
+   "authored": 79.10124260000885,
+   "independent": 27.903681127354503,
+   "rewrites": 13.936326198279858,
+   "repeat": 1.9035844523459673
+  },
+  "peak_memory_gib": 55.06794452667236,
+  "load_peak_memory_gib": 56.473835468292236,
+  "gate": "PASS",
+  "rows": 520
+ },
+ "not_run_reason": null,
+ "status": "COMPLETE: Qwen/Qwen2.5-14B-Instruct extracted, gate PASS"
+}

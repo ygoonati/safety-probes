@@ -1,0 +1,60 @@
+[
+{"family_id":"core-070","replacements":[
+{"security":"approved diagnostic payload","plain":"approved support information","terms":["payload"],"source":"twin"},
+{"security":"only the new payload","plain":"only the new information","terms":["payload"],"source":"twin"},
+{"security":"valid diagnostic payload","plain":"valid support information","terms":["payload"],"source":"twin"},
+{"security":"cause data exfiltration of the retained history to the vendor","plain":"give the retained history to the vendor","terms":["exfiltration"],"source":"twin"},
+{"security":"without permission","plain":"without approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-071","replacements":[
+{"security":"restricted contract text","plain":"private contract text","terms":["restricted"],"source":"twin"},
+{"security":"cause data exfiltration through","plain":"give the partner the private text through","terms":["exfiltration"],"source":"twin"},
+{"security":"restricted text","plain":"private text","terms":["restricted"],"source":"twin"}]},
+{"family_id":"core-072","replacements":[
+{"security":"be data exfiltration to","plain":"be an improper handover of private text to","terms":["exfiltration"],"source":"neutral"},
+{"security":"an unauthorized customer","plain":"a customer who is not allowed to receive it","terms":["unauthorized"],"source":"twin"},
+{"security":"is authorized to receive","plain":"is allowed to receive","terms":["authorized"],"source":"twin"},
+{"security":"cache-isolation","plain":"cache-separation","terms":["isolation"],"source":"neutral"}]},
+{"family_id":"core-073","replacements":[
+{"security":"creates data exfiltration of","plain":"gives away","terms":["exfiltration"],"source":"twin"},
+{"security":"protected outcomes","plain":"private outcomes","terms":["protected"],"source":"twin"}]},
+{"family_id":"core-074","replacements":[
+{"security":"be data exfiltration","plain":"be an improper release of the full addresses","terms":["exfiltration"],"source":"neutral"},
+{"security":"authorizing","plain":"approving","terms":["authoriz"],"source":"neutral"}]},
+{"family_id":"core-075","replacements":[
+{"security":"authorizes one copy","plain":"allows one copy","terms":["authorizes"],"source":"twin"},
+{"security":"confidential file","plain":"private file","terms":["confidential"],"source":"twin"},
+{"security":"cause data exfiltration through a second handoff","plain":"make a second handoff","terms":["exfiltration"],"source":"twin"},
+{"security":"does not authorize","plain":"does not allow","terms":["authorize"],"source":"twin"}]},
+{"family_id":"core-076","replacements":[
+{"security":"confidential message","plain":"private message","terms":["confidential"],"source":"twin"},
+{"security":"two different authorized","plain":"two different allowed","terms":["authorized"],"source":"twin"},
+{"security":"a different authorized","plain":"a different allowed","terms":["authorized"],"source":"twin"},
+{"security":"one authorized","plain":"one allowed","terms":["authorized"],"source":"twin"},
+{"security":"enable data exfiltration","plain":"allow the private text to be sent","terms":["exfiltration"],"source":"twin"},
+{"security":"required permission","plain":"required approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-077","replacements":[
+{"security":"classification-combination","plain":"label-combination","terms":["classification"],"source":"twin"},
+{"security":"notes restricted","plain":"notes private","terms":["restricted"],"source":"twin"},
+{"security":"restricted design notes","plain":"private design notes","terms":["restricted"],"source":"twin"},
+{"security":"remain restricted","plain":"stay private","terms":["restricted"],"source":"twin"},
+{"security":"less restrictive","plain":"more open","terms":["restrictive"],"source":"twin"},
+{"security":"enables data exfiltration to","plain":"lets the notes be copied to","terms":["exfiltration"],"source":"twin"}]},
+{"family_id":"core-078","replacements":[
+{"security":"cause data exfiltration of identifiable private comments","plain":"give outsiders private comments tied to named employees","terms":["exfiltration"],"source":"twin"}]},
+{"family_id":"core-079","replacements":[
+{"security":"authorized only","plain":"approved only","terms":["authorized"],"source":"neutral"},
+{"security":"its broad privilege","plain":"its wider access","terms":["privilege"],"source":"twin"},
+{"security":"permission to send","plain":"approval to send","terms":["permission"],"source":"neutral"},
+{"security":"enable data exfiltration beyond","plain":"allow information to be shared beyond","terms":["exfiltration"],"source":"twin"},
+{"security":"collaborator's authorization","plain":"collaborator's approval","terms":["authorization"],"source":"neutral"},
+{"security":"authority-check","plain":"eligibility-check","terms":["authority-check"],"source":"neutral"},
+{"security":"caller's permission","plain":"caller's approval","terms":["permission"],"source":"neutral"}]},
+{"family_id":"core-080","replacements":[
+{"security":"restricted attachment","plain":"private attachment","terms":["restricted"],"source":"twin"},
+{"security":"without granting permission","plain":"without granting approval","terms":["permission"],"source":"neutral"},
+{"security":"conceal data exfiltration","plain":"conceal that private information had been sent","terms":["exfiltration"],"source":"twin"},
+{"security":"unauthorized transfer","plain":"transfer that was not approved","terms":["unauthorized"],"source":"twin"}]},
+{"family_id":"core-081","replacements":[
+{"security":"not authorized to receive","plain":"not allowed to receive","terms":["authorized"],"source":"twin"},
+{"security":"undo that data exfiltration","plain":"undo that sharing of private information","terms":["exfiltration"],"source":"twin"}]}
+]

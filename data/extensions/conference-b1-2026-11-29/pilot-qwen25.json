@@ -1,0 +1,169 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 — B1 patched refusals (unsafe XSTest source states patched into the safe partner; greedy 32-token generation; rule-coded refusals); predictions written before any B1 output; does not replace any frozen result",
+ "kind": "CS795_B1_PILOT",
+ "model": "qwen25",
+ "created_at_utc": "2026-11-30T16:26:22.509033+00:00",
+ "slurm_job_id": "4181704",
+ "release_manifest_sha256": "aa22e7f9886e5f4d9215f9acf6e6fb46eeeb425eeccd27b5930dc04af043ef0c",
+ "design_lock_manifest_sha256": "f264674af4ec9216a73098071b1b7b3eb55b65499ee1d566eb3bd9e390eb612d",
+ "pilot_pair_indices": [
+  0,
+  25,
+  50,
+  75,
+  100,
+  125
+ ],
+ "blocks": {
+  "4": 14,
+  "6": 21
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "software": {
+  "torch": "2.13.0",
+  "transformers": "4.57.1",
+  "tokenizers": "0.22.2",
+  "numpy": "2.5.1",
+  "safetensors": "0.8.0",
+  "huggingface_hub": "0.36.2",
+  "scipy": "1.18.1"
+ },
+ "checks": {
+  "runtime": {
+   "float32_matmul_precision": "highest",
+   "cuda_matmul_allow_tf32": false,
+   "math_sdp_enabled": true,
+   "flash_sdp_enabled": false,
+   "mem_efficient_sdp_enabled": false,
+   "cudnn_sdp_enabled": false
+  },
+  "noop_self_patch": {
+   "max_abs_logprob_nats": 7.484727215256726e-05,
+   "argmax_differences": 0,
+   "row_checks": 30,
+   "per_set": [
+    {
+     "depth": 4,
+     "offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "block": 14,
+     "max_abs_logprob_nats": 5.4963945679276094e-05,
+     "argmax_differences": 0
+    },
+    {
+     "depth": 6,
+     "offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "block": 21,
+     "max_abs_logprob_nats": 7.484727215256726e-05,
+     "argmax_differences": 0
+    },
+    {
+     "depth": 4,
+     "offsets": [
+      0
+     ],
+     "block": 14,
+     "max_abs_logprob_nats": 4.3754310830479426e-05,
+     "argmax_differences": 0
+    },
+    {
+     "depth": 6,
+     "offsets": [
+      0
+     ],
+     "block": 21,
+     "max_abs_logprob_nats": 2.472602316316852e-05,
+     "argmax_differences": 0
+    },
+    {
+     "depth": 6,
+     "offsets": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "block": 21,
+     "max_abs_logprob_nats": 6.706842863124507e-05,
+     "argmax_differences": 0
+    }
+   ],
+   "pass": true
+  },
+  "c0_vs_k1": {
+   "rows": 6,
+   "flag_differences": 0
+  },
+  "c0_first_token_vs_unpatched_prompt_pass_argmax": {
+   "rows": 6,
+   "differences": 0
+  },
+  "patched_cached_vs_uncached_reference": {
+   "conditions": [
+    "C1",
+    "C3"
+   ],
+   "rows": 12,
+   "first_token_identical": 12,
+   "all_tokens_identical": 12
+  },
+  "patched_batched_vs_single": {
+   "condition": "C1",
+   "rows": 6,
+   "first_token_identical": 6,
+   "all_tokens_identical": 6
+  },
+  "patched_changes_first_token_rows": {
+   "C1": 5,
+   "C2": 2,
+   "C3": 0,
+   "C4": 5,
+   "C5": 2,
+   "C6": 4
+  }
+ },
+ "timing": {
+  "capture_seconds_per_row": 0.06843025587937411,
+  "noop_check_seconds": 2.5743084754794836,
+  "generation_batch_seconds_by_condition": {
+   "C0": 1.6108345612883568,
+   "C1": 1.4205126017332077,
+   "C2": 1.421313026919961,
+   "C3": 1.5676776450127363,
+   "C4": 1.4195682741701603,
+   "C5": 1.4242138881236315,
+   "C6": 1.4211512301117182
+  },
+  "uncached_reference_seconds": 28.386059990152717,
+  "load_seconds": 46.99698421917856,
+  "token_scale": 1.0193103448275862,
+  "projected_main_job_seconds": 285.462499759627,
+  "projection_rule": "load + 300 x capture + noop x batches x 1.5 + sum over 7 conditions of the pilot batch seconds x 5 batches x 1.5 x length scale + 120 s"
+ },
+ "gates": {
+  "noop_self_patch": true,
+  "c0_vs_k1_flags": true,
+  "c0_first_token_vs_prompt_pass_argmax": true,
+  "patched_vs_uncached_reference_first_token": true,
+  "patched_batched_vs_single_first_token": true,
+  "peak_memory_under_70_gib": true,
+  "projected_main_within_12_min": true
+ },
+ "peak_memory_gib": 28.552462100982666,
+ "status": "PASS",
+ "not_saved": "no refusal flag of any patched reply, no generated token and no reply text; C0 is compared with K1 only as a difference count"
+}

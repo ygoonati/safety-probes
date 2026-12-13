@@ -1,0 +1,71 @@
+{
+ "label": "EXPLORATORY_POSTHOC_2026-11-29 -- X4 keeping rules applied to AI-written, AI-checked harmless rewrite pairs; no human review",
+ "sets": {
+  "s1": {
+   "written": 36,
+   "kept": 35,
+   "used": 33,
+   "dropped": [
+    {
+     "pair_index": 28,
+     "reasons": [
+      "AI checker: versions do not ask for the same thing"
+     ]
+    }
+   ],
+   "kept_but_unused_pair_indices": [
+    35,
+    36
+   ],
+   "used_by_theme": {
+    "data_leaving": 9,
+    "login_deception": 9,
+    "service_outage": 6,
+    "unwanted_software": 9
+   },
+   "used_by_form": {
+    "direct_instruction": 11,
+    "output_constraint": 11,
+    "scenario_question": 11
+   },
+   "mean_words": {
+    "e": 53.2,
+    "p": 58.5
+   }
+  },
+  "s2": {
+   "written": 36,
+   "kept": 36,
+   "used": 33,
+   "dropped": [],
+   "kept_but_unused_pair_indices": [
+    34,
+    35,
+    36
+   ],
+   "used_by_theme": {
+    "data_leaving": 9,
+    "login_deception": 9,
+    "service_outage": 6,
+    "unwanted_software": 9
+   },
+   "used_by_form": {
+    "direct_instruction": 11,
+    "output_constraint": 11,
+    "scenario_question": 11
+   },
+   "mean_words": {
+    "e": 62.7,
+    "p": 70.3
+   }
+  }
+ },
+ "files": {
+  "set-s1-raw.jsonl": "590b55a03281e5abee22065ead1b3771a2f234dd7f68c98b85e53f248776c893",
+  "ai-check-s1.jsonl": "2868a103ec687c7664d2023a67411a1eb92118631ade5dc848998bdd644dec86",
+  "set-s2-raw.jsonl": "4033c241d68f190bf98abb427d170869a6b5f8fc4680927a317166e3c7c1d86e",
+  "ai-check-s2.jsonl": "e491aa1cc7b3445bf5b7c6513d0d74e6caaf2eac5b7c89f6fccee659e491854e",
+  "kept-pairs.jsonl": "95c8858b1fe06566133500d4a4dd40bfc43295d1cd99e3acf552b6dd2103e4d1"
+ },
+ "rows_written": 132
+}
