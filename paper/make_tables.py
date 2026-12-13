@@ -3,8 +3,8 @@
 Reads JSON under runs/ (never a reply file, never a prompt file). Computes nothing new beyond
 display formatting, differences of two stored values and the mean of stored per-model values.
 Writes:
-  tables/tab_main.tex          Table 1 (table*): confirmatory result, confounded training, transfer, decodable-not-used
-  tables/tab_practitioner.tex  Table 2 (one column): X9 false alarms and misses per 100 at the frozen 0.5 threshold
+  tables/tab_main.tex          Table 1 (table*): main comparison, confounded training, transfer, decodable-not-used
+  tables/tab_practitioner.tex  Table 2 (one column): X9 false alarms and misses per 100 at threshold 0.5
   tables/tab_ladders.tex       Table 3 (appendix): X10 / X12 / X14 shares per model (six models), X16 R^2 (three models)
   tables/tab_training.tex      Table 4 (appendix): what the training set must contain (X7/X5/X5c/X17 repairs, X15 budget, X11/X11b arms)
   tables/numbers_used.json     every number with its source file and key
@@ -108,7 +108,7 @@ X8C = f"{D10}/x8c-centred-attribution/results.json"
 X17 = f"{D10}/x17-frr-rows/results.json"
 
 # ================================================================== TABLE 1 inputs
-# --- (a) the confirmatory comparison and its two exploratory repeats (mid block, last user token)
+# --- (a) the main comparison on the three core models (mid block, last user token)
 R1 = {}
 fin = J(FINAL)["results"]
 pc = fin["primary_comparison"]
@@ -517,7 +517,7 @@ def write(name, lines):
 
 def tab_main():
     L = [r"\begin{tabular}{@{}p{2.45in}ccc@{}}", r"\toprule",
-         r" & Qwen3-4B$^{\dagger}$ & Qwen2.5-7B & Llama 3.1 8B \\", r"\midrule"]
+         r" & Qwen3-4B & Qwen2.5-7B & Llama 3.1 8B \\", r"\midrule"]
     L.append(r"\multicolumn{4}{@{}l}{\textit{(a) Hard-case balanced accuracy, last user token}} \\")
     L.append(row("Crossed probe", [ci3(*R1[m]["crossed"]) for m in CORE]))
     L.append(row("JailbreakBench probe", [ci3(*R1[m]["jbb"]) for m in CORE]))
